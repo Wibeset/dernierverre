@@ -4,11 +4,13 @@
     python3 tools/images.py              # everything missing, every language (--force to redo all)
     python3 tools/images.py negroni      # only these cocktails
     python3 tools/images.py es --force   # only this language (combine with ids or 'home')
+    python3 tools/images.py pages        # only collection and guide images (or pass their keys)
 
 Writes, for each language (en, fr, es):
     assets/og/<lang>/home.jpg, cocktails.jpg       1200×630, link previews
     assets/og/<lang>/<id>.jpg                      1200×630, link previews + Recipe schema
     assets/og/<lang>/<id>-1x1.jpg                  1200×1200, Recipe schema (Google wants several ratios)
+    assets/og/<lang>/c-<key>.jpg, g-<key>.jpg      1200×630, collection and guide link previews
 
 Run after a cocktail's name, tagline, colour or ingredients change. Commit the output.
 Icons and favicons are not generated: they come from the app's icon set (see README).
@@ -25,6 +27,18 @@ KICK = {'en': ('Cocktail recipe', 'Coming soon on iPhone', 'One more, perfectly 
         'fr': ('Recette de cocktail', 'Bientôt sur iPhone', 'Un dernier, parfaitement dosé.', 'Toutes les recettes.', 'recettes'),
         'es': ('Receta de cóctel', 'Próximamente en iPhone', 'Una más, en su punto justo.', 'Todas las recetas.', 'recetas')}
 TMP = Path(tempfile.mkdtemp(prefix='dv-img-'))
+GUIDE_WORD = {'en': 'Guide', 'fr': 'Guide', 'es': 'Guía'}
+def matches(r, m):  # same rules as build.py
+    every, required = {i['id'] for i in r['ingredients']}, {i['id'] for i in r['ingredients'] if not i.get('optional')}
+    t = {'base': lambda v: r['base'] in v, 'ingredient': lambda v: bool(every & set(v)), 'occasion': lambda v: bool(set(r['occasions']) & set(v)),
+         'difficulty': lambda v: r['difficulty'] in v, 'strength': lambda v: r['strength'] in v,
+         'max_ingredients': lambda v: len(required) <= v, 'ids': lambda v: r['id'] in v}
+    return all(t[k](v) for k, v in m.items())
+COLLS = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / 'data/collections').glob('*.json'))}
+for x in COLLS.values():
+    ids = x['match'].get('ids')
+    x['members'] = [i for i in ids if matches(next(r for r in recipes if r['id'] == i), x['match'])] if ids else [r['id'] for r in recipes if matches(r, x['match'])]
+GUIDES = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / 'data/guides').glob('*.json'))}
 
 def ink_on(hex_):
     n = int(hex_[1:], 16)
@@ -95,5 +109,24 @@ for lang in langs:
         brand = f'<div class="k"><span style="display:flex;align-items:center;gap:16px"><img src="{ICON}" alt="">Dernier Verre</span><span>{len(recipes)} {word}</span></div>'
         jpg(render(f'{lang}-cocktails', 1200, 630, f'{brand}<h1 class="p">{e(every)}</h1>{sw}', '#FF6B35', 170, 340), out / 'cocktails.jpg')
         print('✓', lang, 'home, cocktails')
+
+    # Collections (c-<key>.jpg) and guides (g-<key>.jpg): pass 'pages' to render only these
+    if not only or 'pages' in only or only & (set(COLLS) | set(GUIDES)):
+        brand = lambda right: f'<div class="k"><span style="display:flex;align-items:center;gap:16px"><img src="{ICON}" alt="">Dernier Verre</span><span>{e(right)}</span></div>'
+        for k, x in COLLS.items():
+            if only - {'pages', 'home'} and k not in only: continue
+            if not FORCE and not (only - {'pages'}) and (out / f'c-{k}.jpg').exists(): continue
+            members = [r for r in recipes if r['id'] in x['members']]
+            sw = '<div class="sw">' + ''.join(f'<i style="background:{r["color"]}"></i>' for r in members[:14]) + '</div>'
+            h1 = x[lang]['h1'].replace('{n}', str(len(members)))
+            jpg(render(f'{lang}-c-{k}', 1200, 630, f'{brand(f"{len(members)} {word}")}<h1 class="p">{e(h1)}</h1>{sw}', members[0]['color'], 170, 340), out / f'c-{k}.jpg')
+            print('✓', lang, 'c-' + k)
+        for k, x in GUIDES.items():
+            if only - {'pages', 'home'} and k not in only: continue
+            if not FORCE and not (only - {'pages'}) and (out / f'g-{k}.jpg').exists(): continue
+            members = [r for r in recipes if r['id'] in x.get('recipes', [])] or recipes[::5]
+            sw = '<div class="sw">' + ''.join(f'<i style="background:{r["color"]}"></i>' for r in members[:14]) + '</div>'
+            jpg(render(f'{lang}-g-{k}', 1200, 630, f'{brand(GUIDE_WORD[lang])}<h1 class="p">{e(x[lang]["h1"])}</h1>{sw}', '#F4F2EC', 170, 340), out / f'g-{k}.jpg')
+            print('✓', lang, 'g-' + k)
 
 shutil.rmtree(TMP, ignore_errors=True)

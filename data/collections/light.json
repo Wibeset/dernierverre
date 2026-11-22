@@ -1,0 +1,45 @@
+{
+ "order": 32,
+ "group": "style",
+ "match": {"strength": ["leger"]},
+ "slug": {"en": "low-alcohol", "fr": "legers", "es": "suaves"},
+ "en": {
+  "title": "{n} light, low-alcohol cocktails — Dernier Verre",
+  "desc": "{n} light cocktail recipes, long and refreshing, from the spritz and the Americano to the mimosa and the Paloma, with exact measures in ml and oz.",
+  "nav": "Light cocktails",
+  "h1": "Light cocktails.",
+  "lead": "Long, bubbly and easy to sip: {n} cocktails where a single measure of alcohol, or a low-proof apéritif, is stretched with juice, soda or sparkling wine.",
+  "body": "<h2>What makes a drink light</h2>\n<p>A light cocktail isn’t weak, it’s spread out. Most drinks here hold a single measure of spirit in a tall glass full of ice and something fizzy: 50 ml of gin with 150 ml of tonic in a {{recipe:gin-tonic}}, 50 ml of vodka with 120 ml of ginger beer in a {{recipe:moscow-mule}}. Others skip the spirit altogether and use a lower-proof bottle: the {{recipe:americano}} is Campari and sweet vermouth topped with soda water, and the {{recipe:aperol-spritz}} is Aperol and prosecco.</p>\n<h2>For long afternoons</h2>\n<p>Bubbles make the best light drinks. The {{recipe:hugo}} pairs prosecco with elderflower liqueur and mint; the {{recipe:kir-royal}} needs only 15 ml of crème de cassis under the champagne. At brunch, the {{recipe:mimosa}} and the {{recipe:bellini}} are half juice or fruit purée. And the savoury {{recipe:caesar}} and {{recipe:bloody-mary}} are mostly Clamato or tomato juice.</p>\n<h2>Lighter still</h2>\n<p>Want something with no alcohol at all? Browse the {{collection:mocktails}} page, from the virgin mojito to the cucumber-basil lemonade. And remember that a light drink still contains alcohol: pace yourself, and keep water on the table.</p>",
+  "faq": [
+   ["What is a good low-alcohol cocktail?", "The Americano and the Aperol spritz are built on low-proof apéritifs topped with soda water or prosecco. The mimosa and the kir royal are also light, as they are mostly juice or sparkling wine."],
+   ["What makes a cocktail light?", "A single measure of spirit, or a lower-proof apéritif, lengthened with tonic, soda water, ginger beer, juice or sparkling wine and served over ice in a tall glass."],
+   ["Which light cocktails are best in summer?", "The gin and tonic, the mojito, the Paloma, the Aperol spritz and the Hugo spritz: tall, cold and fizzy."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails légers et peu alcoolisés — Dernier Verre",
+  "desc": "{n} recettes de cocktails légers, longs et rafraîchissants, du spritz et de l’Americano au mimosa et à la Paloma, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails légers",
+  "h1": "Cocktails légers.",
+  "lead": "Longs, pétillants et faciles à siroter : {n} cocktails où une seule mesure d’alcool, ou un apéritif peu alcoolisé, est allongée de jus, d’eau gazeuse ou de mousseux.",
+  "body": "<h2>Ce qui rend un cocktail léger</h2>\n<p>Un cocktail léger n’est pas faible, il est allongé. La plupart contiennent une seule mesure d’alcool dans un grand verre rempli de glace et de bulles : 50 ml de gin pour 150 ml de tonic dans le {{recipe:gin-tonic}}, 50 ml de vodka pour 120 ml de ginger beer dans le {{recipe:moscow-mule}}. D’autres se passent d’alcool fort et misent sur une bouteille moins alcoolisée : l’{{recipe:americano}}, c’est du Campari et du vermouth rouge complétés d’eau gazeuse, et l’{{recipe:aperol-spritz}}, de l’Aperol et du prosecco.</p>\n<h2>Pour les longs après-midi</h2>\n<p>Les bulles font les meilleurs cocktails légers. Le {{recipe:hugo}} marie prosecco, liqueur de fleur de sureau et menthe; le {{recipe:kir-royal}} ne demande que 15 ml de crème de cassis sous le champagne. Au brunch, le {{recipe:mimosa}} et le {{recipe:bellini}} sont à moitié jus ou purée de fruits. Et le {{recipe:caesar}} comme le {{recipe:bloody-mary}} sont surtout faits de Clamato ou de jus de tomate.</p>\n<h2>Encore plus léger</h2>\n<p>Envie de rien d’alcoolisé du tout? Voyez la page {{collection:mocktails}}, du virgin mojito à la limonade concombre-basilic. Et n’oubliez pas qu’un cocktail léger contient tout de même de l’alcool : allez-y doucement, et gardez de l’eau sur la table.</p>",
+  "faq": [
+   ["Quel est un bon cocktail peu alcoolisé?", "L’Americano et l’Aperol spritz reposent sur des apéritifs peu alcoolisés complétés d’eau gazeuse ou de prosecco. Le mimosa et le kir royal sont aussi légers, puisqu’ils sont surtout faits de jus ou de mousseux."],
+   ["Qu’est-ce qui rend un cocktail léger?", "Une seule mesure d’alcool, ou un apéritif moins alcoolisé, allongée de tonic, d’eau gazeuse, de ginger beer, de jus ou de mousseux, et servie sur glace dans un grand verre."],
+   ["Quels cocktails légers servir l’été?", "Le gin tonic, le mojito, la Paloma, l’Aperol spritz et le Hugo spritz : grands, froids et pétillants."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles suaves y con poco alcohol — Dernier Verre",
+  "desc": "{n} recetas de cócteles suaves, largos y refrescantes, del spritz y el Americano a la mimosa y la Paloma, con medidas exactas en ml y oz.",
+  "nav": "Cócteles suaves",
+  "h1": "Cócteles suaves.",
+  "lead": "Largos, con burbujas y fáciles de beber: {n} cócteles en los que una sola medida de alcohol, o un aperitivo de baja graduación, se alarga con zumo, agua con gas o espumoso.",
+  "body": "<h2>Qué hace suave a un cóctel</h2>\n<p>Un cóctel suave no es flojo, está alargado. Casi todos llevan una sola medida de destilado en un vaso alto lleno de hielo y burbujas: 50 ml de ginebra con 150 ml de tónica en el {{recipe:gin-tonic}}, 50 ml de vodka con 120 ml de ginger beer en el {{recipe:moscow-mule}}. Otros prescinden del destilado y usan una botella de menor graduación: el {{recipe:americano}} es Campari y vermut rojo completados con agua con gas, y el {{recipe:aperol-spritz}}, Aperol y prosecco.</p>\n<h2>Para tardes largas</h2>\n<p>Las burbujas hacen los mejores cócteles suaves. El {{recipe:hugo}} une prosecco, licor de flor de saúco y menta; el {{recipe:kir-royal}} solo necesita 15 ml de crema de casis bajo el champán. En el brunch, la {{recipe:mimosa}} y el {{recipe:bellini}} son mitad zumo o puré de fruta. Y el {{recipe:caesar}} y el {{recipe:bloody-mary}} son sobre todo Clamato o zumo de tomate.</p>\n<h2>Más suave todavía</h2>\n<p>¿Prefieres algo sin nada de alcohol? Mira la página {{collection:mocktails}}, del mojito sin alcohol a la limonada de pepino y albahaca. Y recuerda que un cóctel suave sigue llevando alcohol: bebe con calma y ten agua en la mesa.</p>",
+  "faq": [
+   ["¿Qué cóctel con poco alcohol recomiendas?", "El Americano y el Aperol spritz se basan en aperitivos de baja graduación completados con agua con gas o prosecco. La mimosa y el kir royal también son suaves, porque son sobre todo zumo o espumoso."],
+   ["¿Qué hace que un cóctel sea suave?", "Una sola medida de destilado, o un aperitivo de menor graduación, alargada con tónica, agua con gas, ginger beer, zumo o espumoso y servida con hielo en vaso alto."],
+   ["¿Qué cócteles suaves van mejor en verano?", "El gin-tonic, el mojito, la Paloma, el Aperol spritz y el Hugo spritz: altos, fríos y con burbujas."]
+  ]
+ }
+}

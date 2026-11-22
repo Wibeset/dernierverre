@@ -1,0 +1,80 @@
+{
+ "order": 14,
+ "group": "ingredient",
+ "match": {
+  "ingredient": [
+   "tripleSec"
+  ]
+ },
+ "slug": {
+  "en": "triple-sec",
+  "fr": "triple-sec",
+  "es": "triple-seco"
+ },
+ "en": {
+  "title": "Triple sec cocktails: Margarita, Cosmopolitan, Sidecar — Dernier Verre",
+  "desc": "What to make with triple sec or Cointreau: the Margarita, the Cosmopolitan, the Sidecar and the Mai tai, with exact measures in ml and oz.",
+  "nav": "Triple sec cocktails",
+  "h1": "Triple sec cocktails.",
+  "lead": "Triple sec is an orange liqueur, and Cointreau is its best-known brand. It sweetens and perfumes some of the most famous sours — here are {n} of them.",
+  "body": "<h2>Spirit, orange, citrus</h2>\n<p>Three of these drinks share one structure: a base spirit, triple sec and fresh citrus, shaken hard and served up. With tequila and lime it is a {{recipe:margarita}} (50, 20 and 25 ml); with cognac and lemon, a {{recipe:sidecar}} (50, 20 and 20 ml); with vodka, lime and cranberry juice, a {{recipe:cosmopolitan}}. In the {{recipe:mai-tai}}, a smaller dose of triple sec joins two rums, lime and orgeat syrup.</p>\n<h2>Which orange liqueur?</h2>\n<p>“Triple sec” covers a range of quality. Cointreau, at 40%, is dry and intensely orange, and it is what these recipes are built on. Cheaper triple secs are often sweeter and weaker; if you use one, you may want a touch more lime. Grand Marnier, made with cognac, is richer and works well in a Sidecar.</p>\n<h2>The salt or sugar rim</h2>\n<p>The Margarita gets a salt rim and the Sidecar a sugar rim. Rub a lime or lemon wedge on the outside edge of the glass only, then roll it in salt or sugar, so the rim stays optional with every sip. For the Margarita’s simpler cousin without orange liqueur, see {{guide:margarita-tommys}}.</p>",
+  "faq": [
+   [
+    "Is Cointreau a triple sec?",
+    "Yes. Cointreau is a brand of triple sec, a clear orange liqueur. It is drier and stronger than most other triple secs."
+   ],
+   [
+    "What can I make with triple sec?",
+    "The Margarita, the Cosmopolitan, the Sidecar and the Mai tai are the classics. Triple sec also works in a Long Island iced tea or a Kamikaze."
+   ],
+   [
+    "What can I use instead of triple sec?",
+    "Another orange liqueur such as Grand Marnier or a curaçao. For a Margarita without it, try a Tommy’s margarita, sweetened with agave syrup instead."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Cocktails au triple sec : Margarita, Cosmopolitan, Sidecar — Dernier Verre",
+  "desc": "Que faire avec du triple sec ou du Cointreau : la Margarita, le Cosmopolitan, le Sidecar et le Mai tai, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails au triple sec",
+  "h1": "Cocktails au triple sec.",
+  "lead": "Le triple sec est une liqueur d’orange, et le Cointreau en est la marque la plus connue. Il sucre et parfume quelques-uns des sours les plus célèbres — en voici {n}.",
+  "body": "<h2>Alcool, orange, agrume</h2>\n<p>Trois de ces cocktails partagent la même structure : un alcool de base, du triple sec et un agrume frais, secoués vigoureusement et servis sans glace. Avec de la tequila et de la lime, c’est une {{recipe:margarita}} (50, 20 et 25 ml); avec du cognac et du citron, un {{recipe:sidecar}} (50, 20 et 20 ml); avec de la vodka, de la lime et du jus de canneberge, un {{recipe:cosmopolitan}}. Dans le {{recipe:mai-tai}}, une plus petite dose de triple sec rejoint deux rhums, la lime et le sirop d’orgeat.</p>\n<h2>Quelle liqueur d’orange?</h2>\n<p>Sous le nom « triple sec », la qualité varie beaucoup. Le Cointreau, à 40 %, est sec et très parfumé à l’orange : c’est sur lui que ces recettes sont calibrées. Les triples secs moins chers sont souvent plus sucrés et moins alcoolisés; avec l’un d’eux, ajoutez un peu plus de lime. Le Grand Marnier, à base de cognac, est plus riche et convient très bien au Sidecar.</p>\n<h2>Le givre de sel ou de sucre</h2>\n<p>La Margarita se sert avec un bord givré de sel, le Sidecar avec un bord de sucre. Frottez un quartier de lime ou de citron sur l’extérieur du bord seulement, puis roulez-le dans le sel ou le sucre : chaque gorgée reste au choix. Pour la cousine plus simple de la Margarita, sans liqueur d’orange, voyez {{guide:margarita-tommys}}.</p>",
+  "faq": [
+   [
+    "Le Cointreau est-il un triple sec?",
+    "Oui. Le Cointreau est une marque de triple sec, une liqueur d’orange incolore. Il est plus sec et plus fort que la plupart des autres triples secs."
+   ],
+   [
+    "Que faire avec du triple sec?",
+    "La Margarita, le Cosmopolitan, le Sidecar et le Mai tai sont les classiques. Le triple sec entre aussi dans le Long Island iced tea et le Kamikaze."
+   ],
+   [
+    "Par quoi remplacer le triple sec?",
+    "Par une autre liqueur d’orange comme le Grand Marnier ou un curaçao. Pour une Margarita sans triple sec, essayez la Tommy’s margarita, sucrée au sirop d’agave."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cócteles con triple seco: Margarita, Cosmopolitan, Sidecar — Dernier Verre",
+  "desc": "Qué hacer con triple seco o Cointreau: la Margarita, el Cosmopolitan, el Sidecar y el Mai tai, con medidas exactas en ml y oz.",
+  "nav": "Cócteles con triple seco",
+  "h1": "Cócteles con triple seco.",
+  "lead": "El triple seco es un licor de naranja, y el Cointreau es su marca más conocida. Endulza y perfuma algunos de los sours más famosos: aquí tienes {n}.",
+  "body": "<h2>Destilado, naranja, cítrico</h2>\n<p>Tres de estos cócteles comparten estructura: un destilado base, triple seco y un cítrico fresco, agitados con fuerza y servidos sin hielo. Con tequila y lima es una {{recipe:margarita}} (50, 20 y 25 ml); con coñac y limón, un {{recipe:sidecar}} (50, 20 y 20 ml); con vodka, lima y zumo de arándano rojo, un {{recipe:cosmopolitan}}. En el {{recipe:mai-tai}}, una dosis menor de triple seco se une a dos rones, lima y sirope de horchata (orgeat).</p>\n<h2>¿Qué licor de naranja?</h2>\n<p>Bajo el nombre «triple seco» la calidad varía mucho. El Cointreau, de 40 %, es seco e intensamente anaranjado, y es la referencia de estas recetas. Los triples secos más baratos suelen ser más dulces y flojos; si usas uno, quizá quieras un poco más de lima. El Grand Marnier, elaborado con coñac, es más rico y va muy bien en el Sidecar.</p>\n<h2>El borde de sal o de azúcar</h2>\n<p>La Margarita lleva el borde escarchado con sal y el Sidecar con azúcar. Frota una cuña de lima o limón solo por la parte exterior del borde y pásalo por la sal o el azúcar: así cada sorbo queda a tu elección. Para la prima más sencilla de la Margarita, sin licor de naranja, consulta {{guide:margarita-tommys}}.</p>",
+  "faq": [
+   [
+    "¿El Cointreau es un triple seco?",
+    "Sí. El Cointreau es una marca de triple seco, un licor de naranja transparente. Es más seco y más fuerte que la mayoría de los triples secos."
+   ],
+   [
+    "¿Qué puedo hacer con triple seco?",
+    "La Margarita, el Cosmopolitan, el Sidecar y el Mai tai son los clásicos. El triple seco también entra en el Long Island iced tea y el Kamikaze."
+   ],
+   [
+    "¿Con qué se puede sustituir el triple seco?",
+    "Con otro licor de naranja, como el Grand Marnier o un curaçao. Para una Margarita sin él, prueba la Tommy’s margarita, endulzada con sirope de agave."
+   ]
+  ]
+ }
+}

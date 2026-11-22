@@ -1,0 +1,89 @@
+{
+ "order": 4,
+ "group": "practical",
+ "published": "2026-11-21",
+ "recipes": [],
+ "slug": {
+  "en": "cocktail-glasses",
+  "fr": "verres-a-cocktail",
+  "es": "vasos-de-coctel"
+ },
+ "en": {
+  "title": "Cocktail glasses: which glass for which drink — Dernier Verre",
+  "desc": "Coupe, martini, old fashioned, highball, flute, wine glass, tiki and copper mug: what each cocktail glass is for, and the three to buy first.",
+  "nav": "Cocktail glasses",
+  "h1": "Cocktail glasses.",
+  "lead": "A glass is not just decoration: its size, shape and stem decide how cold a drink stays and how its aroma reaches you. Eight shapes cover every recipe on this site.",
+  "body": "<h2>The logic</h2>\n<p>Drinks served <strong>without ice</strong> go in a stemmed glass, so your hand doesn’t warm them. Short drinks <strong>on ice</strong> go in a heavy tumbler. <strong>Long drinks</strong> topped with something fizzy go in a tall, narrow glass that keeps the bubbles. Everything else is a variation on those three ideas.</p>\n<h2>Coupe</h2>\n<p>The shallow, rounded bowl on a stem is the workhorse for anything shaken or stirred and served straight up. Its wide mouth opens up the aroma, and its curved rim is harder to spill than a V-shaped martini glass. Chill it before pouring. It is the most used glass on this site, from the {{recipe:daiquiri}} to the {{recipe:manhattan}}.</p>\n{{tiles_glass:coupe}}\n<h2>Martini glass</h2>\n<p>The classic cone on a long stem. It does the same job as a coupe — a cold drink without ice — with more flair and a little more risk of spilling. Use it for the {{recipe:dry-martini}} and the {{recipe:cosmopolitan}}; a coupe works for both if you don’t have one.</p>\n{{tiles_glass:martini}}\n<h2>Old fashioned glass</h2>\n<p>Also called a rocks glass or tumbler: short, wide and heavy-bottomed, made for spirit-forward drinks over ice, often one large cube. The thick base lets you build or muddle straight in it, as for the {{recipe:caipirinha}}. It holds the {{recipe:negroni}}, the {{recipe:old-fashioned}} and most sours served on the rocks.</p>\n{{tiles_glass:rocks}}\n<h2>Highball glass</h2>\n<p>Tall and straight, roughly 300 to 350 ml. Its narrow shape keeps carbonation longer and leaves room for plenty of ice plus a topper of tonic, soda water or juice. It is the glass for the {{recipe:gin-tonic}}, the {{recipe:mojito}}, the {{recipe:paloma}} and the {{recipe:caesar}}.</p>\n{{tiles_glass:highball}}\n<h2>Flute</h2>\n<p>Tall and slender on a stem, the flute shows off a stream of bubbles and limits how much surface the sparkling wine has to lose its fizz. It suits drinks topped or made with champagne or prosecco, like the {{recipe:french-75}} and the {{recipe:mimosa}}. See also: {{collection:sparkling}}.</p>\n{{tiles_glass:flute}}\n<h2>Wine glass</h2>\n<p>A large, round wine glass is the traditional home of the spritz. It holds a generous pour plus plenty of ice, and its bowl gathers the aromas of the bitter or floral liqueur. Use it for the {{recipe:aperol-spritz}} and the {{recipe:hugo}}.</p>\n{{tiles_glass:vin}}\n<h2>Tiki glass</h2>\n<p>The playful ceramic or glass vessel of tropical drinks. Any tall glass works just as well, but frozen drinks like the {{recipe:pina-colada}} look the part in one.</p>\n{{tiles_glass:tiki}}\n<h2>Copper mug</h2>\n<p>The signature of the {{recipe:moscow-mule}}. Metal takes on the cold of the ice quickly, so the outside frosts and the drink feels extra cold in your hand. Prefer mugs lined with stainless steel or tin inside, especially with acidic lime juice.</p>\n{{tiles_glass:cuivre}}\n<h2>The three to own first</h2>\n<p>Start with <strong>coupes</strong>, <strong>old fashioned glasses</strong> and <strong>highball glasses</strong>. Together they cover more than three quarters of the recipes here, and they stand in well for the rest: a coupe for a martini, a highball for a mule or a tiki drink, a white wine glass for a spritz or a flute drink. Add flutes if you serve a lot of bubbles. For the right methods, see {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "What glass is used for a cocktail served without ice?",
+    "A stemmed glass, usually a coupe or a martini glass, chilled beforehand. The stem keeps your hand from warming the drink."
+   ],
+   [
+    "What is the difference between a highball and an old fashioned glass?",
+    "A highball is tall and narrow, for long drinks topped with something fizzy. An old fashioned glass is short and wide, for strong drinks served over ice."
+   ],
+   [
+    "Do I need a copper mug for a Moscow mule?",
+    "No. It keeps the drink very cold and is traditional, but a highball glass full of ice works fine."
+   ],
+   [
+    "Which cocktail glasses should I buy first?",
+    "Coupes, old fashioned glasses and highball glasses. They cover most classic cocktails and can stand in for the other shapes."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Verres à cocktail : quel verre pour quel cocktail — Dernier Verre",
+  "desc": "Coupe, verre à martini, old fashioned, highball, flûte, verre à vin, tiki et tasse en cuivre : à quoi sert chaque verre, et les trois à acheter d’abord.",
+  "nav": "Verres à cocktail",
+  "h1": "Verres à cocktail.",
+  "lead": "Un verre n’est pas qu’une question de look : sa taille, sa forme et son pied décident de la température du cocktail et de la façon dont ses arômes vous parviennent. Huit formes suffisent pour toutes les recettes de ce site.",
+  "body": "<h2>La logique</h2>\n<p>Un cocktail servi <strong>sans glace</strong> va dans un verre à pied, pour que votre main ne le réchauffe pas. Un cocktail court <strong>sur glace</strong> va dans un gobelet épais. Un <strong>long drink</strong> complété d’une boisson pétillante va dans un verre haut et étroit, qui garde les bulles. Tout le reste est une variation de ces trois idées.</p>\n<h2>Coupe</h2>\n<p>Ce bol peu profond et arrondi, monté sur un pied, est le verre à tout faire des cocktails secoués ou remués servis sans glace. Son ouverture large libère les arômes, et son rebord courbé renverse moins qu’un verre à martini en V. Refroidissez-la avant de verser. C’est le verre le plus utilisé de ce site, du {{recipe:daiquiri}} au {{recipe:manhattan}}.</p>\n{{tiles_glass:coupe}}\n<h2>Verre à martini</h2>\n<p>Le cône classique sur un long pied. Il fait le même travail que la coupe — un cocktail froid sans glace — avec plus de panache et un peu plus de risque de renverser. Servez-y le {{recipe:dry-martini}} et le {{recipe:cosmopolitan}}; une coupe fait très bien l’affaire si vous n’en avez pas.</p>\n{{tiles_glass:martini}}\n<h2>Verre old fashioned</h2>\n<p>Aussi appelé verre à whisky ou tumbler : court, large et au fond épais, fait pour les cocktails corsés sur glace, souvent sur un gros glaçon. Sa base solide permet de piler ou de monter le cocktail directement dedans, comme pour la {{recipe:caipirinha}}. Il accueille le {{recipe:negroni}}, l’{{recipe:old-fashioned}} et la plupart des sours servis sur glace.</p>\n{{tiles_glass:rocks}}\n<h2>Verre highball</h2>\n<p>Haut et droit, d’environ 300 à 350 ml. Sa forme étroite garde les bulles plus longtemps et laisse de la place pour beaucoup de glace et un allongeur : tonic, eau gazeuse ou jus. C’est le verre du {{recipe:gin-tonic}}, du {{recipe:mojito}}, de la {{recipe:paloma}} et du {{recipe:caesar}}.</p>\n{{tiles_glass:highball}}\n<h2>Flûte</h2>\n<p>Haute et élancée sur son pied, la flûte met en valeur le filet de bulles et réduit la surface par où le mousseux perd son pétillant. Elle convient aux cocktails faits ou complétés de champagne ou de prosecco, comme le {{recipe:french-75}} et le {{recipe:mimosa}}. Voyez aussi : {{collection:sparkling}}.</p>\n{{tiles_glass:flute}}\n<h2>Verre à vin</h2>\n<p>Le grand verre à vin rond est la maison traditionnelle du spritz. Il reçoit une bonne quantité de cocktail et beaucoup de glace, et son bol concentre les arômes de la liqueur amère ou florale. Utilisez-le pour l’{{recipe:aperol-spritz}} et le {{recipe:hugo}}.</p>\n{{tiles_glass:vin}}\n<h2>Verre tiki</h2>\n<p>Le contenant ludique, en céramique ou en verre, des cocktails tropicaux. N’importe quel grand verre fait aussi bien l’affaire, mais une {{recipe:pina-colada}} glacée y a tout de suite plus d’allure.</p>\n{{tiles_glass:tiki}}\n<h2>Tasse en cuivre</h2>\n<p>La signature du {{recipe:moscow-mule}}. Le métal prend vite le froid de la glace : l’extérieur se couvre de buée et le cocktail paraît encore plus froid en main. Choisissez une tasse doublée d’acier inoxydable ou d’étain à l’intérieur, surtout avec un ingrédient acide comme le jus de lime.</p>\n{{tiles_glass:cuivre}}\n<h2>Les trois à avoir en premier</h2>\n<p>Commencez par des <strong>coupes</strong>, des <strong>verres old fashioned</strong> et des <strong>verres highball</strong>. Ensemble, ils couvrent plus des trois quarts des recettes du site et remplacent bien les autres : une coupe pour un martini, un highball pour un mule ou un cocktail tiki, un verre à vin blanc pour un spritz ou un cocktail à la flûte. Ajoutez des flûtes si vous servez souvent des bulles. Pour les bonnes méthodes, voyez le guide {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "Dans quel verre sert-on un cocktail sans glace?",
+    "Dans un verre à pied, généralement une coupe ou un verre à martini, refroidi d’avance. Le pied empêche la main de réchauffer le cocktail."
+   ],
+   [
+    "Quelle est la différence entre un verre highball et un verre old fashioned?",
+    "Le highball est haut et étroit, pour les long drinks complétés d’une boisson pétillante. Le old fashioned est court et large, pour les cocktails corsés servis sur glace."
+   ],
+   [
+    "Faut-il une tasse en cuivre pour un Moscow mule?",
+    "Non. Elle garde le cocktail très froid et fait partie de la tradition, mais un verre highball rempli de glace fonctionne très bien."
+   ],
+   [
+    "Quels verres à cocktail acheter en premier?",
+    "Des coupes, des verres old fashioned et des verres highball. Ils couvrent la plupart des classiques et remplacent bien les autres formes."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Vasos y copas de cóctel: cuál usar para cada bebida — Dernier Verre",
+  "desc": "Copa coupé, de martini, vaso old fashioned, highball, flauta, copa de vino, tiki y taza de cobre: para qué sirve cada uno y los tres que conviene tener.",
+  "nav": "Vasos de cóctel",
+  "h1": "Vasos de cóctel.",
+  "lead": "Un vaso no es solo estética: su tamaño, su forma y su tallo deciden cuánto tiempo se mantiene frío un cóctel y cómo te llegan sus aromas. Con ocho formas cubres todas las recetas de esta web.",
+  "body": "<h2>La lógica</h2>\n<p>Los cócteles servidos <strong>sin hielo</strong> van en copa con tallo, para que la mano no los caliente. Los cortos <strong>con hielo</strong>, en un vaso bajo y pesado. Los <strong>tragos largos</strong> completados con algo con burbujas, en un vaso alto y estrecho que conserva el gas. Todo lo demás son variaciones de estas tres ideas.</p>\n<h2>Copa coupé</h2>\n<p>El cuenco poco profundo y redondeado sobre un tallo es la copa para todo lo agitado o removido que se sirve sin hielo. Su boca ancha abre los aromas, y su borde curvo derrama menos que una copa de martini en forma de V. Enfríala antes de servir. Es la copa más usada de esta web, del {{recipe:daiquiri}} al {{recipe:manhattan}}.</p>\n{{tiles_glass:coupe}}\n<h2>Copa de martini</h2>\n<p>El cono clásico sobre un tallo largo. Cumple la misma función que la coupé —un cóctel frío sin hielo— con más estilo y algo más de riesgo de derramar. Úsala para el {{recipe:dry-martini}} y el {{recipe:cosmopolitan}}; si no tienes, una coupé sirve perfectamente.</p>\n{{tiles_glass:martini}}\n<h2>Vaso old fashioned</h2>\n<p>También llamado vaso bajo o de whisky: corto, ancho y de fondo grueso, pensado para cócteles con mucho destilado y hielo, a menudo un solo cubo grande. Su base sólida permite machacar o montar directamente dentro, como en la {{recipe:caipirinha}}. En él van el {{recipe:negroni}}, el {{recipe:old-fashioned}} y casi todos los sours servidos con hielo.</p>\n{{tiles_glass:rocks}}\n<h2>Vaso highball</h2>\n<p>Alto y recto, de unos 300 a 350 ml. Su forma estrecha conserva el gas más tiempo y deja sitio para mucho hielo y para completar con tónica, agua con gas o zumo. Es el vaso del {{recipe:gin-tonic}}, el {{recipe:mojito}}, la {{recipe:paloma}} y el {{recipe:caesar}}.</p>\n{{tiles_glass:highball}}\n<h2>Copa flauta</h2>\n<p>Alta y esbelta sobre su tallo, la flauta luce el hilo de burbujas y reduce la superficie por la que el espumoso pierde el gas. Va con los cócteles hechos o completados con champán o prosecco, como el {{recipe:french-75}} y la {{recipe:mimosa}}. Mira también: {{collection:sparkling}}.</p>\n{{tiles_glass:flute}}\n<h2>Copa de vino</h2>\n<p>La copa de vino grande y redonda es la casa tradicional del spritz. Admite una buena cantidad de bebida y mucho hielo, y su cuenco concentra los aromas del licor amargo o floral. Úsala para el {{recipe:aperol-spritz}} y el {{recipe:hugo}}.</p>\n{{tiles_glass:vin}}\n<h2>Vaso tiki</h2>\n<p>El recipiente divertido, de cerámica o cristal, de los cócteles tropicales. Cualquier vaso alto funciona igual de bien, pero una {{recipe:pina-colada}} helada luce más en uno.</p>\n{{tiles_glass:tiki}}\n<h2>Taza de cobre</h2>\n<p>La seña de identidad del {{recipe:moscow-mule}}. El metal coge rápido el frío del hielo, así que el exterior se empaña y la bebida se siente aún más fría en la mano. Elige tazas forradas por dentro de acero inoxidable o estaño, sobre todo con un ingrediente ácido como el zumo de lima.</p>\n{{tiles_glass:cuivre}}\n<h2>Los tres que conviene tener primero</h2>\n<p>Empieza por <strong>copas coupé</strong>, <strong>vasos old fashioned</strong> y <strong>vasos highball</strong>. Juntos cubren más de tres cuartas partes de las recetas de esta web y sustituyen bien al resto: una coupé para un martini, un highball para un mule o un cóctel tiki, una copa de vino blanco para un spritz o un cóctel de flauta. Añade flautas si sirves burbujas a menudo. Para los métodos, consulta la guía {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "¿En qué vaso se sirve un cóctel sin hielo?",
+    "En una copa con tallo, normalmente una coupé o una copa de martini, enfriada de antemano. El tallo evita que la mano caliente la bebida."
+   ],
+   [
+    "¿Qué diferencia hay entre un vaso highball y un old fashioned?",
+    "El highball es alto y estrecho, para tragos largos completados con algo con gas. El old fashioned es bajo y ancho, para cócteles fuertes servidos con hielo."
+   ],
+   [
+    "¿Hace falta una taza de cobre para un Moscow mule?",
+    "No. Mantiene la bebida muy fría y es lo tradicional, pero un vaso highball lleno de hielo funciona perfectamente."
+   ],
+   [
+    "¿Qué vasos de cóctel conviene comprar primero?",
+    "Copas coupé, vasos old fashioned y vasos highball. Cubren la mayoría de los clásicos y sustituyen bien a las demás formas."
+   ]
+  ]
+ }
+}

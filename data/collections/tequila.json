@@ -1,0 +1,45 @@
+{
+ "order": 5,
+ "group": "base",
+ "match": {"base": ["tequila"]},
+ "slug": {"en": "tequila", "fr": "tequila", "es": "tequila"},
+ "en": {
+  "title": "{n} tequila cocktails: margarita, paloma and more — Dernier Verre",
+  "desc": "{n} tequila and mezcal cocktail recipes with exact measures: the margarita, Tommy's margarita, paloma and Oaxaca old fashioned, in ml and oz.",
+  "nav": "Tequila cocktails",
+  "h1": "Tequila cocktails.",
+  "lead": "Bright, peppery and green, tequila loves lime and grapefruit. Here are {n} tequila cocktails, from the patio paloma to a smoky, stirred old fashioned.",
+  "body": "<h2>Choose 100% agave</h2>\n<p>Every recipe here uses tequila blanco, the unaged kind. Look for “100% agave” on the label: tequilas without it can be blended with other sugars and taste harsher. A blanco keeps the cooked-agave, peppery character that makes a {{recipe:margarita}} taste like a margarita.</p>\n<h2>Three ways with lime</h2>\n<p>The classic {{recipe:margarita}} balances 50 ml of tequila with 20 ml of triple sec and 25 ml of lime juice, often in a salt-rimmed glass. The {{recipe:tommys-margarita}} drops the orange liqueur for agave syrup, so the tequila tastes even more of itself — {{guide:margarita-tommys}} compares the two. The {{recipe:paloma}} is the easy one: tequila, grapefruit and lime juice over ice, topped with soda water and a pinch of salt.</p>\n<h2>A stirred tequila drink</h2>\n<p>The {{recipe:oaxaca-old-fashioned}} builds an old fashioned on 45 ml of tequila and 15 ml of mezcal, with agave syrup and Angostura. The mezcal brings smoke without taking over. Stir it with ice and serve over a large cube with an orange zest. It is the one to make for someone who thinks tequila is only for shots.</p>",
+  "faq": [
+   ["What is the easiest tequila cocktail?", "The paloma: tequila, grapefruit juice and lime juice over ice, topped with soda water. It is built in the glass, with no shaker."],
+   ["Which tequila is best for a margarita?", "A 100% agave tequila blanco. Aged tequilas (reposado, añejo) work, but they hide the fresh, peppery taste that suits lime."],
+   ["What is the difference between tequila and mezcal?", "Both are distilled from agave. Most mezcal is made from agave roasted in earth pits, which gives it a smoky taste; tequila comes from blue agave and is usually cleaner."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails à la tequila : margarita, paloma et plus — Dernier Verre",
+  "desc": "{n} recettes de cocktails à la tequila et au mezcal avec doses exactes : margarita, Tommy's margarita, paloma et Oaxaca old fashioned, en ml et en oz.",
+  "nav": "Cocktails à la tequila",
+  "h1": "Cocktails à la tequila.",
+  "lead": "Vive, poivrée et végétale, la tequila adore la lime et le pamplemousse. Voici {n} cocktails à la tequila, de la paloma de terrasse à un old fashioned fumé et remué.",
+  "body": "<h2>Choisissez 100 % agave</h2>\n<p>Toutes les recettes de cette page utilisent de la tequila blanco, non vieillie. Cherchez la mention « 100 % agave » sur l’étiquette : les tequilas qui ne l’ont pas peuvent contenir d’autres sucres et goûtent plus dur. Une blanco garde le caractère poivré d’agave cuit qui fait qu’une {{recipe:margarita}} goûte vraiment la margarita.</p>\n<h2>Trois façons avec la lime</h2>\n<p>La {{recipe:margarita}} classique équilibre 50 ml de tequila, 20 ml de triple sec et 25 ml de jus de lime, souvent dans un verre givré au sel. La {{recipe:tommys-margarita}} remplace la liqueur d’orange par du sirop d’agave, pour que la tequila ressorte encore plus — {{guide:margarita-tommys}} compare les deux. La {{recipe:paloma}} est la plus simple : tequila, jus de pamplemousse et de lime sur glace, complétés d’eau gazeuse et d’une pincée de sel.</p>\n<h2>Une tequila remuée</h2>\n<p>L’{{recipe:oaxaca-old-fashioned}} bâtit un old fashioned sur 45 ml de tequila et 15 ml de mezcal, avec du sirop d’agave et de l’Angostura. Le mezcal apporte une touche fumée sans tout couvrir. Remuez-le avec de la glace et servez-le sur un gros glaçon avec un zeste d’orange. C’est le cocktail à servir à ceux qui pensent que la tequila, c’est seulement pour les shooters.</p>",
+  "faq": [
+   ["Quel est le cocktail à la tequila le plus facile?", "La paloma : tequila, jus de pamplemousse et jus de lime sur glace, complétés d’eau gazeuse. Elle se monte directement dans le verre, sans shaker."],
+   ["Quelle tequila pour une margarita?", "Une tequila blanco 100 % agave. Les tequilas vieillies (reposado, añejo) fonctionnent, mais elles masquent le goût frais et poivré qui va si bien avec la lime."],
+   ["Quelle est la différence entre la tequila et le mezcal?", "Les deux sont distillés à partir d’agave. La plupart des mezcals sont faits d’agave rôti dans des fosses en terre, d’où leur goût fumé; la tequila vient de l’agave bleu et est généralement plus nette."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con tequila: margarita, paloma y más — Dernier Verre",
+  "desc": "{n} recetas de cócteles con tequila y mezcal con medidas exactas: margarita, Tommy's margarita, paloma y Oaxaca old fashioned, en ml y oz.",
+  "nav": "Cócteles con tequila",
+  "h1": "Cócteles con tequila.",
+  "lead": "Viva, picante y vegetal, la tequila adora la lima y el pomelo. Aquí tienes {n} cócteles con tequila, de la paloma de terraza a un old fashioned ahumado y removido.",
+  "body": "<h2>Elige 100 % agave</h2>\n<p>Todas las recetas de esta página usan tequila blanco, sin envejecer. Busca «100 % agave» en la etiqueta: las tequilas que no lo indican pueden llevar otros azúcares y saben más ásperas. Un blanco conserva el carácter picante del agave cocido que hace que una {{recipe:margarita}} sepa de verdad a margarita.</p>\n<h2>Tres formas con lima</h2>\n<p>La {{recipe:margarita}} clásica equilibra 50 ml de tequila, 20 ml de triple seco y 25 ml de zumo de lima, a menudo en un vaso con el borde escarchado de sal. La {{recipe:tommys-margarita}} cambia el licor de naranja por sirope de agave para que la tequila destaque aún más; {{guide:margarita-tommys}} compara las dos. La {{recipe:paloma}} es la más sencilla: tequila, zumo de pomelo y de lima sobre hielo, completados con agua con gas y una pizca de sal.</p>\n<h2>Una tequila removida</h2>\n<p>El {{recipe:oaxaca-old-fashioned}} construye un old fashioned con 45 ml de tequila y 15 ml de mezcal, sirope de agave y Angostura. El mezcal aporta un toque ahumado sin taparlo todo. Remuévelo con hielo y sírvelo sobre un cubito grande con una piel de naranja. Es el cóctel para quien cree que la tequila solo sirve para chupitos.</p>",
+  "faq": [
+   ["¿Cuál es el cóctel con tequila más fácil?", "La paloma: tequila, zumo de pomelo y zumo de lima sobre hielo, completados con agua con gas. Se monta en el vaso, sin coctelera."],
+   ["¿Qué tequila es mejor para una margarita?", "Un tequila blanco 100 % agave. Los envejecidos (reposado, añejo) funcionan, pero tapan el sabor fresco y picante que tan bien va con la lima."],
+   ["¿Qué diferencia hay entre tequila y mezcal?", "Los dos se destilan de agave. La mayoría de los mezcales se hacen con agave asado en hornos de tierra, de ahí su sabor ahumado; la tequila viene del agave azul y suele ser más limpia."]
+  ]
+ }
+}

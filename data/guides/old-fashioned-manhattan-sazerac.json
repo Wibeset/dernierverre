@@ -1,0 +1,93 @@
+{
+ "order": 12,
+ "group": "compare",
+ "published": "2026-11-21",
+ "recipes": [
+  "old-fashioned",
+  "manhattan",
+  "sazerac"
+ ],
+ "slug": {
+  "en": "old-fashioned-vs-manhattan-vs-sazerac",
+  "fr": "old-fashioned-vs-manhattan-vs-sazerac",
+  "es": "old-fashioned-vs-manhattan-vs-sazerac"
+ },
+ "en": {
+  "title": "Old fashioned vs Manhattan vs Sazerac: the difference — Dernier Verre",
+  "desc": "Old fashioned, Manhattan or Sazerac? Three stirred whiskey classics: sugar and Angostura, sweet vermouth, or Peychaud’s and absinthe. Side by side.",
+  "nav": "Old fashioned vs Manhattan",
+  "h1": "Old fashioned vs Manhattan.",
+  "lead": "All three are stirred whiskey drinks with bitters, and the difference is what softens the whiskey. The old fashioned uses a little sugar syrup and Angostura bitters, served over a big ice cube. The Manhattan uses sweet vermouth instead of sugar, and is served up in a coupe. The Sazerac is the old fashioned’s New Orleans cousin: rye, sugar and Peychaud’s bitters in a glass rinsed with absinthe, served without ice.",
+  "body": "<h2>Side by side</h2>\n{{compare:old-fashioned,manhattan,sazerac}}\n<h2>How they taste</h2>\n<p>The {{recipe:old-fashioned}} is the whiskey with the edges taken off: 60 ml of bourbon, 7.5 ml of simple syrup and two dashes of Angostura, finished with an orange zest. Sweet, warm, spiced, and as good as the bourbon you use.</p>\n<p>The {{recipe:manhattan}} replaces the sugar with 20 ml of sweet vermouth for 50 ml of rye. The vermouth brings wine, herbs and dark fruit, so the drink is silkier and more aromatic, with the spice of rye underneath. A maraschino cherry finishes it.</p>\n<p>The {{recipe:sazerac}} is the most aromatic of the three. Rye, a little syrup and three dashes of Peychaud’s bitters, which taste of anise and red fruit, in a glass coated with absinthe. The lemon zest on top keeps it bright. It is strong, dry and very fragrant.</p>\n<h2>How they are made</h2>\n<p>All three are stirred with ice for about 30 seconds, never shaken: there is no juice to aerate, and stirring keeps them clear and silky. Then they part ways. The old fashioned is strained over one large ice cube in an old fashioned glass. The Manhattan goes into a chilled coupe with no ice. For the Sazerac, rinse a chilled old fashioned glass with absinthe, pour out the excess, then strain the drink in, without ice. See {{guide:techniques}} for stirring.</p>\n<h2>Bourbon or rye?</h2>\n<p>On this site, the old fashioned uses bourbon, rounder and sweeter, while the Manhattan and the Sazerac use rye, spicier and drier. You can swap them in any of the three. For a Canadian twist, the {{recipe:old-fashioned-erable}} uses rye and maple syrup instead of sugar.</p>\n<h2>Which one to choose</h2>\n<ul>\n<li><strong>Your first whiskey cocktail:</strong> the old fashioned. Three ingredients, nothing to go wrong.</li>\n<li><strong>Before a nice dinner:</strong> the Manhattan, for its vermouth.</li>\n<li><strong>For something different, or after dinner:</strong> the Sazerac.</li>\n</ul>\n<p>More in {{collection:whisky}} and {{collection:digestif}}.</p>\n<h2>The recipes</h2>\n{{tiles:old-fashioned,manhattan,sazerac,old-fashioned-erable}}",
+  "faq": [
+   [
+    "What is the difference between an old fashioned and a Manhattan?",
+    "An old fashioned is whiskey, sugar and bitters on the rocks. A Manhattan replaces the sugar with sweet vermouth and is served up, without ice, in a coupe."
+   ],
+   [
+    "Is a Sazerac an old fashioned?",
+    "It is a close relative: rye, sugar and bitters, stirred. It differs by its Peychaud’s bitters, the absinthe rinse and being served without ice."
+   ],
+   [
+    "Which is the strongest?",
+    "All three are all-spirit drinks. The old fashioned and the Sazerac have the most whiskey (60 ml); the Manhattan has 50 ml of rye softened with 20 ml of vermouth."
+   ],
+   [
+    "Do I need absinthe for a Sazerac?",
+    "It is part of the recipe, but you only need a few drops to coat the glass. A pastis can stand in if you have no absinthe."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Old fashioned, Manhattan ou Sazerac : la différence — Dernier Verre",
+  "desc": "Old fashioned, Manhattan ou Sazerac? Trois classiques au whisky remués : sucre et Angostura, vermouth rouge, ou Peychaud’s et absinthe. Côte à côte.",
+  "nav": "Old fashioned vs Manhattan",
+  "h1": "Old fashioned vs Manhattan.",
+  "lead": "Ce sont trois cocktails au whisky remués, avec des bitters; ce qui change, c’est ce qui adoucit le whisky. L’old fashioned utilise un peu de sirop simple et de l’Angostura, et se sert sur un gros glaçon. Le Manhattan remplace le sucre par du vermouth rouge et se sert sans glace, dans une coupe. Le Sazerac est le cousin néo-orléanais de l’old fashioned : rye, sucre et bitters Peychaud’s dans un verre rincé à l’absinthe, servi sans glace.",
+  "body": "<h2>Côte à côte</h2>\n{{compare:old-fashioned,manhattan,sazerac}}\n<h2>En bouche</h2>\n<p>L’{{recipe:old-fashioned}}, c’est le whisky en plus rond : 60 ml de bourbon, 7,5 ml de sirop simple et deux traits d’Angostura, avec un zeste d’orange. Doux, chaleureux, épicé, et aussi bon que le bourbon choisi.</p>\n<p>Le {{recipe:manhattan}} remplace le sucre par 20 ml de vermouth rouge pour 50 ml de rye. Le vermouth apporte du vin, des herbes et des fruits noirs : le cocktail est plus soyeux et plus aromatique, avec le piquant du rye en dessous. Une cerise au marasquin le termine.</p>\n<p>Le {{recipe:sazerac}} est le plus parfumé des trois. Du rye, un peu de sirop et trois traits de bitters Peychaud’s, aux notes d’anis et de fruits rouges, dans un verre enrobé d’absinthe. Le zeste de citron garde le tout vif. Il est fort, sec et très aromatique.</p>\n<h2>La préparation</h2>\n<p>Les trois se remuent environ 30 secondes avec de la glace, jamais au shaker : il n’y a pas de jus à aérer, et remuer les garde limpides et soyeux. Ensuite, chacun sa voie. L’old fashioned se filtre sur un gros glaçon dans un verre old fashioned. Le Manhattan va dans une coupe froide, sans glace. Pour le Sazerac, rincez un verre old fashioned froid avec l’absinthe, jetez l’excédent, puis filtrez-y le cocktail, sans glace. Le guide {{guide:techniques}} explique comment bien remuer.</p>\n<h2>Bourbon ou rye?</h2>\n<p>Sur ce site, l’old fashioned se fait au bourbon, plus rond et plus doux, tandis que le Manhattan et le Sazerac utilisent le rye, plus épicé et plus sec. Vous pouvez les intervertir dans les trois recettes. Pour une version bien d’ici, l’{{recipe:old-fashioned-erable}} marie le rye et le sirop d’érable.</p>\n<h2>Lequel choisir</h2>\n<ul>\n<li><strong>Votre premier cocktail au whisky :</strong> l’old fashioned. Trois ingrédients, impossible de se tromper.</li>\n<li><strong>Avant un bon souper :</strong> le Manhattan, pour son vermouth.</li>\n<li><strong>Pour changer, ou en digestif :</strong> le Sazerac.</li>\n</ul>\n<p>D’autres idées dans {{collection:whisky}} et {{collection:digestif}}.</p>\n<h2>Les recettes</h2>\n{{tiles:old-fashioned,manhattan,sazerac,old-fashioned-erable}}",
+  "faq": [
+   [
+    "Quelle est la différence entre un old fashioned et un Manhattan?",
+    "L’old fashioned, c’est du whisky, du sucre et des bitters sur glace. Le Manhattan remplace le sucre par du vermouth rouge et se sert sans glace, dans une coupe."
+   ],
+   [
+    "Le Sazerac est-il un old fashioned?",
+    "C’est un proche parent : rye, sucre et bitters, remués. Il s’en distingue par ses bitters Peychaud’s, le rinçage à l’absinthe et le service sans glace."
+   ],
+   [
+    "Lequel est le plus fort?",
+    "Les trois ne contiennent que de l’alcool. L’old fashioned et le Sazerac ont le plus de whisky (60 ml); le Manhattan a 50 ml de rye adoucis par 20 ml de vermouth."
+   ],
+   [
+    "Faut-il de l’absinthe pour un Sazerac?",
+    "Elle fait partie de la recette, mais quelques gouttes suffisent pour enrober le verre. Un pastis peut la remplacer si vous n’en avez pas."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Old fashioned, Manhattan o Sazerac: la diferencia — Dernier Verre",
+  "desc": "¿Old fashioned, Manhattan o Sazerac? Tres clásicos de whisky removidos: azúcar y Angostura, vermut rojo, o Peychaud’s y absenta. Lado a lado.",
+  "nav": "Old fashioned vs Manhattan",
+  "h1": "Old fashioned vs Manhattan.",
+  "lead": "Los tres son cócteles de whisky removidos y con bitter; cambia lo que suaviza el whisky. El old fashioned lleva un poco de almíbar simple y Angostura, y se sirve sobre un cubito grande. El Manhattan cambia el azúcar por vermut rojo y se sirve sin hielo, en copa coupé. El Sazerac es el primo de Nueva Orleans del old fashioned: rye, azúcar y bitter Peychaud’s en un vaso enjuagado con absenta, servido sin hielo.",
+  "body": "<h2>Lado a lado</h2>\n{{compare:old-fashioned,manhattan,sazerac}}\n<h2>En boca</h2>\n<p>El {{recipe:old-fashioned}} es el whisky con las aristas limadas: 60 ml de bourbon, 7,5 ml de almíbar simple y dos golpes de Angostura, con una piel de naranja. Dulce, cálido, especiado, y tan bueno como el bourbon que uses.</p>\n<p>El {{recipe:manhattan}} cambia el azúcar por 20 ml de vermut rojo para 50 ml de rye. El vermut aporta vino, hierbas y fruta negra: el cóctel es más sedoso y aromático, con el picante del rye debajo. Lo remata una cereza al marrasquino.</p>\n<p>El {{recipe:sazerac}} es el más aromático de los tres. Rye, un poco de almíbar y tres golpes de bitter Peychaud’s, con notas de anís y fruta roja, en un vaso impregnado de absenta. La piel de limón lo mantiene vivo. Es fuerte, seco y muy perfumado.</p>\n<h2>Cómo se preparan</h2>\n<p>Los tres se remueven con hielo unos 30 segundos, nunca en coctelera: no hay zumo que airear, y removiendo quedan limpios y sedosos. Después, cada uno a lo suyo. El old fashioned se cuela sobre un cubito grande en un vaso old fashioned. El Manhattan va a una copa coupé fría, sin hielo. Para el Sazerac, enjuaga un vaso old fashioned frío con absenta, tira el exceso y cuela dentro el cóctel, sin hielo. La guía {{guide:techniques}} explica cómo remover bien.</p>\n<h2>¿Bourbon o rye?</h2>\n<p>En esta web, el old fashioned lleva bourbon, más redondo y dulce, mientras que el Manhattan y el Sazerac llevan rye, más especiado y seco. Puedes intercambiarlos en los tres. Para una versión canadiense, el {{recipe:old-fashioned-erable}} combina rye y sirope de arce.</p>\n<h2>Cuál elegir</h2>\n<ul>\n<li><strong>Tu primer cóctel de whisky:</strong> el old fashioned. Tres ingredientes y poco margen de error.</li>\n<li><strong>Antes de una buena cena:</strong> el Manhattan, por su vermut.</li>\n<li><strong>Para variar, o como digestivo:</strong> el Sazerac.</li>\n</ul>\n<p>Más ideas en {{collection:whisky}} y {{collection:digestif}}.</p>\n<h2>Las recetas</h2>\n{{tiles:old-fashioned,manhattan,sazerac,old-fashioned-erable}}",
+  "faq": [
+   [
+    "¿Qué diferencia hay entre un old fashioned y un Manhattan?",
+    "El old fashioned es whisky, azúcar y bitter con hielo. El Manhattan cambia el azúcar por vermut rojo y se sirve sin hielo, en copa coupé."
+   ],
+   [
+    "¿El Sazerac es un old fashioned?",
+    "Es un pariente cercano: rye, azúcar y bitter, removidos. Se distingue por el bitter Peychaud’s, el enjuague de absenta y que se sirve sin hielo."
+   ],
+   [
+    "¿Cuál es el más fuerte?",
+    "Los tres son solo alcohol. El old fashioned y el Sazerac llevan más whisky (60 ml); el Manhattan lleva 50 ml de rye suavizados con 20 ml de vermut."
+   ],
+   [
+    "¿Hace falta absenta para un Sazerac?",
+    "Forma parte de la receta, pero bastan unas gotas para impregnar el vaso. Si no tienes, un pastís puede sustituirla."
+   ]
+  ]
+ }
+}

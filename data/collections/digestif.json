@@ -1,0 +1,45 @@
+{
+ "order": 25,
+ "group": "occasion",
+ "match": {"occasion": ["digestif"]},
+ "slug": {"en": "after-dinner", "fr": "digestif", "es": "digestivo"},
+ "en": {
+  "title": "{n} after-dinner cocktails: nightcaps and dessert drinks — Dernier Verre",
+  "desc": "{n} after-dinner cocktail recipes: the espresso martini, the white Russian, the Sazerac, the sidecar and the old fashioned, with exact measures.",
+  "nav": "After-dinner cocktails",
+  "h1": "After-dinner cocktails.",
+  "lead": "Short, rich and meant to be sipped: drinks to linger over once the plates are cleared. {n} nightcaps, from coffee and cream to rye and cognac.",
+  "body": "<h2>Coffee and cream</h2>\n<p>The {{recipe:espresso-martini}} is the after-dinner drink that wakes you up: 50 ml of vodka, 20 ml of coffee liqueur, 30 ml of fresh espresso and a little simple syrup, shaken hard until a thick foam forms. Let the espresso cool for a minute first so it doesn’t melt the ice too fast. The {{recipe:white-russian}} goes the other way, built over ice with vodka, coffee liqueur and cream: no shaker, just a slow pour.</p>\n<h2>Classic nightcaps</h2>\n<p>A nightcap is usually spirit-forward and stirred. The {{recipe:old-fashioned}} and the {{recipe:old-fashioned-erable}} are the simplest: whisky, a touch of sweetness, bitters. The {{recipe:sazerac}} is their New Orleans relative, with rye, Peychaud’s bitters and a glass rinsed with absinthe. The {{recipe:oaxaca-old-fashioned}} swaps the whisky for tequila and a little smoky mezcal. Compare the whisky classics side by side in {{guide:old-fashioned-manhattan-sazerac}}.</p>\n<h2>Something brighter</h2>\n<p>If dessert was rich, the {{recipe:sidecar}} cuts through it: cognac, triple sec and lemon juice, shaken and served in a sugar-rimmed coupe. It’s strong, so keep the pour to one glass.</p>",
+  "faq": [
+   ["What is a digestif cocktail?", "A drink served after dinner, usually short and spirit-forward, sometimes with coffee or cream. The old fashioned, the Sazerac, the espresso martini and the white Russian are classic choices."],
+   ["What is a good cocktail to have with dessert?", "The espresso martini and the white Russian, which both use coffee liqueur, pair naturally with dessert or replace it. The sidecar suits fruit desserts."],
+   ["What is the difference between an old fashioned and a Sazerac?", "Both are whisky, sugar and bitters, stirred. The Sazerac uses rye and Peychaud’s bitters in a glass rinsed with absinthe, and is served without ice; the old fashioned uses bourbon and Angostura over ice."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails digestifs pour finir la soirée — Dernier Verre",
+  "desc": "{n} recettes de cocktails digestifs : espresso martini, White Russian, Sazerac, sidecar et old fashioned, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails digestifs",
+  "h1": "Cocktails digestifs.",
+  "lead": "Courts, riches et faits pour être sirotés : des cocktails pour s’attarder une fois la table desservie. {n} recettes, du café et de la crème au rye et au cognac.",
+  "body": "<h2>Café et crème</h2>\n<p>L’{{recipe:espresso-martini}} est le digestif qui réveille : 50 ml de vodka, 20 ml de liqueur de café, 30 ml d’espresso frais et un peu de sirop simple, secoués vigoureusement jusqu’à former une mousse épaisse. Laissez tiédir l’espresso une minute avant, pour qu’il ne fasse pas fondre la glace trop vite. Le {{recipe:white-russian}} prend le chemin inverse, monté sur glace avec vodka, liqueur de café et crème : pas de shaker, seulement un versage lent.</p>\n<h2>Les grands classiques de fin de soirée</h2>\n<p>Un digestif est le plus souvent corsé et remué. L’{{recipe:old-fashioned}} et l’{{recipe:old-fashioned-erable}} sont les plus simples : whisky, une touche sucrée, des bitters. Le {{recipe:sazerac}} est leur parent de La Nouvelle-Orléans, avec du rye, des Peychaud’s bitters et un verre rincé à l’absinthe. L’{{recipe:oaxaca-old-fashioned}} remplace le whisky par de la tequila et un peu de mezcal fumé. Comparez les classiques au whisky dans {{guide:old-fashioned-manhattan-sazerac}}.</p>\n<h2>Quelque chose de plus vif</h2>\n<p>Si le dessert était riche, le {{recipe:sidecar}} le tranche net : cognac, triple sec et jus de citron, secoués et servis dans une coupe givrée au sucre. Il est corsé : un verre suffit.</p>",
+  "faq": [
+   ["C’est quoi, un cocktail digestif?", "Un cocktail servi après le repas, généralement court et corsé, parfois au café ou à la crème. L’old fashioned, le Sazerac, l’espresso martini et le White Russian sont des choix classiques."],
+   ["Quel cocktail servir avec le dessert?", "L’espresso martini et le White Russian, tous deux à la liqueur de café, accompagnent naturellement le dessert ou le remplacent. Le sidecar va bien avec les desserts aux fruits."],
+   ["Quelle est la différence entre un old fashioned et un Sazerac?", "Les deux réunissent whisky, sucre et bitters, remués. Le Sazerac prend du rye et des Peychaud’s bitters dans un verre rincé à l’absinthe, et se sert sans glace; l’old fashioned prend du bourbon et de l’Angostura, sur glace."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles digestivos para la sobremesa — Dernier Verre",
+  "desc": "{n} recetas de cócteles digestivos para la sobremesa: espresso martini, White Russian, Sazerac, sidecar y old fashioned, con medidas exactas.",
+  "nav": "Cócteles digestivos",
+  "h1": "Cócteles digestivos.",
+  "lead": "Cortos, intensos y para tomar despacio: tragos para alargar la sobremesa. {n} recetas, del café y la nata al whisky de centeno y el coñac.",
+  "body": "<h2>Café y nata</h2>\n<p>El {{recipe:espresso-martini}} es el digestivo que despierta: 50 ml de vodka, 20 ml de licor de café, 30 ml de espresso recién hecho y un poco de almíbar simple, agitados con fuerza hasta que se forme una espuma espesa. Deja templar el espresso un minuto antes para que no derrita el hielo demasiado rápido. El {{recipe:white-russian}} va por el camino contrario, montado sobre hielo con vodka, licor de café y nata: sin coctelera, solo verter despacio.</p>\n<h2>Los clásicos de última copa</h2>\n<p>La última copa suele ser intensa y removida. El {{recipe:old-fashioned}} y el {{recipe:old-fashioned-erable}} son los más sencillos: whisky, un toque dulce y bitter. El {{recipe:sazerac}} es su pariente de Nueva Orleans, con whisky de centeno, bitter Peychaud’s y un vaso enjuagado con absenta. El {{recipe:oaxaca-old-fashioned}} cambia el whisky por tequila y un poco de mezcal ahumado. Compara los clásicos de whisky en {{guide:old-fashioned-manhattan-sazerac}}.</p>\n<h2>Algo más vivo</h2>\n<p>Si el postre ha sido contundente, el {{recipe:sidecar}} lo corta en seco: coñac, triple seco y zumo de limón, agitados y servidos en copa coupé escarchada con azúcar. Es fuerte, así que con una copa basta.</p>",
+  "faq": [
+   ["¿Qué es un cóctel digestivo?", "Un trago que se sirve después de comer, normalmente corto e intenso, a veces con café o nata. El old fashioned, el Sazerac, el espresso martini y el White Russian son opciones clásicas."],
+   ["¿Qué cóctel servir con el postre?", "El espresso martini y el White Russian, ambos con licor de café, acompañan el postre o lo sustituyen. El sidecar va bien con postres de fruta."],
+   ["¿En qué se diferencian el old fashioned y el Sazerac?", "Los dos son whisky, azúcar y bitter, removidos. El Sazerac lleva whisky de centeno y bitter Peychaud’s en un vaso enjuagado con absenta, y se sirve sin hielo; el old fashioned lleva bourbon y Angostura, con hielo."]
+  ]
+ }
+}

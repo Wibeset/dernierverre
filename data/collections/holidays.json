@@ -1,0 +1,48 @@
+{
+ "order": 20,
+ "group": "occasion",
+ "match": {"ids": ["french-75", "kir-royal", "mimosa", "bellini", "espresso-martini", "white-russian", "old-fashioned-erable", "manhattan", "negroni", "cosmopolitan", "pornstar-martini", "amaretto-sour", "sidecar", "clover-club", "shirley-temple"]},
+ "slug": {"en": "holiday", "fr": "fetes", "es": "navidad"},
+ "en": {
+  "title": "{n} holiday cocktails for Christmas and New Year’s Eve — Dernier Verre",
+  "desc": "{n} holiday cocktail recipes for Christmas and New Year’s Eve: bubbles for midnight, cozy after-dinner drinks and an alcohol-free option for everyone.",
+  "nav": "Holiday cocktails",
+  "h1": "Holiday cocktails.",
+  "lead": "Bubbles for the toast, something rich for after dinner, a red drink for the table and one everyone can have. {n} recipes for Christmas, New Year’s Eve and every party in between.",
+  "body": "<h2>Bubbles for midnight</h2>\n<p>For a crowd, the {{recipe:kir-royal}} is the easiest toast there is: 15 ml of crème de cassis in a flute, topped with 120 ml of chilled sparkling wine. The {{recipe:french-75}} takes a little more work — gin, lemon and syrup shaken, then topped with bubbles — and feels like a real cocktail. For a late brunch on the 25th or the 1st, a {{recipe:mimosa}} or a {{recipe:bellini}} needs no shaker at all. Keep the bottles in the fridge since morning, and open them only when you pour: sparkling wine never goes into a pitcher.</p>\n<h2>Batch before the guests arrive</h2>\n<p>Stirred drinks with no citrus keep beautifully, so mix them ahead. Combine the {{recipe:negroni}} or the {{recipe:manhattan}} for the whole evening in a bottle, multiplying each ingredient by the number of glasses, and store it in the fridge; stir over ice or pour over a large cube to serve. For shaken drinks like the {{recipe:cosmopolitan}} or the {{recipe:sidecar}}, squeeze the juice the same day and measure everything except the ice in advance.</p>\n<h2>After dinner, and for everyone</h2>\n<p>When dessert comes out, an {{recipe:espresso-martini}} wakes the table up and a {{recipe:white-russian}} replaces dessert altogether. The {{recipe:old-fashioned-erable}}, with rye and maple syrup, is a slow drink for the fireplace. And plan for the drivers, the kids and anyone skipping alcohol: the {{recipe:shirley-temple}} is red, festive and ready in a minute. There are more in {{collection:mocktails}}.</p>",
+  "faq": [
+   ["What is a good cocktail for Christmas?", "Something with bubbles for the toast, like a kir royal or a French 75, and something warming for later, like an old fashioned with maple syrup or a white Russian. Add one alcohol-free drink, such as a Shirley Temple, so everyone can raise a glass."],
+   ["What cocktail should I serve on New Year’s Eve?", "A sparkling cocktail for midnight: the kir royal is the quickest for a crowd, the French 75 the most festive. Keep the sparkling wine cold and pour it glass by glass."],
+   ["Which holiday cocktails can I make ahead?", "Stirred drinks with no juice — the Negroni and the Manhattan — can be batched in a bottle and kept in the fridge. Shaken drinks are best with juice squeezed the same day, and sparkling wine is always added at the last moment."],
+   ["Is there a festive alcohol-free cocktail?", "The Shirley Temple: ginger ale, grenadine and a little lime juice, bright red in a tall glass. The other alcohol-free drinks on this site work too."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails des Fêtes : Noël et jour de l’An — Dernier Verre",
+  "desc": "{n} recettes de cocktails pour le temps des Fêtes : des bulles pour minuit, des cocktails de Noël réconfortants et une option sans alcool pour tous.",
+  "nav": "Cocktails des Fêtes",
+  "h1": "Cocktails des Fêtes.",
+  "lead": "Des bulles pour trinquer, quelque chose de riche après le repas, un cocktail rouge pour la table et un verre que tout le monde peut boire. {n} recettes pour Noël, le jour de l’An et tous les partys entre les deux.",
+  "body": "<h2>Des bulles pour minuit</h2>\n<p>Pour un groupe, le {{recipe:kir-royal}} est le toast le plus simple qui soit : 15 ml de crème de cassis dans une flûte, complétés de 120 ml de mousseux bien froid. Le {{recipe:french-75}} demande un peu plus d’effort — gin, citron et sirop au shaker, puis les bulles — et a tout d’un vrai cocktail du jour de l’An. Pour un brunch le 25 ou le 1er, un {{recipe:mimosa}} ou un {{recipe:bellini}} se font sans shaker. Gardez les bouteilles au frigo depuis le matin et ouvrez-les seulement pour servir : le mousseux ne va jamais dans un pichet.</p>\n<h2>Préparez avant l’arrivée des invités</h2>\n<p>Les cocktails remués sans agrumes se conservent très bien : faites-les d’avance. Mélangez le {{recipe:negroni}} ou le {{recipe:manhattan}} pour toute la soirée dans une bouteille, en multipliant chaque ingrédient par le nombre de verres, et gardez-la au frigo; servez sur un gros glaçon ou remuez sur glace. Pour les cocktails au shaker comme le {{recipe:cosmopolitan}} ou le {{recipe:sidecar}}, pressez les jus le jour même et mesurez tout d’avance, sauf la glace.</p>\n<h2>Après le repas, et pour tout le monde</h2>\n<p>Au dessert, un {{recipe:espresso-martini}} réveille la tablée et un {{recipe:white-russian}} remplace carrément le gâteau. L’{{recipe:old-fashioned-erable}}, au rye et au sirop d’érable, est un cocktail de Noël à siroter devant le feu. Et pensez aux chauffeurs, aux enfants et à ceux qui ne boivent pas : le {{recipe:shirley-temple}} est rouge, festif et prêt en une minute. D’autres idées dans {{collection:mocktails}}.</p>",
+  "faq": [
+   ["Quel cocktail servir à Noël?", "Un cocktail pétillant pour trinquer, comme un kir royal ou un French 75, puis quelque chose de réconfortant, comme un old fashioned à l’érable ou un White Russian. Ajoutez une option sans alcool, comme le Shirley Temple, pour que tout le monde lève son verre."],
+   ["Quel cocktail pour le jour de l’An?", "Un cocktail aux bulles pour minuit : le kir royal est le plus rapide pour un groupe, le French 75 le plus festif. Gardez le mousseux bien froid et versez-le verre par verre."],
+   ["Quels cocktails des Fêtes peut-on préparer d’avance?", "Les cocktails remués sans jus, comme le Negroni et le Manhattan, se préparent en bouteille et se gardent au frigo. Pour les cocktails au shaker, pressez les agrumes le jour même; le mousseux, lui, s’ajoute toujours à la dernière minute."],
+   ["Existe-t-il un cocktail des Fêtes sans alcool?", "Le Shirley Temple : ginger ale, grenadine et un peu de jus de lime, rouge vif dans un grand verre. Les autres boissons sans alcool du site font aussi très bien l’affaire."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles para Navidad y Nochevieja — Dernier Verre",
+  "desc": "{n} recetas de cócteles navideños: burbujas para las campanadas, tragos para la sobremesa y una opción sin alcohol para todos.",
+  "nav": "Cócteles de Navidad",
+  "h1": "Cócteles de Navidad.",
+  "lead": "Burbujas para brindar, algo intenso para la sobremesa, un cóctel rojo para la mesa y uno que pueda tomar todo el mundo. {n} recetas para Nochebuena, Nochevieja y todas las fiestas de por medio.",
+  "body": "<h2>Burbujas para las campanadas</h2>\n<p>Para mucha gente, el {{recipe:kir-royal}} es el brindis más fácil: 15 ml de crema de casis en una copa flauta y 120 ml de cava bien frío encima. El {{recipe:french-75}} pide algo más de trabajo —ginebra, limón y almíbar en la coctelera, y luego las burbujas— y tiene todo de cóctel de Nochevieja. Para un brunch el día de Navidad o el 1 de enero, una {{recipe:mimosa}} o un {{recipe:bellini}} no necesitan coctelera. Mete las botellas en la nevera desde por la mañana y ábrelas solo al servir: el espumoso nunca va en la jarra.</p>\n<h2>Prepara antes de que lleguen</h2>\n<p>Los cócteles removidos sin cítricos se conservan muy bien, así que hazlos con antelación. Mezcla el {{recipe:negroni}} o el {{recipe:manhattan}} de toda la noche en una botella, multiplicando cada ingrediente por el número de vasos, y guárdala en la nevera; sirve sobre un cubito grande o remueve con hielo. Para los agitados, como el {{recipe:cosmopolitan}} o el {{recipe:sidecar}}, exprime los zumos ese mismo día y deja todo medido salvo el hielo.</p>\n<h2>Para la sobremesa, y para todos</h2>\n<p>Con el postre, un {{recipe:espresso-martini}} despierta a la mesa y un {{recipe:white-russian}} directamente sustituye al postre. El {{recipe:old-fashioned-erable}}, con whisky de centeno y sirope de arce, es para tomar despacio. Y piensa en quien conduce, en los niños y en quien no bebe: el {{recipe:shirley-temple}} es rojo, festivo y está listo en un minuto. Tienes más ideas en {{collection:mocktails}}.</p>",
+  "faq": [
+   ["¿Qué cóctel servir en Navidad?", "Algo con burbujas para brindar, como un kir royal o un French 75, y algo más reconfortante para después, como un old fashioned de arce o un White Russian. Añade una opción sin alcohol, como el Shirley Temple, para que todos puedan brindar."],
+   ["¿Qué cóctel preparar en Nochevieja?", "Un cóctel con espumoso para las campanadas: el kir royal es el más rápido para mucha gente, el French 75 el más festivo. Mantén el cava bien frío y sírvelo copa a copa."],
+   ["¿Qué cócteles navideños se pueden preparar con antelación?", "Los removidos sin zumo, como el Negroni y el Manhattan, se mezclan en una botella y se guardan en la nevera. En los agitados, exprime los cítricos el mismo día; el espumoso siempre se añade en el último momento."],
+   ["¿Hay algún cóctel navideño sin alcohol?", "El Shirley Temple: ginger ale, granadina y un poco de zumo de lima, rojo intenso en un vaso alto. Las demás bebidas sin alcohol de esta web también funcionan."]
+  ]
+ }
+}

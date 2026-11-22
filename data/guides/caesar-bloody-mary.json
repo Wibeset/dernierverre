@@ -1,0 +1,92 @@
+{
+ "order": 15,
+ "group": "compare",
+ "published": "2026-11-21",
+ "recipes": [
+  "caesar",
+  "bloody-mary"
+ ],
+ "slug": {
+  "en": "caesar-vs-bloody-mary",
+  "fr": "caesar-vs-bloody-mary",
+  "es": "caesar-vs-bloody-mary"
+ },
+ "en": {
+  "title": "Caesar vs Bloody Mary: the difference — Dernier Verre",
+  "desc": "Caesar or Bloody Mary? Canada’s Caesar uses Clamato, lime and a celery salt rim; the Bloody Mary uses tomato juice and lemon. Measures side by side.",
+  "nav": "Caesar vs Bloody Mary",
+  "h1": "Caesar vs Bloody Mary.",
+  "lead": "The juice. A Bloody Mary is vodka with plain tomato juice, lemon, Worcestershire sauce and Tabasco. A Caesar, Canada’s favourite cocktail, uses Clamato — tomato juice seasoned with clam broth — with lime instead of lemon, and is served in a glass rimmed with celery salt. The Caesar is lighter, brinier and more savoury; the Bloody Mary is thicker and more tomato-forward.",
+  "body": "<h2>Side by side</h2>\n{{compare:caesar,bloody-mary}}\n<h2>How they taste</h2>\n<p>The {{recipe:bloody-mary}} is the richer of the two: 45 ml of vodka, 90 ml of tomato juice and 15 ml of lemon juice, seasoned with two dashes each of Worcestershire sauce and Tabasco and a pinch of salt. It tastes of ripe tomato, pepper and acidity. It is often loaded with extra spice, horseradish or pepper, so taste and adjust.</p>\n<p>The {{recipe:caesar}} uses the same 45 ml of vodka and the same two dashes of Worcestershire and Tabasco, but with 120 ml of Clamato and 10 ml of lime juice. Clamato is thinner and saltier than tomato juice, with a savoury, faintly briny depth from the clam. The celery salt on the rim gives every sip a seasoned edge. The result is lighter and more refreshing, closer to a long drink.</p>\n<h2>How they are made</h2>\n<p>Neither needs a shaker. For the Caesar, rim a highball glass with celery salt, fill it with ice, add the vodka, Clamato, lime and sauces, and stir; garnish with a celery stalk and a lime wedge. For the Bloody Mary, combine everything in a highball glass full of ice, stir, then taste for seasoning before adding the celery stalk.</p>\n<h2>A Canadian classic</h2>\n<p>The Caesar was created in 1969 by Walter Chell, a bartender at the Calgary Inn, in Alberta. It quickly became a fixture of brunches and patios across the country, and it remains far more common in Canada than anywhere else. The Bloody Mary is older; it took shape in the 1920s and 1930s and is the version you will find around the world.</p>\n<h2>Which one to choose</h2>\n<ul>\n<li><strong>For a Canadian brunch, or if you like savoury, briny flavours:</strong> the Caesar.</li>\n<li><strong>No Clamato, or a guest with a seafood allergy:</strong> the Bloody Mary, which has none.</li>\n<li><strong>For a lighter, more refreshing drink:</strong> the Caesar, longer and thinner.</li>\n</ul>\n<p>Both are light, savoury drinks made for late mornings. More in {{collection:brunch}} and {{collection:vodka}}.</p>\n<h2>The recipes</h2>\n{{tiles:caesar,bloody-mary}}",
+  "faq": [
+   [
+    "What is the difference between a Caesar and a Bloody Mary?",
+    "A Caesar uses Clamato, a tomato juice seasoned with clam broth, with lime and a celery salt rim. A Bloody Mary uses plain tomato juice and lemon."
+   ],
+   [
+    "Who invented the Caesar?",
+    "Walter Chell, a bartender at the Calgary Inn in Alberta, in 1969. It has been a Canadian classic ever since."
+   ],
+   [
+    "Does a Caesar taste like clams?",
+    "Not really. The clam broth in Clamato adds a savoury, slightly salty depth rather than a seafood taste. Still, it is not suitable for people with a shellfish allergy."
+   ],
+   [
+    "Can I make a Caesar without vodka?",
+    "Yes. Leave out the vodka and keep the Clamato, lime, sauces and celery salt rim for a savoury alcohol-free drink."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Caesar ou Bloody Mary : la différence — Dernier Verre",
+  "desc": "Caesar ou Bloody Mary? Le Caesar canadien se fait au Clamato, à la lime et au sel de céleri; le Bloody Mary, au jus de tomate et au citron. Côte à côte.",
+  "nav": "Caesar vs Bloody Mary",
+  "h1": "Caesar vs Bloody Mary.",
+  "lead": "Tout est dans le jus. Le Bloody Mary, c’est de la vodka avec du jus de tomate nature, du citron, de la sauce Worcestershire et du Tabasco. Le Caesar, le cocktail chouchou des Canadiens, utilise du Clamato — un jus de tomate assaisonné au bouillon de palourde —, de la lime au lieu du citron, et se sert dans un verre givré au sel de céleri. Le Caesar est plus léger, plus salin et plus savoureux; le Bloody Mary, plus épais et plus axé sur la tomate.",
+  "body": "<h2>Côte à côte</h2>\n{{compare:caesar,bloody-mary}}\n<h2>En bouche</h2>\n<p>Le {{recipe:bloody-mary}} est le plus riche des deux : 45 ml de vodka, 90 ml de jus de tomate et 15 ml de jus de citron, assaisonnés de deux traits de sauce Worcestershire, de deux traits de Tabasco et d’une pincée de sel. Il goûte la tomate mûre, le poivre et l’acidité. On le relève souvent davantage, avec du raifort ou du poivre : goûtez et ajustez.</p>\n<p>Le {{recipe:caesar}} reprend les 45 ml de vodka et les deux traits de Worcestershire et de Tabasco, mais avec 120 ml de Clamato et 10 ml de jus de lime. Le Clamato est plus fluide et plus salé que le jus de tomate, avec une profondeur savoureuse, légèrement iodée, qui vient de la palourde. Le sel de céleri sur le bord du verre assaisonne chaque gorgée. Résultat : plus léger, plus désaltérant, presque un long drink.</p>\n<h2>La préparation</h2>\n<p>Aucun des deux ne demande de shaker. Pour le Caesar, givrez le bord d’un verre highball au sel de céleri, remplissez-le de glace, ajoutez la vodka, le Clamato, la lime et les sauces, et remuez; garnissez d’une branche de céleri et d’un quartier de lime. Pour le Bloody Mary, mélangez tous les ingrédients dans un verre highball rempli de glace, remuez, puis goûtez l’assaisonnement avant d’ajouter la branche de céleri.</p>\n<h2>Un classique canadien</h2>\n<p>Le Caesar a été créé en 1969 par Walter Chell, barman au Calgary Inn, en Alberta. Il s’est vite imposé dans les brunchs et sur les terrasses partout au pays, et il reste bien plus répandu au Canada qu’ailleurs. Le Bloody Mary est plus ancien : il a pris forme dans les années 1920 et 1930, et c’est la version qu’on trouve partout dans le monde.</p>\n<h2>Lequel choisir</h2>\n<ul>\n<li><strong>Pour un brunch bien canadien, ou si vous aimez les saveurs salines :</strong> le Caesar.</li>\n<li><strong>Pas de Clamato, ou un invité allergique aux fruits de mer :</strong> le Bloody Mary, qui n’en contient pas.</li>\n<li><strong>Pour un cocktail plus léger et désaltérant :</strong> le Caesar, plus long et plus fluide.</li>\n</ul>\n<p>Deux cocktails légers et salés, faits pour les fins d’avant-midi. D’autres idées dans {{collection:brunch}} et {{collection:vodka}}.</p>\n<h2>Les recettes</h2>\n{{tiles:caesar,bloody-mary}}",
+  "faq": [
+   [
+    "Quelle est la différence entre un Caesar et un Bloody Mary?",
+    "Le Caesar se fait avec du Clamato, un jus de tomate assaisonné au bouillon de palourde, avec de la lime et le bord du verre givré au sel de céleri. Le Bloody Mary utilise du jus de tomate nature et du citron."
+   ],
+   [
+    "Qui a inventé le Caesar?",
+    "Walter Chell, barman au Calgary Inn, en Alberta, en 1969. C’est un classique canadien depuis."
+   ],
+   [
+    "Le Caesar goûte-t-il la palourde?",
+    "Pas vraiment. Le bouillon de palourde du Clamato apporte une profondeur savoureuse et un peu salée plutôt qu’un goût de fruits de mer. Il ne convient toutefois pas aux personnes allergiques aux mollusques."
+   ],
+   [
+    "Peut-on faire un Caesar sans vodka?",
+    "Oui. Omettez la vodka et gardez le Clamato, la lime, les sauces et le sel de céleri pour une boisson sans alcool bien relevée."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Caesar o Bloody Mary: la diferencia — Dernier Verre",
+  "desc": "¿Caesar o Bloody Mary? El Caesar canadiense lleva Clamato, lima y sal de apio; el Bloody Mary, zumo de tomate y limón. Medidas lado a lado.",
+  "nav": "Caesar vs Bloody Mary",
+  "h1": "Caesar vs Bloody Mary.",
+  "lead": "La diferencia está en el zumo. El Bloody Mary es vodka con zumo de tomate, limón, salsa Worcestershire y Tabasco. El Caesar, el cóctel favorito de Canadá, usa Clamato —zumo de tomate aliñado con caldo de almeja—, lima en lugar de limón, y se sirve en un vaso escarchado con sal de apio. El Caesar es más ligero, más salino y más sabroso; el Bloody Mary, más denso y con más tomate.",
+  "body": "<h2>Lado a lado</h2>\n{{compare:caesar,bloody-mary}}\n<h2>En boca</h2>\n<p>El {{recipe:bloody-mary}} es el más rico de los dos: 45 ml de vodka, 90 ml de zumo de tomate y 15 ml de zumo de limón, aliñados con dos golpes de salsa Worcestershire, dos de Tabasco y una pizca de sal. Sabe a tomate maduro, pimienta y acidez. Muchos lo cargan con más picante, rábano picante o pimienta: prueba y ajusta.</p>\n<p>El {{recipe:caesar}} usa los mismos 45 ml de vodka y los mismos golpes de Worcestershire y Tabasco, pero con 120 ml de Clamato y 10 ml de zumo de lima. El Clamato es más fluido y salado que el zumo de tomate, con un fondo sabroso, ligeramente marino, que viene de la almeja. La sal de apio del borde aliña cada sorbo. El resultado es más ligero y refrescante, casi un trago largo.</p>\n<h2>Cómo se preparan</h2>\n<p>Ninguno necesita coctelera. Para el Caesar, escarcha el borde de un vaso highball con sal de apio, llénalo de hielo, añade el vodka, el Clamato, la lima y las salsas, y remueve; decora con un tallo de apio y una cuña de lima. Para el Bloody Mary, mezcla todo en un vaso highball lleno de hielo, remueve y prueba el punto de sal antes de poner el tallo de apio.</p>\n<h2>Un clásico canadiense</h2>\n<p>El Caesar lo creó en 1969 Walter Chell, bartender del Calgary Inn, en Alberta. Pronto se convirtió en un fijo de brunchs y terrazas de todo el país, y sigue siendo mucho más habitual en Canadá que en cualquier otro sitio. El Bloody Mary es más antiguo: tomó forma en los años veinte y treinta, y es la versión que encontrarás en todo el mundo.</p>\n<h2>Cuál elegir</h2>\n<ul>\n<li><strong>Para un brunch al estilo canadiense, o si te gustan los sabores salinos:</strong> el Caesar.</li>\n<li><strong>Si no tienes Clamato, o un invitado es alérgico al marisco:</strong> el Bloody Mary, que no lleva.</li>\n<li><strong>Para algo más ligero y refrescante:</strong> el Caesar, más largo y fluido.</li>\n</ul>\n<p>Dos cócteles ligeros y salados, hechos para las mañanas largas. Más ideas en {{collection:brunch}} y {{collection:vodka}}.</p>\n<h2>Las recetas</h2>\n{{tiles:caesar,bloody-mary}}",
+  "faq": [
+   [
+    "¿Qué diferencia hay entre un Caesar y un Bloody Mary?",
+    "El Caesar lleva Clamato, un zumo de tomate aliñado con caldo de almeja, con lima y el borde escarchado con sal de apio. El Bloody Mary lleva zumo de tomate y limón."
+   ],
+   [
+    "¿Quién inventó el Caesar?",
+    "Walter Chell, bartender del Calgary Inn, en Alberta, en 1969. Desde entonces es un clásico canadiense."
+   ],
+   [
+    "¿El Caesar sabe a almeja?",
+    "No mucho. El caldo de almeja del Clamato aporta un fondo sabroso y algo salado más que un sabor a marisco. Aun así, no es apto para personas alérgicas al marisco."
+   ],
+   [
+    "¿Se puede hacer un Caesar sin vodka?",
+    "Sí. Quita el vodka y mantén el Clamato, la lima, las salsas y la sal de apio para una bebida sin alcohol muy sabrosa."
+   ]
+  ]
+ }
+}

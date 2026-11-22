@@ -1,0 +1,80 @@
+{
+ "order": 10,
+ "group": "ingredient",
+ "match": {
+  "ingredient": [
+   "campari"
+  ]
+ },
+ "slug": {
+  "en": "campari",
+  "fr": "campari",
+  "es": "campari"
+ },
+ "en": {
+  "title": "Campari cocktails: Negroni, Boulevardier and more — Dernier Verre",
+  "desc": "What to make with Campari: the Negroni, the Boulevardier and the Americano, with exact measures in ml and oz and tips to tame the bitterness.",
+  "nav": "Campari cocktails",
+  "h1": "Campari cocktails.",
+  "lead": "Bright red, bitter and orange-scented, Campari is the heart of a small family of Italian classics. Here are {n} of them, from light and fizzy to short and strong.",
+  "body": "<h2>One bottle, three classics</h2>\n<p>The three drinks on this page share the same pair: Campari and sweet vermouth in equal measure. Add soda water and you have an {{recipe:americano}}, long and low in alcohol. Add gin instead and it becomes a {{recipe:negroni}}, 30 ml of each, stirred and served short. Swap the gin for bourbon and the balance shifts again: the {{recipe:boulevardier}} uses 40 ml of bourbon to 25 ml each of Campari and vermouth, rounder and warmer. The guide {{guide:negroni-boulevardier-americano}} puts them side by side.</p>\n<h2>Taming the bitterness</h2>\n<p>If Campari tastes too bitter on its own, start with the Americano: the soda and the ice soften it. A fresh, good-quality sweet vermouth also makes a big difference — once opened, keep it in the fridge and finish it within a month or two. An orange slice or peel brings out the citrus side of the bitter.</p>\n<h2>Stirred, not shaken</h2>\n<p>The Negroni and the Boulevardier contain no juice, so they are stirred with ice rather than shaken, which keeps them clear and silky. Pour over a large ice cube so they dilute slowly. See {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "What can I make with Campari?",
+    "The Negroni (gin, Campari, sweet vermouth), the Boulevardier (bourbon instead of gin) and the Americano (Campari and sweet vermouth topped with soda water) are the three essential Campari cocktails."
+   ],
+   [
+    "What is the difference between Campari and Aperol?",
+    "Both are Italian orange-red bitters, but Campari is more bitter and stronger, while Aperol is sweeter, lighter and lower in alcohol. Aperol is the one in the Aperol spritz."
+   ],
+   [
+    "What mixes well with Campari?",
+    "Sweet vermouth, gin, bourbon, soda water, orange and grapefruit. Campari and soda with an orange slice is the simplest way to drink it."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Cocktails au Campari : Negroni, Boulevardier et plus — Dernier Verre",
+  "desc": "Que faire avec du Campari : le Negroni, le Boulevardier et l’Americano, avec doses exactes en ml et en oz et des conseils pour adoucir l’amertume.",
+  "nav": "Cocktails au Campari",
+  "h1": "Cocktails au Campari.",
+  "lead": "Rouge vif, amer et parfumé à l’orange, le Campari est le cœur d’une petite famille de classiques italiens. En voici {n}, du long drink pétillant au cocktail court et corsé.",
+  "body": "<h2>Une bouteille, trois classiques</h2>\n<p>Les trois cocktails de cette page partagent le même duo : Campari et vermouth rouge à parts égales. Allongez-le d’eau gazeuse et vous obtenez un {{recipe:americano}}, long et léger. Ajoutez plutôt du gin et c’est un {{recipe:negroni}}, 30 ml de chaque, remué et servi court. Remplacez le gin par du bourbon et l’équilibre change encore : le {{recipe:boulevardier}} demande 40 ml de bourbon pour 25 ml de Campari et 25 ml de vermouth, plus rond et plus chaleureux. Le guide {{guide:negroni-boulevardier-americano}} les compare côte à côte.</p>\n<h2>Adoucir l’amertume</h2>\n<p>Si le Campari vous semble trop amer, commencez par l’Americano : l’eau gazeuse et la glace l’adoucissent. Un vermouth rouge frais et de bonne qualité fait aussi une grande différence — une fois ouvert, gardez-le au frigo et terminez-le en un mois ou deux. Une tranche ou un zeste d’orange fait ressortir le côté agrume de l’amer.</p>\n<h2>Remué, pas secoué</h2>\n<p>Le Negroni et le Boulevardier ne contiennent aucun jus : ils se remuent avec de la glace plutôt que de se secouer, ce qui les garde limpides et soyeux. Servez-les sur un gros glaçon pour qu’ils se diluent lentement. Voir {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "Que faire avec du Campari?",
+    "Le Negroni (gin, Campari, vermouth rouge), le Boulevardier (bourbon au lieu du gin) et l’Americano (Campari et vermouth rouge allongés d’eau gazeuse) sont les trois cocktails essentiels au Campari."
+   ],
+   [
+    "Quelle différence entre le Campari et l’Aperol?",
+    "Ce sont deux amers italiens rouge orangé, mais le Campari est plus amer et plus fort, alors que l’Aperol est plus sucré, plus léger et moins alcoolisé. C’est l’Aperol qu’on met dans l’Aperol spritz."
+   ],
+   [
+    "Avec quoi mélanger le Campari?",
+    "Vermouth rouge, gin, bourbon, eau gazeuse, orange et pamplemousse. Un Campari soda avec une tranche d’orange est la façon la plus simple de le boire."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cócteles con Campari: Negroni, Boulevardier y más — Dernier Verre",
+  "desc": "Qué hacer con Campari: el Negroni, el Boulevardier y el Americano, con medidas exactas en ml y oz y trucos para suavizar el amargor.",
+  "nav": "Cócteles con Campari",
+  "h1": "Cócteles con Campari.",
+  "lead": "Rojo intenso, amargo y con aroma a naranja, el Campari es el corazón de una pequeña familia de clásicos italianos. Aquí tienes {n}, del trago largo con burbujas al corto y potente.",
+  "body": "<h2>Una botella, tres clásicos</h2>\n<p>Los tres cócteles de esta página comparten la misma pareja: Campari y vermut rojo a partes iguales. Alárgala con agua con gas y tendrás un {{recipe:americano}}, largo y suave. Añade ginebra y se convierte en un {{recipe:negroni}}, 30 ml de cada, removido y servido corto. Cambia la ginebra por bourbon y el equilibrio vuelve a cambiar: el {{recipe:boulevardier}} lleva 40 ml de bourbon por 25 ml de Campari y 25 ml de vermut, más redondo y cálido. La guía {{guide:negroni-boulevardier-americano}} los compara lado a lado.</p>\n<h2>Suavizar el amargor</h2>\n<p>Si el Campari te parece demasiado amargo, empieza por el Americano: el agua con gas y el hielo lo suavizan. Un vermut rojo fresco y de calidad también cambia mucho el resultado; una vez abierto, guárdalo en la nevera y termínalo en uno o dos meses. Una rodaja o una piel de naranja realzan el lado cítrico del amargo.</p>\n<h2>Removido, no agitado</h2>\n<p>El Negroni y el Boulevardier no llevan zumo, así que se remueven con hielo en lugar de agitarse, y quedan limpios y sedosos. Sírvelos sobre un cubito grande para que se diluyan despacio. Consulta {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "¿Qué puedo hacer con Campari?",
+    "El Negroni (ginebra, Campari, vermut rojo), el Boulevardier (bourbon en lugar de ginebra) y el Americano (Campari y vermut rojo con agua con gas) son los tres cócteles imprescindibles con Campari."
+   ],
+   [
+    "¿Qué diferencia hay entre Campari y Aperol?",
+    "Los dos son amargos italianos de color rojo anaranjado, pero el Campari es más amargo y fuerte, y el Aperol más dulce, ligero y con menos alcohol. El del Aperol spritz es el Aperol."
+   ],
+   [
+    "¿Con qué se mezcla el Campari?",
+    "Con vermut rojo, ginebra, bourbon, agua con gas, naranja y pomelo. Un Campari con soda y una rodaja de naranja es la forma más sencilla de tomarlo."
+   ]
+  ]
+ }
+}

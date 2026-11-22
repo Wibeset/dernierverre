@@ -1,0 +1,45 @@
+{
+ "order": 30,
+ "group": "style",
+ "match": {"difficulty": ["facile"]},
+ "slug": {"en": "easy", "fr": "faciles", "es": "faciles"},
+ "en": {
+  "title": "{n} easy cocktails to make at home — Dernier Verre",
+  "desc": "{n} easy cocktail recipes you can make at home in a few minutes, with exact measures in ml and oz: no special skills, no hard-to-find bottles.",
+  "nav": "Easy cocktails",
+  "h1": "Easy cocktails.",
+  "lead": "No egg whites, no fancy technique: {n} drinks you pour, stir or give a quick shake. Most are ready in under three minutes.",
+  "body": "<h2>What makes a cocktail easy</h2>\n<p>The easy drinks here are mostly built right in the glass: pour the spirit over ice, add the mixer, give it a stir. A {{recipe:gin-tonic}}, a {{recipe:cuba-libre}} or a {{recipe:moscow-mule}} work exactly like that. Others, like the {{recipe:negroni}} or the {{recipe:manhattan}}, are only stirred with ice for 20 seconds, and the few shaken ones — the {{recipe:daiquiri}}, the {{recipe:margarita}} — need nothing more than a firm 15-second shake.</p>\n<h2>Three to start with</h2>\n<p>If you’re making your very first cocktail, try the {{recipe:americano}}: Campari and sweet vermouth over ice, topped with soda water. For brunch, a {{recipe:mimosa}} is just orange juice and sparkling wine in equal parts. And for a summer evening, the {{recipe:paloma}} mixes tequila with grapefruit and lime juice, lengthened with soda water.</p>\n<h2>Easy doesn’t mean careless</h2>\n<p>Even a two-ingredient drink is better with measures. Use a jigger — the {{guide:oz-ml}} guide explains the sizes — lots of fresh ice, and freshly squeezed citrus. Bottled lime juice is the most common reason a simple cocktail tastes flat.</p>",
+  "faq": [
+   ["What is the easiest cocktail to make?", "A gin and tonic or a Cuba libre: pour the spirit over ice, add the mixer and a squeeze of lime. Both are built in the glass with no shaker."],
+   ["Which easy cocktails don’t need a shaker?", "Every drink built in the glass, like the Americano, the Aperol spritz, the Moscow mule and the mimosa, plus stirred drinks like the Negroni and the old fashioned, which only need a glass and a spoon."],
+   ["What do I need to make easy cocktails at home?", "A jigger to measure, a spoon to stir, plenty of ice and fresh citrus. A shaker opens up drinks like the daiquiri and the margarita."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails faciles à faire à la maison — Dernier Verre",
+  "desc": "{n} recettes de cocktails faciles à préparer à la maison en quelques minutes, avec doses exactes en ml et en oz, sans technique ni bouteille rare.",
+  "nav": "Cocktails faciles",
+  "h1": "Cocktails faciles.",
+  "lead": "Pas de blanc d’œuf, pas de technique compliquée : {n} cocktails qu’on verse, qu’on remue ou qu’on secoue rapidement. La plupart sont prêts en moins de trois minutes.",
+  "body": "<h2>Ce qui rend un cocktail facile</h2>\n<p>Les cocktails faciles de cette page se préparent surtout directement dans le verre : on verse l’alcool sur la glace, on complète, on remue. Le {{recipe:gin-tonic}}, le {{recipe:cuba-libre}} et le {{recipe:moscow-mule}} se font exactement ainsi. D’autres, comme le {{recipe:negroni}} ou le {{recipe:manhattan}}, se remuent simplement 20 secondes avec de la glace, et les quelques cocktails au shaker — le {{recipe:daiquiri}}, la {{recipe:margarita}} — ne demandent qu’un bon coup de shaker de 15 secondes.</p>\n<h2>Trois pour commencer</h2>\n<p>Pour un tout premier cocktail, essayez l’{{recipe:americano}} : du Campari et du vermouth rouge sur glace, complétés d’eau gazeuse. Au brunch, le {{recipe:mimosa}}, c’est du jus d’orange et du mousseux à parts égales. Et pour une soirée d’été, la {{recipe:paloma}} marie tequila, jus de pamplemousse et jus de lime, allongés d’eau gazeuse.</p>\n<h2>Facile, mais bien dosé</h2>\n<p>Même un cocktail à deux ingrédients gagne à être mesuré. Utilisez un jigger — le guide {{guide:oz-ml}} explique les formats —, beaucoup de glace bien froide et des agrumes fraîchement pressés. Le jus de lime en bouteille est la raison la plus fréquente pour laquelle un cocktail simple goûte plat.</p>",
+  "faq": [
+   ["Quel est le cocktail le plus facile à faire?", "Le gin tonic ou le Cuba libre : on verse l’alcool sur la glace, on complète et on ajoute un peu de lime. Les deux se préparent dans le verre, sans shaker."],
+   ["Quels cocktails faciles se font sans shaker?", "Tous ceux qui se montent dans le verre, comme l’Americano, l’Aperol spritz, le Moscow mule et le mimosa, ainsi que les cocktails remués comme le Negroni et l’old fashioned, qui ne demandent qu’un verre et une cuillère."],
+   ["De quoi ai-je besoin pour faire des cocktails faciles à la maison?", "Un jigger pour doser, une cuillère pour remuer, beaucoup de glace et des agrumes frais. Un shaker ouvre la porte au daiquiri et à la margarita."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles fáciles para preparar en casa — Dernier Verre",
+  "desc": "{n} recetas de cócteles fáciles para hacer en casa en pocos minutos, con medidas exactas en ml y oz, sin técnicas complicadas ni botellas raras.",
+  "nav": "Cócteles fáciles",
+  "h1": "Cócteles fáciles.",
+  "lead": "Sin clara de huevo ni técnicas complicadas: {n} cócteles que se sirven, se remueven o se agitan un momento. Casi todos están listos en menos de tres minutos.",
+  "body": "<h2>Qué hace fácil a un cóctel</h2>\n<p>Casi todos los cócteles fáciles de esta página se preparan directamente en el vaso: viertes el destilado sobre el hielo, completas y remueves. El {{recipe:gin-tonic}}, el {{recipe:cuba-libre}} y el {{recipe:moscow-mule}} se hacen justo así. Otros, como el {{recipe:negroni}} o el {{recipe:manhattan}}, solo se remueven 20 segundos con hielo, y los pocos que van a la coctelera —el {{recipe:daiquiri}}, el {{recipe:margarita}}— solo piden una buena agitada de 15 segundos.</p>\n<h2>Tres para empezar</h2>\n<p>Si es tu primer cóctel, prueba el {{recipe:americano}}: Campari y vermut rojo sobre hielo, completados con agua con gas. Para un brunch, la {{recipe:mimosa}} es zumo de naranja y espumoso a partes iguales. Y para una tarde de verano, la {{recipe:paloma}} mezcla tequila con zumo de pomelo y de lima, alargados con agua con gas.</p>\n<h2>Fácil, pero bien medido</h2>\n<p>Hasta un cóctel de dos ingredientes mejora si lo mides. Usa un jigger —la guía {{guide:oz-ml}} explica los tamaños—, mucho hielo bien frío y cítricos recién exprimidos. El zumo de lima embotellado es la razón más habitual de que un cóctel sencillo sepa apagado.</p>",
+  "faq": [
+   ["¿Cuál es el cóctel más fácil de preparar?", "El gin-tonic o el Cuba libre: viertes el destilado sobre hielo, completas y añades un poco de lima. Los dos se preparan en el vaso, sin coctelera."],
+   ["¿Qué cócteles fáciles no necesitan coctelera?", "Todos los que se montan en el vaso, como el Americano, el Aperol spritz, el Moscow mule y la mimosa, y los removidos como el Negroni y el old fashioned, que solo piden un vaso y una cuchara."],
+   ["¿Qué necesito para hacer cócteles fáciles en casa?", "Un jigger para medir, una cuchara para remover, mucho hielo y cítricos frescos. Con una coctelera ya puedes hacer el daiquiri y el margarita."]
+  ]
+ }
+}

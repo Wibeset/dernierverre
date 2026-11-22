@@ -1,0 +1,45 @@
+{
+ "order": 3,
+ "group": "base",
+ "match": {"base": ["vodka"]},
+ "slug": {"en": "vodka", "fr": "vodka", "es": "vodka"},
+ "en": {
+  "title": "{n} vodka cocktails: classic recipes with exact measures — Dernier Verre",
+  "desc": "{n} vodka cocktail recipes: the Caesar, Moscow mule, espresso martini, Cosmopolitan, White Russian and more, with exact measures in ml and oz.",
+  "nav": "Vodka cocktails",
+  "h1": "Vodka cocktails.",
+  "lead": "Vodka barely tastes of anything, and that is the point: it lets coffee, ginger, cranberry or tomato take the lead. Here are {n} vodka classics, from brunch to after dinner.",
+  "body": "<h2>A blank canvas</h2>\n<p>Because vodka is neutral, a vodka cocktail is only as good as what goes with it. Use a spicy ginger beer for the {{recipe:moscow-mule}}, freshly brewed espresso for the {{recipe:espresso-martini}}, and fresh lime juice everywhere a recipe asks for it. Any clean, mid-priced vodka at 40% works for all {n} recipes; a premium bottle makes little difference once it is mixed.</p>\n<h2>From brunch to nightcap</h2>\n<p>The {{recipe:caesar}} and the {{recipe:bloody-mary}} are savoury, built in a tall glass with Worcestershire and Tabasco: the Caesar with Clamato and a celery-salt rim, the Bloody Mary with tomato juice and lemon (see {{guide:caesar-bloody-mary}}). For the evening, the {{recipe:cosmopolitan}} and the {{recipe:pornstar-martini}} are shaken and bright with lime, while the {{recipe:white-russian}} and the {{recipe:espresso-martini}} bring coffee liqueur and end the night.</p>\n<h2>Getting the foam right</h2>\n<p>An espresso martini owes its crema to hard shaking: fill the shaker with ice and shake for a good 15 seconds, then double-strain into a chilled coupe. Let the espresso cool a minute first, so it doesn’t melt the ice too fast.</p>",
+  "faq": [
+   ["What is the easiest vodka cocktail?", "The Moscow mule: 50 ml of vodka and 15 ml of lime juice over ice, topped with 120 ml of ginger beer. No shaker needed."],
+   ["What mixes well with vodka?", "Ginger beer, cranberry juice, lime, coffee liqueur and espresso, tomato juice or Clamato, and passion fruit. Vodka takes on the flavour of whatever it is mixed with."],
+   ["What is the difference between a Caesar and a Bloody Mary?", "The Caesar, from Canada, uses Clamato (tomato and clam juice) with lime and a celery-salt rim; the Bloody Mary uses plain tomato juice with lemon."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails à la vodka : recettes et doses exactes — Dernier Verre",
+  "desc": "{n} recettes de cocktails à la vodka : Caesar, Moscow mule, espresso martini, Cosmopolitan, White Russian et plus, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails à la vodka",
+  "h1": "Cocktails à la vodka.",
+  "lead": "La vodka n’a presque pas de goût, et c’est tout son intérêt : elle laisse le café, le gingembre, la canneberge ou la tomate prendre les devants. Voici {n} classiques, du brunch au digestif.",
+  "body": "<h2>Une toile blanche</h2>\n<p>Comme la vodka est neutre, un cocktail à la vodka vaut ce que valent ses autres ingrédients. Prenez une ginger beer bien piquante pour le {{recipe:moscow-mule}}, un espresso fraîchement tiré pour l’{{recipe:espresso-martini}}, et du jus de lime frais partout où la recette en demande. N’importe quelle vodka propre à 40 % fait l’affaire pour les {n} recettes; une bouteille haut de gamme change peu de chose une fois mélangée.</p>\n<h2>Du brunch au dernier verre</h2>\n<p>Le {{recipe:caesar}} et le {{recipe:bloody-mary}} sont salés, montés dans un grand verre avec sauce Worcestershire et Tabasco : le Caesar au Clamato avec un givrage au sel de céleri, le Bloody Mary au jus de tomate et au citron (voir {{guide:caesar-bloody-mary}}). En soirée, le {{recipe:cosmopolitan}} et le {{recipe:pornstar-martini}} se secouent et pétillent de lime, tandis que le {{recipe:white-russian}} et l’{{recipe:espresso-martini}} misent sur la liqueur de café pour finir la soirée.</p>\n<h2>Réussir la mousse</h2>\n<p>La mousse de l’espresso martini vient d’un shaker vigoureux : remplissez-le de glace, secouez une bonne quinzaine de secondes, puis filtrez deux fois dans une coupe bien froide. Laissez d’abord tiédir l’espresso une minute, pour qu’il ne fasse pas fondre la glace trop vite.</p>",
+  "faq": [
+   ["Quel est le cocktail à la vodka le plus facile?", "Le Moscow mule : 50 ml de vodka et 15 ml de jus de lime sur glace, complétés de 120 ml de ginger beer. Pas besoin de shaker."],
+   ["Avec quoi mélanger la vodka?", "Ginger beer, jus de canneberge, lime, liqueur de café et espresso, jus de tomate ou Clamato, fruit de la passion. La vodka prend le goût de ce qu’on lui ajoute."],
+   ["Quelle est la différence entre un Caesar et un Bloody Mary?", "Le Caesar, né au Canada, se fait au Clamato (jus de tomate et de palourde) avec de la lime et un givrage au sel de céleri; le Bloody Mary se fait au jus de tomate nature avec du citron."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con vodka: recetas con medidas exactas — Dernier Verre",
+  "desc": "{n} recetas de cócteles con vodka: Caesar, Moscow mule, espresso martini, Cosmopolitan, White Russian y más, con medidas exactas en ml y oz.",
+  "nav": "Cócteles con vodka",
+  "h1": "Cócteles con vodka.",
+  "lead": "El vodka apenas sabe a nada, y esa es la gracia: deja que el café, el jengibre, el arándano o el tomate lleven la voz cantante. Aquí tienes {n} clásicos, del brunch a la sobremesa.",
+  "body": "<h2>Un lienzo en blanco</h2>\n<p>Como el vodka es neutro, un cóctel con vodka es tan bueno como lo que lo acompaña. Usa una ginger beer bien picante para el {{recipe:moscow-mule}}, un espresso recién hecho para el {{recipe:espresso-martini}} y zumo de lima fresco siempre que la receta lo pida. Cualquier vodka limpio de 40 % sirve para las {n} recetas; una botella premium cambia poco una vez mezclada.</p>\n<h2>Del brunch a la última copa</h2>\n<p>El {{recipe:caesar}} y el {{recipe:bloody-mary}} son salados y se montan en vaso alto con salsa Worcestershire y Tabasco: el Caesar con Clamato y el borde escarchado con sal de apio, el Bloody Mary con zumo de tomate y limón (consulta {{guide:caesar-bloody-mary}}). Por la noche, el {{recipe:cosmopolitan}} y el {{recipe:pornstar-martini}} se agitan y brillan con lima, mientras que el {{recipe:white-russian}} y el {{recipe:espresso-martini}} tiran de licor de café para cerrar la velada.</p>\n<h2>Una espuma perfecta</h2>\n<p>La crema del espresso martini sale de agitar con fuerza: llena la coctelera de hielo, agita unos buenos 15 segundos y cuela dos veces en una copa bien fría. Deja que el espresso se temple un minuto antes, para que no derrita el hielo demasiado rápido.</p>",
+  "faq": [
+   ["¿Cuál es el cóctel con vodka más fácil?", "El Moscow mule: 50 ml de vodka y 15 ml de zumo de lima sobre hielo, completados con 120 ml de ginger beer. No hace falta coctelera."],
+   ["¿Con qué se mezcla bien el vodka?", "Con ginger beer, zumo de arándano rojo, lima, licor de café y espresso, zumo de tomate o Clamato y maracuyá. El vodka adopta el sabor de lo que lo acompaña."],
+   ["¿Qué diferencia hay entre un Caesar y un Bloody Mary?", "El Caesar, nacido en Canadá, lleva Clamato (zumo de tomate y almeja), lima y sal de apio en el borde; el Bloody Mary lleva zumo de tomate natural y limón."]
+  ]
+ }
+}

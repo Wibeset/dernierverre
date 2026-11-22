@@ -1,0 +1,45 @@
+{
+ "order": 24,
+ "group": "occasion",
+ "match": {"occasion": ["cosy"]},
+ "slug": {"en": "winter", "fr": "hiver", "es": "invierno"},
+ "en": {
+  "title": "{n} winter cocktails for cozy nights — Dernier Verre",
+  "desc": "{n} winter cocktail recipes for cozy nights in: old fashioned, Manhattan, Negroni, Penicillin, whisky sour and white Russian, with exact measures.",
+  "nav": "Winter cocktails",
+  "h1": "Winter cocktails.",
+  "lead": "Whisky, bitter red aperitifs, honey, ginger and cream: drinks with some weight to them, for long evenings indoors. {n} recipes to sip by the fire.",
+  "body": "<h2>Stirred and spirit-forward</h2>\n<p>Cold nights call for brown spirits and slow sipping. The {{recipe:old-fashioned}} is bourbon, a little simple syrup and two dashes of Angostura, stirred and poured over one big ice cube. Make it with rye and maple syrup instead and you have the {{recipe:old-fashioned-erable}}, a natural for a Canadian winter. The {{recipe:manhattan}} adds sweet vermouth, and the {{recipe:boulevardier}} and the {{recipe:negroni}} bring Campari’s bitterness. A large cube melts slowly, so the last sip is nearly as strong as the first.</p>\n<h2>Honey, ginger and smoke</h2>\n<p>The {{recipe:penicillin}} is the closest thing to a cocktail by the fire: Scotch, lemon juice and a honey-ginger syrup, shaken and served on the rocks. The {{recipe:whisky-sour}} and the {{recipe:amaretto-sour}} soften citrus with a silky egg-white foam; shake once without ice first so it whips up properly. And the {{recipe:dark-n-stormy}}, dark rum with ginger beer, keeps the spice without the weight.</p>\n<h2>For dessert</h2>\n<p>The {{recipe:white-russian}} — vodka, coffee liqueur and cream over ice — is as much dessert as drink. For more drinks to end the evening, see {{collection:digestif}}, and for the December rush, {{collection:holidays}}.</p>",
+  "faq": [
+   ["What are good winter cocktails?", "Whisky-based drinks like the old fashioned, the Manhattan, the Penicillin and the whisky sour, bitter stirred drinks like the Negroni and the Boulevardier, and creamy ones like the white Russian."],
+   ["What makes a cocktail feel cozy?", "Aged spirits such as bourbon, rye and Scotch, warm flavours like honey, ginger, maple and coffee, and a short drink served over a large ice cube that you can sip slowly."],
+   ["Which winter cocktail uses maple syrup?", "The maple old fashioned: rye whisky, a little maple syrup and Angostura bitters, stirred and served over a large ice cube."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails d’hiver pour les soirées cosy — Dernier Verre",
+  "desc": "{n} recettes de cocktails d’hiver réconfortants : old fashioned, Manhattan, Negroni, Penicillin, whisky sour et White Russian, avec doses exactes.",
+  "nav": "Cocktails d’hiver",
+  "h1": "Cocktails d’hiver.",
+  "lead": "Whisky, apéritifs amers, miel, gingembre et crème : des cocktails qui ont du corps, pour les longues soirées à l’intérieur. {n} recettes à siroter près du foyer.",
+  "body": "<h2>Remués et corsés</h2>\n<p>Les nuits froides appellent les alcools bruns et les gorgées lentes. L’{{recipe:old-fashioned}}, c’est du bourbon, un peu de sirop simple et deux traits d’Angostura, remués et servis sur un gros glaçon. Faites-le avec du rye et du sirop d’érable, et vous obtenez l’{{recipe:old-fashioned-erable}}, tout désigné pour un hiver québécois. Le {{recipe:manhattan}} ajoute du vermouth rouge, et le {{recipe:boulevardier}} comme le {{recipe:negroni}} apportent l’amertume du Campari. Un gros glaçon fond lentement : la dernière gorgée est presque aussi intense que la première.</p>\n<h2>Miel, gingembre et fumée</h2>\n<p>Le {{recipe:penicillin}} est ce qui se rapproche le plus d’un cocktail au coin du feu : scotch, jus de citron et sirop miel-gingembre, secoués et servis sur glace. Le {{recipe:whisky-sour}} et l’{{recipe:amaretto-sour}} adoucissent les agrumes d’une mousse soyeuse au blanc d’œuf; secouez d’abord sans glace pour bien la monter. Et le {{recipe:dark-n-stormy}}, rhum ambré et ginger beer, garde le piquant sans la lourdeur.</p>\n<h2>Pour le dessert</h2>\n<p>Le {{recipe:white-russian}} — vodka, liqueur de café et crème sur glace — tient autant du dessert que du cocktail. Pour d’autres façons de finir la soirée, voyez {{collection:digestif}}, et pour décembre, {{collection:holidays}}.</p>",
+  "faq": [
+   ["Quels cocktails boire en hiver?", "Les cocktails au whisky comme l’old fashioned, le Manhattan, le Penicillin et le whisky sour, les cocktails amers remués comme le Negroni et le Boulevardier, et les cocktails crémeux comme le White Russian."],
+   ["Qu’est-ce qui rend un cocktail réconfortant?", "Des alcools vieillis comme le bourbon, le rye et le scotch, des saveurs chaleureuses comme le miel, le gingembre, l’érable et le café, et un cocktail court sur un gros glaçon, à siroter lentement."],
+   ["Quel cocktail d’hiver se fait au sirop d’érable?", "L’old fashioned à l’érable : du rye, un peu de sirop d’érable et de l’Angostura, remués et servis sur un gros glaçon."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles de invierno para noches en casa — Dernier Verre",
+  "desc": "{n} recetas de cócteles de invierno para noches en casa: old fashioned, Manhattan, Negroni, Penicillin, whisky sour y White Russian.",
+  "nav": "Cócteles de invierno",
+  "h1": "Cócteles de invierno.",
+  "lead": "Whisky, aperitivos amargos, miel, jengibre y nata: tragos con cuerpo para las noches largas en casa. {n} recetas para tomar despacio, con la manta en el sofá.",
+  "body": "<h2>Removidos y con carácter</h2>\n<p>Las noches frías piden destilados envejecidos y sorbos lentos. El {{recipe:old-fashioned}} es bourbon, un poco de almíbar simple y dos golpes de Angostura, removidos y servidos sobre un cubito grande. Hazlo con whisky de centeno y sirope de arce y tendrás el {{recipe:old-fashioned-erable}}, un guiño a los inviernos de Quebec. El {{recipe:manhattan}} añade vermut rojo, y el {{recipe:boulevardier}} y el {{recipe:negroni}} aportan el amargor del Campari. Un cubito grande se derrite despacio: el último sorbo es casi tan intenso como el primero.</p>\n<h2>Miel, jengibre y humo</h2>\n<p>El {{recipe:penicillin}} es lo más parecido a un cóctel junto a la chimenea: whisky escocés, zumo de limón y sirope de miel y jengibre, agitados y servidos con hielo. El {{recipe:whisky-sour}} y el {{recipe:amaretto-sour}} suavizan el cítrico con una espuma sedosa de clara de huevo; agita primero sin hielo para que monte bien. Y el {{recipe:dark-n-stormy}}, ron añejo con ginger beer, mantiene el picante sin pesar.</p>\n<h2>Para el postre</h2>\n<p>El {{recipe:white-russian}} —vodka, licor de café y nata sobre hielo— es tanto postre como cóctel. Para más formas de cerrar la noche, mira {{collection:digestif}}, y para diciembre, {{collection:holidays}}.</p>",
+  "faq": [
+   ["¿Qué cócteles tomar en invierno?", "Los de whisky, como el old fashioned, el Manhattan, el Penicillin y el whisky sour; los amargos removidos, como el Negroni y el Boulevardier; y los cremosos, como el White Russian."],
+   ["¿Qué hace que un cóctel sea reconfortante?", "Destilados envejecidos como el bourbon, el whisky de centeno o el escocés, sabores cálidos como la miel, el jengibre, el arce o el café, y un trago corto sobre un cubito grande para tomar despacio."],
+   ["¿Qué cóctel de invierno lleva sirope de arce?", "El old fashioned de arce: whisky de centeno, un poco de sirope de arce y Angostura, removidos y servidos sobre un cubito grande."]
+  ]
+ }
+}

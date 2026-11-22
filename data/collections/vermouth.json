@@ -1,0 +1,93 @@
+{
+ "order": 11,
+ "group": "ingredient",
+ "match": {
+  "ingredient": [
+   "vermouthRouge",
+   "vermouthSec"
+  ]
+ },
+ "slug": {
+  "en": "vermouth",
+  "fr": "vermouth",
+  "es": "vermut"
+ },
+ "en": {
+  "title": "Vermouth cocktails: what to make with sweet and dry — Dernier Verre",
+  "desc": "What to make with vermouth: the Manhattan, the Negroni, the dry martini and more, with exact measures in ml and oz and how to store an open bottle.",
+  "nav": "Vermouth cocktails",
+  "h1": "Vermouth cocktails.",
+  "lead": "Vermouth is a wine, fortified and flavoured with herbs and spices. It is the quiet half of many great stirred drinks — here are {n} of them.",
+  "body": "<h2>Sweet or dry</h2>\n<p>Sweet (red) vermouth is rich, spiced and slightly bitter. It goes with whisky in the {{recipe:manhattan}} — 50 ml of rye, 20 ml of vermouth and two dashes of Angostura — and with Campari in the {{recipe:negroni}}, the {{recipe:boulevardier}} and the {{recipe:americano}}. Dry (white) vermouth is crisp and herbal: in the {{recipe:dry-martini}} it is only 10 ml against 60 ml of gin, just enough to soften the spirit.</p>\n<h2>Keep it in the fridge</h2>\n<p>Because it is wine, vermouth oxidizes once opened and slowly turns flat and sour. Close the bottle tightly, keep it in the fridge, and finish it within a month or two. If you rarely use it, buy a half bottle (375 ml). Stale vermouth is the most common reason a home Manhattan or martini tastes off.</p>\n<h2>Stir, don’t shake</h2>\n<p>All the drinks on this page except the Americano are stirred with ice for about 30 seconds and strained. Stirring chills and dilutes without clouding the drink or adding bubbles. The guide {{guide:techniques}} explains how, and {{guide:old-fashioned-manhattan-sazerac}} compares the Manhattan with its whisky cousins.</p>",
+  "faq": [
+   [
+    "What can I make with sweet vermouth?",
+    "The Manhattan, the Negroni, the Boulevardier and the Americano. It also adds depth to a Campari and soda."
+   ],
+   [
+    "What can I make with dry vermouth?",
+    "The dry martini is the classic: 60 ml of gin with 10 ml of dry vermouth, stirred and strained into a chilled glass."
+   ],
+   [
+    "How long does vermouth keep once opened?",
+    "About one to two months in the fridge with the cap on tight. After that it loses its aroma and starts to taste sour."
+   ],
+   [
+    "Can I drink vermouth on its own?",
+    "Yes. Sweet or dry vermouth over ice with an orange or lemon peel, or topped with a splash of soda water, makes a light apéritif."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Cocktails au vermouth : que faire avec du vermouth — Dernier Verre",
+  "desc": "Que faire avec du vermouth rouge ou sec : le Manhattan, le Negroni, le dry martini et plus, doses exactes en ml et en oz, et comment le conserver.",
+  "nav": "Cocktails au vermouth",
+  "h1": "Cocktails au vermouth.",
+  "lead": "Le vermouth est un vin muté, aromatisé aux herbes et aux épices. C’est la moitié discrète de bien des grands cocktails remués — en voici {n}.",
+  "body": "<h2>Rouge ou sec</h2>\n<p>Le vermouth rouge est riche, épicé et légèrement amer. Il accompagne le whisky dans le {{recipe:manhattan}} — 50 ml de rye, 20 ml de vermouth et deux traits d’Angostura — et le Campari dans le {{recipe:negroni}}, le {{recipe:boulevardier}} et l’{{recipe:americano}}. Le vermouth sec (blanc) est vif et herbacé : dans le {{recipe:dry-martini}}, il n’y en a que 10 ml pour 60 ml de gin, juste assez pour arrondir l’alcool.</p>\n<h2>Au frigo, toujours</h2>\n<p>Comme c’est un vin, le vermouth s’oxyde une fois ouvert et devient plat, puis aigre. Bouchez bien la bouteille, gardez-la au frigo et terminez-la en un mois ou deux. Si vous en utilisez peu, achetez une demi-bouteille (375 ml). Un vermouth éventé est la raison la plus fréquente d’un Manhattan ou d’un martini maison décevant.</p>\n<h2>Remuer plutôt que secouer</h2>\n<p>À part l’Americano, tous les cocktails de cette page se remuent environ 30 secondes avec de la glace, puis se filtrent. Remuer refroidit et dilue sans troubler le cocktail ni y ajouter de bulles. Le guide {{guide:techniques}} explique comment, et {{guide:old-fashioned-manhattan-sazerac}} compare le Manhattan à ses cousins au whisky.</p>",
+  "faq": [
+   [
+    "Que faire avec du vermouth rouge?",
+    "Un Manhattan, un Negroni, un Boulevardier ou un Americano. Il donne aussi de la profondeur à un Campari soda."
+   ],
+   [
+    "Que faire avec du vermouth sec?",
+    "Le dry martini est le classique : 60 ml de gin et 10 ml de vermouth sec, remués puis filtrés dans un verre bien froid."
+   ],
+   [
+    "Combien de temps se conserve le vermouth ouvert?",
+    "Environ un à deux mois au frigo, bien bouché. Après, il perd ses arômes et devient aigre."
+   ],
+   [
+    "Peut-on boire le vermouth seul?",
+    "Oui. Rouge ou sec, sur glace avec un zeste d’orange ou de citron, ou allongé d’un trait d’eau gazeuse, il fait un apéro léger."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cócteles con vermut: qué hacer con vermut rojo y seco — Dernier Verre",
+  "desc": "Qué hacer con vermut: el Manhattan, el Negroni, el dry martini y más, con medidas exactas en ml y oz y cómo conservar una botella abierta.",
+  "nav": "Cócteles con vermut",
+  "h1": "Cócteles con vermut.",
+  "lead": "El vermut es un vino fortificado y aromatizado con hierbas y especias. Es la mitad discreta de muchos grandes cócteles removidos: aquí tienes {n}.",
+  "body": "<h2>Rojo o seco</h2>\n<p>El vermut rojo es intenso, especiado y ligeramente amargo. Acompaña al whisky en el {{recipe:manhattan}} —50 ml de rye, 20 ml de vermut y dos golpes de Angostura— y al Campari en el {{recipe:negroni}}, el {{recipe:boulevardier}} y el {{recipe:americano}}. El vermut seco (blanco) es fresco y herbáceo: en el {{recipe:dry-martini}} solo lleva 10 ml frente a 60 ml de ginebra, lo justo para suavizarla.</p>\n<h2>Siempre en la nevera</h2>\n<p>Como es vino, el vermut se oxida una vez abierto y se vuelve plano y ácido. Cierra bien la botella, guárdala en la nevera y termínala en uno o dos meses. Si lo usas poco, compra media botella (375 ml). Un vermut pasado es la causa más habitual de un Manhattan o un martini casero decepcionante.</p>\n<h2>Remover, no agitar</h2>\n<p>Salvo el Americano, todos los cócteles de esta página se remueven unos 30 segundos con hielo y se cuelan. Remover enfría y diluye sin enturbiar ni añadir burbujas. La guía {{guide:techniques}} explica cómo, y {{guide:old-fashioned-manhattan-sazerac}} compara el Manhattan con sus primos de whisky.</p>",
+  "faq": [
+   [
+    "¿Qué puedo hacer con vermut rojo?",
+    "Un Manhattan, un Negroni, un Boulevardier o un Americano. También da profundidad a un Campari con soda."
+   ],
+   [
+    "¿Qué puedo hacer con vermut seco?",
+    "El dry martini es el clásico: 60 ml de ginebra y 10 ml de vermut seco, removidos y colados en una copa bien fría."
+   ],
+   [
+    "¿Cuánto dura el vermut abierto?",
+    "Uno o dos meses en la nevera, bien cerrado. Después pierde aroma y empieza a saber ácido."
+   ],
+   [
+    "¿Se puede tomar el vermut solo?",
+    "Sí. Rojo o seco, con hielo y una piel de naranja o limón, o con un chorrito de agua con gas, es un aperitivo ligero."
+   ]
+  ]
+ }
+}

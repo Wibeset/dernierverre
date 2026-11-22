@@ -1,0 +1,80 @@
+{
+ "order": 1,
+ "group": "base",
+ "match": {
+  "base": [
+   "gin"
+  ]
+ },
+ "slug": {
+  "en": "gin",
+  "fr": "gin",
+  "es": "ginebra"
+ },
+ "en": {
+  "title": "{n} gin cocktails: classic recipes with exact measures — Dernier Verre",
+  "desc": "{n} gin cocktail recipes, from the Negroni and the gimlet to the Aviation and the Last Word, with exact measures in ml and oz.",
+  "nav": "Gin cocktails",
+  "h1": "Gin cocktails.",
+  "lead": "Juniper, citrus peel, a little spice: gin is the backbone of more classics than any other spirit. Here are {n} of them, from two-ingredient highballs to stirred bitter drinks.",
+  "body": "<h2>Where to start</h2>\n<p>If you have a bottle of gin and a lemon or a lime, you are already a few minutes from a great drink. The {{recipe:gimlet}} is gin, lime and simple syrup; swap the lime for lemon and add honey and you have a {{recipe:bees-knees}}. Add a little mint to the gimlet and it becomes a {{recipe:southside}}. For a long drink, a {{recipe:gin-tonic}} or a {{recipe:gin-fizz}} need nothing more than something fizzy.</p>\n<h2>Which gin to buy</h2>\n<p>A London dry gin — dry, juniper-forward, around 40 to 47% — works in every recipe on this page. Softer, more floral gins suit the {{recipe:gin-tonic}} and the {{recipe:french-75}}; a punchier, higher-proof gin stands up better in the {{recipe:negroni}} and the {{recipe:dry-martini}}, where nothing hides it.</p>\n<h2>Shaken or stirred</h2>\n<p>Gin drinks with citrus — the {{recipe:aviation}}, the {{recipe:clover-club}}, the {{recipe:last-word}} — are shaken hard to chill, dilute and aerate them. Drinks made only of spirits and vermouth, like the martini and the Negroni, are stirred so they stay clear and silky. See {{guide:techniques}} for why.</p>",
+  "faq": [
+   [
+    "What is the easiest gin cocktail to make?",
+    "The gin and tonic: 50 ml of gin over ice, topped with 150 ml of tonic and a wedge of lime. The gimlet comes a close second, with only gin, lime juice and simple syrup."
+   ],
+   [
+    "What mixes well with gin?",
+    "Citrus (lime, lemon, grapefruit), tonic and soda water, red and dry vermouth, Campari, honey, mint and berries. Most gin classics are some mix of gin, citrus and a sweetener."
+   ],
+   [
+    "Which gin cocktails are strong?",
+    "The dry martini, the Negroni and the Last Word are all-spirit or nearly so, served short. For something lighter, choose a gin and tonic or a gin fizz, which are lengthened with tonic or soda."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails au gin : recettes classiques et doses exactes — Dernier Verre",
+  "desc": "{n} recettes de cocktails au gin, du Negroni et du gimlet à l’Aviation et au Last Word, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails au gin",
+  "h1": "Cocktails au gin.",
+  "lead": "Genièvre, zeste d’agrumes, un peu d’épices : le gin est à la base de plus de classiques que n’importe quel autre alcool. En voici {n}, du long drink à deux ingrédients au cocktail amer remué.",
+  "body": "<h2>Par où commencer</h2>\n<p>Avec une bouteille de gin et une lime ou un citron, vous êtes à quelques minutes d’un excellent cocktail. Le {{recipe:gimlet}}, c’est du gin, du jus de lime et du sirop simple; remplacez la lime par du citron et le sirop par du miel, et vous obtenez un {{recipe:bees-knees}}. Ajoutez un peu de menthe au gimlet et il devient un {{recipe:southside}}. Pour un long drink, le {{recipe:gin-tonic}} et le {{recipe:gin-fizz}} ne demandent rien de plus qu’une boisson pétillante.</p>\n<h2>Quel gin acheter</h2>\n<p>Un London dry — sec, axé sur le genièvre, de 40 à 47 % — convient à toutes les recettes de cette page. Les gins plus doux et floraux brillent dans le {{recipe:gin-tonic}} et le {{recipe:french-75}}; un gin plus corsé tient mieux tête au {{recipe:negroni}} et au {{recipe:dry-martini}}, où rien ne le cache.</p>\n<h2>Au shaker ou au verre à mélange</h2>\n<p>Les cocktails au gin avec des agrumes — l’{{recipe:aviation}}, le {{recipe:clover-club}}, le {{recipe:last-word}} — se secouent vigoureusement pour les refroidir, les diluer et les aérer. Ceux qui ne contiennent que des alcools et du vermouth, comme le martini et le Negroni, se remuent pour rester limpides et soyeux. Le guide {{guide:techniques}} explique pourquoi.</p>",
+  "faq": [
+   [
+    "Quel est le cocktail au gin le plus facile?",
+    "Le gin tonic : 50 ml de gin sur glace, complétés de 150 ml de tonic et d’un quartier de lime. Le gimlet suit de près, avec seulement du gin, du jus de lime et du sirop simple."
+   ],
+   [
+    "Qu’est-ce qui se marie bien avec le gin?",
+    "Les agrumes (lime, citron, pamplemousse), le tonic et l’eau gazeuse, le vermouth rouge ou sec, le Campari, le miel, la menthe et les petits fruits. La plupart des classiques au gin combinent gin, agrume et sucre."
+   ],
+   [
+    "Quels cocktails au gin sont les plus forts?",
+    "Le dry martini, le Negroni et le Last Word sont presque entièrement composés d’alcool et servis courts. Pour plus léger, choisissez un gin tonic ou un gin fizz, allongés de tonic ou d’eau gazeuse."
+   ]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con ginebra: recetas con medidas exactas — Dernier Verre",
+  "desc": "{n} recetas de cócteles con ginebra, del Negroni y el gimlet al Aviation y el Last Word, con medidas exactas en ml y oz.",
+  "nav": "Cócteles con ginebra",
+  "h1": "Cócteles con ginebra.",
+  "lead": "Enebro, piel de cítricos, un toque de especias: la ginebra es la base de más clásicos que cualquier otro destilado. Aquí tienes {n}, del trago largo de dos ingredientes al cóctel amargo removido.",
+  "body": "<h2>Por dónde empezar</h2>\n<p>Con una botella de ginebra y una lima o un limón estás a pocos minutos de un gran cóctel. El {{recipe:gimlet}} es ginebra, zumo de lima y almíbar simple; cambia la lima por limón y el almíbar por miel y tendrás un {{recipe:bees-knees}}. Añade un poco de menta al gimlet y se convierte en un {{recipe:southside}}. Para un trago largo, el {{recipe:gin-tonic}} y el {{recipe:gin-fizz}} solo necesitan algo con burbujas.</p>\n<h2>Qué ginebra comprar</h2>\n<p>Una London dry —seca, con el enebro en primer plano, de 40 a 47 %— sirve para todas las recetas de esta página. Las ginebras más suaves y florales lucen en el {{recipe:gin-tonic}} y el {{recipe:french-75}}; una ginebra con más carácter aguanta mejor en el {{recipe:negroni}} y el {{recipe:dry-martini}}, donde nada la esconde.</p>\n<h2>Agitado o removido</h2>\n<p>Los cócteles de ginebra con cítricos —el {{recipe:aviation}}, el {{recipe:clover-club}}, el {{recipe:last-word}}— se agitan con fuerza para enfriarlos, diluirlos y airearlos. Los que solo llevan destilados y vermut, como el martini y el Negroni, se remueven para que queden limpios y sedosos. La guía {{guide:techniques}} explica por qué.</p>",
+  "faq": [
+   [
+    "¿Cuál es el cóctel con ginebra más fácil?",
+    "El gin-tonic: 50 ml de ginebra sobre hielo, completados con 150 ml de tónica y una cuña de lima. Le sigue de cerca el gimlet, con solo ginebra, zumo de lima y almíbar simple."
+   ],
+   [
+    "¿Con qué combina bien la ginebra?",
+    "Con cítricos (lima, limón, pomelo), tónica y agua con gas, vermut rojo o seco, Campari, miel, menta y frutos rojos. Casi todos los clásicos de ginebra combinan ginebra, un cítrico y algo dulce."
+   ],
+   [
+    "¿Qué cócteles con ginebra son más fuertes?",
+    "El dry martini, el Negroni y el Last Word son casi solo alcohol y se sirven cortos. Si buscas algo más ligero, elige un gin-tonic o un gin fizz, alargados con tónica o agua con gas."
+   ]
+  ]
+ }
+}

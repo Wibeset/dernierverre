@@ -1,0 +1,45 @@
+{
+ "order": 22,
+ "group": "occasion",
+ "match": {"occasion": ["apero"]},
+ "slug": {"en": "aperitif", "fr": "apero", "es": "aperitivo"},
+ "en": {
+  "title": "{n} aperitif cocktails: bitter, dry and bright — Dernier Verre",
+  "desc": "{n} aperitif cocktail recipes to open an evening: the Negroni, the Americano, the spritz, the martini and crisp sours, with exact measures.",
+  "nav": "Aperitif cocktails",
+  "h1": "Aperitif cocktails.",
+  "lead": "Bitter, dry or tart rather than sweet: drinks that wake up the appetite before dinner. {n} recipes, from a long Americano to a stirred martini.",
+  "body": "<h2>Bitter to start</h2>\n<p>Italian bitter aperitifs are made for this hour. The {{recipe:americano}} is the gentlest: 30 ml of Campari and 30 ml of sweet vermouth over ice, topped with soda water. Swap the soda for gin and you have a {{recipe:negroni}}; use bourbon instead of gin and it becomes a {{recipe:boulevardier}}, rounder and warmer. The {{recipe:aperol-spritz}} — prosecco, Aperol and soda water, 3-2-1 — is the lighter, sunnier version. All four are built or stirred, so they’re quick to make between two trays of snacks.</p>\n<h2>Dry and tart</h2>\n<p>If bitterness isn’t your thing, go dry or sour. The {{recipe:dry-martini}} is gin and a little dry vermouth, stirred very cold. The {{recipe:gimlet}}, the {{recipe:daiquiri}} and the {{recipe:clover-club}} are shaken with fresh citrus and only enough sugar to balance it, which keeps them sharp. Serve them small, in a chilled coupe: an aperitif should be finished before it warms up.</p>\n<h2>What to serve alongside</h2>\n<p>Salty food is the best partner for an aperitif: olives, chips, nuts, cured meats, a sharp cheese. They bring out the bitterness of Campari and soften the acidity of a sour. For guests who aren’t drinking, the {{recipe:pamplemousse-romarin}} has the same bitter-tart profile with no alcohol at all.</p>",
+  "faq": [
+   ["What is an aperitif cocktail?", "A drink served before a meal to open the appetite. Aperitif cocktails tend to be dry, bitter or tart rather than sweet or creamy, and they’re usually served short or lengthened with soda."],
+   ["What is the best aperitif cocktail?", "The Negroni is the classic: gin, Campari and sweet vermouth in equal parts. For something lighter, the Americano and the Aperol spritz are lengthened with soda water or prosecco."],
+   ["What is a light aperitif cocktail?", "The Americano, the Aperol spritz, the gin and tonic and the kir royal are all long or low in alcohol. They suit an aperitif that lasts a while."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails pour l’apéro : amers, secs et vifs — Dernier Verre",
+  "desc": "{n} recettes de cocktails d’apéro pour ouvrir la soirée : Negroni, Americano, spritz, martini et sours bien vifs, avec doses exactes.",
+  "nav": "Cocktails d’apéro",
+  "h1": "Cocktails d’apéro.",
+  "lead": "Amers, secs ou acidulés plutôt que sucrés : des cocktails qui ouvrent l’appétit avant le repas. {n} recettes, du long Americano au martini remué.",
+  "body": "<h2>L’amertume pour commencer</h2>\n<p>Les apéritifs amers italiens sont faits pour ce moment-là. L’{{recipe:americano}} est le plus doux : 30 ml de Campari et 30 ml de vermouth rouge sur glace, complétés d’eau gazeuse. Remplacez l’eau gazeuse par du gin et vous obtenez un {{recipe:negroni}}; prenez du bourbon plutôt que du gin, et c’est un {{recipe:boulevardier}}, plus rond et plus chaleureux. L’{{recipe:aperol-spritz}} — prosecco, Aperol et eau gazeuse, en 3-2-1 — en est la version légère et ensoleillée. Les quatre se font au verre ou remués : rapides à préparer entre deux plateaux de bouchées.</p>\n<h2>Secs et acidulés</h2>\n<p>Si l’amertume n’est pas votre truc, misez sur le sec ou l’acidulé. Le {{recipe:dry-martini}}, c’est du gin et un peu de vermouth sec, remués très froids. Le {{recipe:gimlet}}, le {{recipe:daiquiri}} et le {{recipe:clover-club}} se secouent avec des agrumes frais et juste assez de sucre pour l’équilibre, ce qui les garde vifs. Servez-les petits, dans une coupe bien froide : un cocktail d’apéro se boit avant de se réchauffer.</p>\n<h2>Quoi servir avec</h2>\n<p>Le salé est le meilleur allié de l’apéro : olives, croustilles, noix, charcuteries, fromage bien relevé. Ils font ressortir l’amertume du Campari et adoucissent l’acidité d’un sour. Pour les invités qui ne boivent pas, la {{recipe:pamplemousse-romarin}} offre le même profil amer et acidulé, sans alcool.</p>",
+  "faq": [
+   ["C’est quoi, un cocktail d’apéro?", "Un cocktail servi avant le repas pour ouvrir l’appétit. Il est généralement sec, amer ou acidulé plutôt que sucré ou crémeux, et servi court ou allongé d’eau gazeuse."],
+   ["Quel est le meilleur cocktail pour l’apéro?", "Le Negroni est le classique : gin, Campari et vermouth rouge à parts égales. Pour plus léger, l’Americano et l’Aperol spritz sont allongés d’eau gazeuse ou de prosecco."],
+   ["Quel cocktail léger servir à l’apéro?", "L’Americano, l’Aperol spritz, le gin tonic et le kir royal sont longs ou peu alcoolisés. Ils conviennent à un apéro qui s’étire."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles de aperitivo: amargos, secos y frescos — Dernier Verre",
+  "desc": "{n} recetas de cócteles de aperitivo para abrir la noche: Negroni, Americano, spritz, martini y sours bien vivos, con medidas exactas.",
+  "nav": "Cócteles de aperitivo",
+  "h1": "Cócteles de aperitivo.",
+  "lead": "Amargos, secos o ácidos más que dulces: tragos que abren el apetito antes de comer. {n} recetas, del Americano largo al martini removido.",
+  "body": "<h2>Empezar con amargor</h2>\n<p>Los aperitivos amargos italianos están hechos para esta hora. El {{recipe:americano}} es el más suave: 30 ml de Campari y 30 ml de vermut rojo sobre hielo, completados con agua con gas. Cambia el agua con gas por ginebra y tendrás un {{recipe:negroni}}; usa bourbon en lugar de ginebra y será un {{recipe:boulevardier}}, más redondo y cálido. El {{recipe:aperol-spritz}} —prosecco, Aperol y agua con gas, en proporción 3-2-1— es la versión ligera y soleada. Los cuatro se hacen en el vaso o removidos, así que se preparan en un momento entre una tapa y otra.</p>\n<h2>Secos y ácidos</h2>\n<p>Si el amargor no es lo tuyo, ve a lo seco o a lo ácido. El {{recipe:dry-martini}} es ginebra y un poco de vermut seco, removidos muy fríos. El {{recipe:gimlet}}, el {{recipe:daiquiri}} y el {{recipe:clover-club}} se agitan con cítricos frescos y el azúcar justo para equilibrar, y por eso quedan vivos. Sírvelos pequeños, en copa coupé bien fría: un aperitivo se termina antes de que se caliente.</p>\n<h2>Qué servir al lado</h2>\n<p>Lo salado es el mejor compañero del aperitivo: aceitunas, patatas fritas, frutos secos, embutido, un queso curado. Realzan el amargor del Campari y suavizan la acidez de un sour. Para quien no bebe, la {{recipe:pamplemousse-romarin}} tiene el mismo perfil amargo y ácido, sin nada de alcohol.</p>",
+  "faq": [
+   ["¿Qué es un cóctel de aperitivo?", "Un trago que se sirve antes de comer para abrir el apetito. Suele ser seco, amargo o ácido más que dulce o cremoso, y se sirve corto o alargado con agua con gas."],
+   ["¿Cuál es el mejor cóctel de aperitivo?", "El Negroni es el clásico: ginebra, Campari y vermut rojo a partes iguales. Si buscas algo más ligero, el Americano y el Aperol spritz se alargan con agua con gas o prosecco."],
+   ["¿Qué cóctel ligero puedo servir de aperitivo?", "El Americano, el Aperol spritz, el gin tonic y el kir royal son largos o tienen poco alcohol. Van bien para un aperitivo que se alarga."]
+  ]
+ }
+}

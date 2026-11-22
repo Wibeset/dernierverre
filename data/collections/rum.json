@@ -1,0 +1,45 @@
+{
+ "order": 4,
+ "group": "base",
+ "match": {"base": ["rhum"]},
+ "slug": {"en": "rum", "fr": "rhum", "es": "ron"},
+ "en": {
+  "title": "{n} rum cocktails: mojito, daiquiri, mai tai and more — Dernier Verre",
+  "desc": "{n} rum cocktail recipes with exact measures: the mojito, daiquiri, piña colada, mai tai, Cuba libre, Dark 'n' Stormy and caipirinha, in ml and oz.",
+  "nav": "Rum cocktails",
+  "h1": "Rum cocktails.",
+  "lead": "Lime, sugar and rum: the formula behind half the drinks you want on a hot afternoon. Here are {n} of them, from the three-ingredient daiquiri to the tiki mai tai.",
+  "body": "<h2>White or amber</h2>\n<p>White rum is light and clean; it goes into the {{recipe:daiquiri}}, the {{recipe:mojito}}, the {{recipe:cuba-libre}} and the {{recipe:pina-colada}}. Amber rum, aged in wood, has more vanilla and spice: it is the backbone of the {{recipe:dark-n-stormy}}, and the {{recipe:mai-tai}} uses both. The {{recipe:caipirinha}} is made with cachaça, Brazil’s sugarcane spirit, which is grassier than rum. If you buy one bottle, start with white rum: it opens four of the {n} recipes.</p>\n<h2>The daiquiri first</h2>\n<p>Learn the {{recipe:daiquiri}} and you understand rum drinks: 60 ml of white rum, 25 ml of lime juice and 15 ml of simple syrup, shaken hard and strained into a chilled coupe. Too sharp? Add 5 ml of syrup. Too sweet? A little more lime. The same balance runs through the mojito, which adds mint and soda water.</p>\n<h2>Muddling and blending</h2>\n<p>For the mojito, press the mint gently with the syrup to release its oils; shredding it makes the drink bitter. For the caipirinha, muddle the lime wedges with the sugar firmly, to get the juice and the oils from the peel. The piña colada is blended with ice until smooth. The difference between the two muddled classics is in {{guide:mojito-caipirinha}}.</p>",
+  "faq": [
+   ["What is the easiest rum cocktail?", "The Cuba libre: 50 ml of white rum and 10 ml of lime juice over ice, topped with 120 ml of cola. The daiquiri, with rum, lime and syrup, is a close second."],
+   ["Which rum is best for a mojito?", "A white rum. It keeps the drink light and lets the mint and lime come through; an amber rum gives a heavier, sweeter mojito."],
+   ["Is a caipirinha made with rum?", "Not quite: it is made with cachaça, a Brazilian spirit distilled from fresh sugarcane juice. It tastes grassier than most rums."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails au rhum : mojito, daïquiri, mai tai et plus — Dernier Verre",
+  "desc": "{n} recettes de cocktails au rhum avec doses exactes : mojito, daïquiri, piña colada, mai tai, Cuba libre, Dark 'n' Stormy et caïpirinha, en ml et en oz.",
+  "nav": "Cocktails au rhum",
+  "h1": "Cocktails au rhum.",
+  "lead": "Lime, sucre et rhum : la formule derrière la moitié des cocktails dont on rêve par un après-midi de canicule. En voici {n}, du daïquiri à trois ingrédients au mai tai tiki.",
+  "body": "<h2>Blanc ou ambré</h2>\n<p>Le rhum blanc est léger et net; il va dans le {{recipe:daiquiri}}, le {{recipe:mojito}}, le {{recipe:cuba-libre}} et la {{recipe:pina-colada}}. Le rhum ambré, vieilli en fût, a plus de vanille et d’épices : c’est la base du {{recipe:dark-n-stormy}}, et le {{recipe:mai-tai}} utilise les deux. La {{recipe:caipirinha}} se fait à la cachaça, l’eau-de-vie de canne brésilienne, plus herbacée que le rhum. Si vous n’achetez qu’une bouteille, commencez par le rhum blanc : il ouvre quatre des {n} recettes.</p>\n<h2>Le daïquiri d’abord</h2>\n<p>Maîtrisez le {{recipe:daiquiri}} et vous comprendrez les cocktails au rhum : 60 ml de rhum blanc, 25 ml de jus de lime et 15 ml de sirop simple, secoués vigoureusement et filtrés dans une coupe bien froide. Trop acide? Ajoutez 5 ml de sirop. Trop sucré? Un peu plus de lime. Le même équilibre se retrouve dans le mojito, qui ajoute menthe et eau gazeuse.</p>\n<h2>Piler et mélanger</h2>\n<p>Pour le mojito, pressez doucement la menthe avec le sirop pour libérer ses huiles; la déchiqueter rend le cocktail amer. Pour la caïpirinha, pilez fermement les quartiers de lime avec le sucre pour extraire le jus et les huiles du zeste. La piña colada se passe au mélangeur avec de la glace jusqu’à ce qu’elle soit lisse. La différence entre les deux classiques pilés est expliquée dans {{guide:mojito-caipirinha}}.</p>",
+  "faq": [
+   ["Quel est le cocktail au rhum le plus facile?", "Le Cuba libre : 50 ml de rhum blanc et 10 ml de jus de lime sur glace, complétés de 120 ml de cola. Le daïquiri, avec rhum, lime et sirop, suit de près."],
+   ["Quel rhum pour un mojito?", "Un rhum blanc. Il garde le cocktail léger et laisse ressortir la menthe et la lime; un rhum ambré donne un mojito plus lourd et plus sucré."],
+   ["La caïpirinha se fait-elle au rhum?", "Pas tout à fait : elle se fait à la cachaça, une eau-de-vie brésilienne distillée à partir de jus de canne frais. Son goût est plus herbacé que celui de la plupart des rhums."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con ron: mojito, daiquiri, mai tai y más — Dernier Verre",
+  "desc": "{n} recetas de cócteles con ron con medidas exactas: mojito, daiquiri, piña colada, mai tai, Cuba libre, Dark 'n' Stormy y caipiriña, en ml y oz.",
+  "nav": "Cócteles con ron",
+  "h1": "Cócteles con ron.",
+  "lead": "Lima, azúcar y ron: la fórmula detrás de la mitad de los cócteles que apetecen en una tarde de calor. Aquí tienes {n}, del daiquiri de tres ingredientes al mai tai tiki.",
+  "body": "<h2>Blanco o añejo</h2>\n<p>El ron blanco es ligero y limpio; va en el {{recipe:daiquiri}}, el {{recipe:mojito}}, el {{recipe:cuba-libre}} y la {{recipe:pina-colada}}. El ron añejo, envejecido en barrica, tiene más vainilla y especias: es la base del {{recipe:dark-n-stormy}}, y el {{recipe:mai-tai}} lleva los dos. La {{recipe:caipirinha}} se prepara con cachaça, el aguardiente de caña brasileño, más herbáceo que el ron. Si solo compras una botella, empieza por el ron blanco: abre cuatro de las {n} recetas.</p>\n<h2>Primero, el daiquiri</h2>\n<p>Domina el {{recipe:daiquiri}} y entenderás los cócteles con ron: 60 ml de ron blanco, 25 ml de zumo de lima y 15 ml de almíbar simple, agitados con fuerza y colados en una copa bien fría. ¿Demasiado ácido? Añade 5 ml de almíbar. ¿Demasiado dulce? Un poco más de lima. El mismo equilibrio está en el mojito, que suma menta y agua con gas.</p>\n<h2>Machacar y batir</h2>\n<p>Para el mojito, presiona la menta con suavidad junto al almíbar para liberar sus aceites; si la destrozas, el cóctel amarga. Para la caipiriña, machaca con firmeza los gajos de lima con el azúcar para sacar el zumo y los aceites de la piel. La piña colada se bate con hielo hasta que quede lisa. La diferencia entre los dos clásicos machacados está en {{guide:mojito-caipirinha}}.</p>",
+  "faq": [
+   ["¿Cuál es el cóctel con ron más fácil?", "El Cuba libre: 50 ml de ron blanco y 10 ml de zumo de lima sobre hielo, completados con 120 ml de cola. El daiquiri, con ron, lima y almíbar, le sigue de cerca."],
+   ["¿Qué ron es mejor para un mojito?", "Un ron blanco. Mantiene el cóctel ligero y deja que se noten la menta y la lima; un ron añejo da un mojito más pesado y dulce."],
+   ["¿La caipiriña lleva ron?", "No exactamente: lleva cachaça, un aguardiente brasileño destilado del zumo fresco de caña de azúcar. Sabe más herbáceo que la mayoría de los rones."]
+  ]
+ }
+}

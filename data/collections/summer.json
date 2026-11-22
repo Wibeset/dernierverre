@@ -1,0 +1,45 @@
+{
+ "order": 23,
+ "group": "occasion",
+ "match": {"occasion": ["terrasse"]},
+ "slug": {"en": "summer", "fr": "ete", "es": "verano"},
+ "en": {
+  "title": "{n} summer cocktails for the patio — Dernier Verre",
+  "desc": "{n} summer cocktail recipes for the patio: mojito, margarita, paloma, spritz, piña colada and alcohol-free coolers, with exact measures.",
+  "nav": "Summer cocktails",
+  "h1": "Summer cocktails.",
+  "lead": "Tall, cold and full of citrus: drinks to sip slowly in the sun. {n} recipes for the patio, the dock and the backyard, including several with no alcohol at all.",
+  "body": "<h2>Long, fizzy and easy</h2>\n<p>In the heat, the best drinks are the ones lengthened with something bubbly. The {{recipe:paloma}} is tequila, grapefruit and lime juice topped with soda water and a pinch of salt; the {{recipe:moscow-mule}} and the {{recipe:dark-n-stormy}} lean on spicy ginger beer; the {{recipe:gin-tonic}} needs only two bottles. All are built straight in the glass, so you can make them one-handed with a plate of food in the other.</p>\n<h2>Mint, lime and crushed ice</h2>\n<p>The {{recipe:mojito}} and the {{recipe:caipirinha}} are muddled: press the mint or the lime gently in the glass to release the oils, without shredding it. Fill the glass with crushed ice, which chills fast and dilutes just enough. The {{recipe:southside}} has the same mint and lime freshness, but shaken and served up. For something sweeter and more tropical, the {{recipe:pina-colada}} goes in the blender with rum, coconut cream and pineapple juice, and the {{recipe:mai-tai}} brings two rums and orgeat.</p>\n<h2>Plan for the heat</h2>\n<p>Buy more ice than you think — about a kilo per guest for an afternoon — and keep juices and bottles in a cooler. Squeeze citrus the same day. And alternate: the {{recipe:limonade-concombre}}, the {{recipe:virgin-mojito}} and the {{recipe:virgin-colada}} are as refreshing as the originals, which matters when the sun is out all day. For a quick fix, see {{collection:easy}}.</p>",
+  "faq": [
+   ["What are the best summer cocktails?", "Long, citrusy drinks topped with something fizzy: the mojito, the paloma, the Aperol spritz, the Moscow mule and the gin and tonic. The margarita and the piña colada are the summer classics served shorter or blended."],
+   ["What summer cocktails are easy to make?", "The gin and tonic, the Moscow mule, the paloma and the Aperol spritz are all built in the glass, with no shaker. The daiquiri takes only rum, lime juice and simple syrup."],
+   ["What is a refreshing alcohol-free summer drink?", "The virgin mojito, the cucumber-basil lemonade and the virgin paloma are all tart, fizzy and served over plenty of ice."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails d’été pour la terrasse — Dernier Verre",
+  "desc": "{n} recettes de cocktails d’été pour la terrasse : mojito, margarita, paloma, spritz, piña colada et boissons sans alcool, avec doses exactes.",
+  "nav": "Cocktails d’été",
+  "h1": "Cocktails d’été.",
+  "lead": "Longs, froids et pleins d’agrumes : des cocktails à siroter au soleil. {n} recettes pour la terrasse, le quai du chalet et la cour arrière, dont plusieurs sans alcool.",
+  "body": "<h2>Longs, pétillants et faciles</h2>\n<p>Quand il fait chaud, les meilleurs cocktails sont ceux qu’on allonge de bulles. La {{recipe:paloma}}, c’est de la tequila, du jus de pamplemousse et de lime, complétés d’eau gazeuse avec une pincée de sel; le {{recipe:moscow-mule}} et le {{recipe:dark-n-stormy}} misent sur le piquant du ginger beer; le {{recipe:gin-tonic}} ne demande que deux bouteilles. Tous se montent directement dans le verre : on les prépare d’une main, l’assiette de grillades dans l’autre.</p>\n<h2>Menthe, lime et glace pilée</h2>\n<p>Le {{recipe:mojito}} et la {{recipe:caipirinha}} se pilent : pressez doucement la menthe ou la lime dans le verre pour libérer les huiles, sans les déchiqueter. Remplissez de glace pilée, qui refroidit vite et dilue juste assez. Le {{recipe:southside}} a la même fraîcheur menthe-lime, mais secoué et servi sans glace. Pour plus sucré et tropical, la {{recipe:pina-colada}} passe au mélangeur avec rhum, crème de coco et jus d’ananas, et le {{recipe:mai-tai}} réunit deux rhums et du sirop d’orgeat.</p>\n<h2>Prévoir pour la chaleur</h2>\n<p>Achetez plus de glace que prévu — environ un kilo par invité pour un après-midi — et gardez jus et bouteilles dans une glacière. Pressez les agrumes le jour même. Et alternez : la {{recipe:limonade-concombre}}, le {{recipe:virgin-mojito}} et la {{recipe:virgin-colada}} rafraîchissent autant que les originaux, ce qui compte quand le soleil tape toute la journée. Pour aller vite : {{collection:easy}}.</p>",
+  "faq": [
+   ["Quels sont les meilleurs cocktails d’été?", "Les longs drinks aux agrumes allongés de bulles : mojito, paloma, Aperol spritz, Moscow mule et gin tonic. La margarita et la piña colada sont les classiques de l’été servis plus courts ou au mélangeur."],
+   ["Quels cocktails d’été sont faciles à faire?", "Le gin tonic, le Moscow mule, la paloma et l’Aperol spritz se montent tous dans le verre, sans shaker. Le daiquiri ne demande que du rhum, du jus de lime et du sirop simple."],
+   ["Quelle boisson d’été sans alcool servir?", "Le virgin mojito, la limonade concombre-basilic et la paloma sans alcool sont acidulés, pétillants et servis sur beaucoup de glace."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles de verano para la terraza — Dernier Verre",
+  "desc": "{n} recetas de cócteles de verano para la terraza: mojito, margarita, paloma, spritz, piña colada y refrescos sin alcohol, con medidas exactas.",
+  "nav": "Cócteles de verano",
+  "h1": "Cócteles de verano.",
+  "lead": "Largos, fríos y llenos de cítricos: tragos para tomar despacio al sol. {n} recetas para la terraza, la piscina y la barbacoa, varias de ellas sin alcohol.",
+  "body": "<h2>Largos, con burbujas y fáciles</h2>\n<p>Con calor, los mejores cócteles son los que se alargan con algo burbujeante. La {{recipe:paloma}} lleva tequila, zumo de pomelo y de lima, completados con agua con gas y una pizca de sal; el {{recipe:moscow-mule}} y el {{recipe:dark-n-stormy}} se apoyan en el picante de la ginger beer; el {{recipe:gin-tonic}} solo necesita dos botellas. Todos se montan directamente en el vaso, así que se preparan con una mano mientras la otra sujeta el plato.</p>\n<h2>Menta, lima y hielo picado</h2>\n<p>El {{recipe:mojito}} y la {{recipe:caipirinha}} se machacan: presiona la menta o la lima con suavidad en el vaso para soltar los aceites, sin destrozarlas. Llena el vaso de hielo picado, que enfría rápido y diluye lo justo. El {{recipe:southside}} tiene la misma frescura de menta y lima, pero agitado y servido sin hielo. Si te apetece algo más dulce y tropical, la {{recipe:pina-colada}} va a la batidora con ron, crema de coco y zumo de piña, y el {{recipe:mai-tai}} junta dos rones y sirope de horchata (orgeat).</p>\n<h2>Prepárate para el calor</h2>\n<p>Compra más hielo del que crees —un kilo por invitado para una tarde— y guarda zumos y botellas en una nevera portátil. Exprime los cítricos el mismo día. Y alterna: la {{recipe:limonade-concombre}}, el {{recipe:virgin-mojito}} y la {{recipe:virgin-colada}} refrescan tanto como los originales, algo que se agradece cuando el sol aprieta todo el día. Si tienes prisa: {{collection:easy}}.</p>",
+  "faq": [
+   ["¿Cuáles son los mejores cócteles de verano?", "Los tragos largos con cítricos y burbujas: mojito, paloma, Aperol spritz, Moscow mule y gin tonic. La margarita y la piña colada son los clásicos del verano, más cortos o a la batidora."],
+   ["¿Qué cócteles de verano son fáciles de hacer?", "El gin tonic, el Moscow mule, la paloma y el Aperol spritz se montan en el vaso, sin coctelera. El daiquiri solo lleva ron, zumo de lima y almíbar simple."],
+   ["¿Qué bebida de verano sin alcohol puedo servir?", "El mojito sin alcohol, la limonada de pepino y albahaca y la paloma sin alcohol son ácidos, burbujeantes y se sirven con mucho hielo."]
+  ]
+ }
+}

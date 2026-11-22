@@ -13,6 +13,8 @@ Static HTML in English (`/`), French (`/fr/`) and Spanish (`/es/`), hosted on Gi
 | `data/en.json` | English recipe copy (names, taglines, descriptions, steps, garnishes) and labels |
 | `data/fr.json` | French descriptions and labels |
 | `data/es.json` | Spanish recipe copy, ingredients and labels. Names, taglines, steps, garnishes, ingredients and labels come from the app's `Recipes.xcstrings` / `Localizable.xcstrings`; descriptions are web-only |
+| `data/collections/<key>.json` | Collection pages (`/cocktails/<slug>/`): which recipes (`match`), slug and copy per language, FAQ. `{n}` is the recipe count |
+| `data/guides/<key>.json` | Guides (`/guides/<slug>/`, Spanish `/es/guias/`): practical articles and "X vs Y" comparisons. `recipes` lists the cocktails whose pages link to it |
 | `src/privacy.<lang>.html`, `src/support.<lang>.html` | Privacy policy and support page bodies |
 | `assets/site.css` | All styles. Colours and type follow the app's `Theme` (Components.swift) |
 | `assets/home.js`, `recipe.js`, `site.js` | Hero preview and "My bar" demo; ml/oz and glasses; FAQ and reveal |
@@ -28,6 +30,15 @@ python3 tools/images.py home  # only the home and recipe-list images
 
 `build.py` stops if a cocktail is missing English copy or a French description, or if its step
 count differs from the app's. Commit everything it writes: GitHub Pages serves the repo as is.
+
+## Collections and guides
+
+Each file holds `slug`, `order`, `group` and, for `en`, `fr` and `es`: `title`, `desc`, `nav` (chip label), `h1`, `lead`, `body` and an optional `faq`.
+A collection's `match` combines `base`, `ingredient`, `occasion`, `difficulty`, `strength`, `max_ingredients` or an ordered `ids` list.
+Bodies are HTML with placeholders: `{{recipe:id}}`, `{{collection:key}}`, `{{guide:key}}`, `{{tiles:id,id}}`, `{{tiles_ing:sirop}}`,
+`{{tiles_glass:coupe}}`, `{{tiles_method:shaker}}`, `{{compare:id,id}}`, `{{oz_table}}`, `{{bar_ranking}}`. Recipe pages link to every collection
+they belong to and every guide that lists them. `python3 tools/build.py --check` validates everything without writing.
+After adding one, render its preview image: `python3 tools/images.py <key>` (or `pages` for all).
 
 ## Updating recipes from the app
 

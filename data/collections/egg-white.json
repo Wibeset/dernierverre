@@ -1,0 +1,92 @@
+{
+ "order": 13,
+ "group": "ingredient",
+ "match": {
+  "ingredient": [
+   "blancOeuf"
+  ]
+ },
+ "slug": {
+  "en": "egg-white",
+  "fr": "blanc-d-oeuf",
+  "es": "clara-de-huevo"
+ },
+ "en": {
+  "title": "Egg white cocktails: sours with a silky foam — Dernier Verre",
+  "desc": "Cocktails with egg white: the whisky sour, pisco sour, Clover Club, gin fizz and amaretto sour. How to dry shake, and a vegan swap with aquafaba.",
+  "nav": "Egg white cocktails",
+  "h1": "Egg white cocktails.",
+  "lead": "An egg white adds no flavour to a cocktail, only texture: a silky body and a thick, white foam on top. Here are {n} drinks that use one, mostly sours.",
+  "body": "<h2>The dry shake</h2>\n<p>Egg white foams best when it is shaken without ice first. Put everything in the shaker, close it tightly and shake hard for about 10 seconds — the “dry shake”. Then add ice and shake another 15 seconds to chill and dilute, and strain. The foam settles into a smooth layer within a few seconds. On the {{recipe:pisco-sour}} and the {{recipe:whisky-sour}}, a few drops of Angostura on the foam add aroma and a nice pattern.</p>\n<h2>Which egg, and how much</h2>\n<p>One white per drink is plenty. Use very fresh eggs, kept in the fridge, and separate them cleanly so no yolk gets in. If you prefer not to use raw egg, buy pasteurized egg whites in a carton: about 30 ml replaces one white and foams almost as well. For a vegan version, use the same amount of aquafaba, the liquid from a can of chickpeas; it foams just like egg white and tastes neutral once shaken with citrus.</p>\n<h2>Optional in some recipes</h2>\n<p>In the {{recipe:clover-club}} and the {{recipe:pisco-sour}}, the white is part of the drink. In the {{recipe:whisky-sour}}, the {{recipe:gin-fizz}} and the {{recipe:amaretto-sour}}, it is optional: leave it out and you get a lighter, sharper drink. See {{guide:techniques}} for more on shaking.</p>",
+  "faq": [
+   [
+    "Why put egg white in a cocktail?",
+    "For texture. Shaken egg white gives a silky body and a thick foam, and softens the edge of the citrus. It adds almost no taste."
+   ],
+   [
+    "What is a dry shake?",
+    "Shaking the ingredients without ice for about 10 seconds before shaking again with ice. It whips the egg white into a denser, longer-lasting foam."
+   ],
+   [
+    "What can I use instead of egg white?",
+    "Pasteurized egg whites from a carton (about 30 ml per drink) or aquafaba, the liquid from canned chickpeas, in the same amount. Or simply leave it out where it is optional."
+   ],
+   [
+    "Does the cocktail taste like egg?",
+    "Not when the egg is fresh and the drink has citrus. A few drops of bitters or a citrus peel on the foam cover any faint smell."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Cocktails au blanc d’œuf : sours à la mousse soyeuse — Dernier Verre",
+  "desc": "Cocktails au blanc d’œuf : whisky sour, pisco sour, Clover Club, gin fizz et amaretto sour. Le dry shake, et l’aquafaba en version végane.",
+  "nav": "Cocktails au blanc d’œuf",
+  "h1": "Cocktails au blanc d’œuf.",
+  "lead": "Le blanc d’œuf n’ajoute aucun goût à un cocktail, seulement de la texture : une bouche soyeuse et une épaisse mousse blanche. En voici {n} qui en utilisent un, surtout des sours.",
+  "body": "<h2>Le dry shake</h2>\n<p>Le blanc d’œuf mousse mieux quand on le secoue d’abord sans glace. Mettez tous les ingrédients dans le shaker, fermez bien et secouez fort une dizaine de secondes : c’est le « dry shake ». Ajoutez ensuite la glace, secouez encore 15 secondes pour refroidir et diluer, puis filtrez. La mousse se pose en une couche lisse en quelques secondes. Sur le {{recipe:pisco-sour}} et le {{recipe:whisky-sour}}, quelques gouttes d’Angostura sur la mousse ajoutent du parfum et un joli motif.</p>\n<h2>Quel œuf, et combien</h2>\n<p>Un blanc par cocktail suffit. Prenez des œufs très frais, gardés au frigo, et séparez-les proprement pour qu’aucun jaune ne s’y glisse. Si vous préférez éviter l’œuf cru, achetez des blancs d’œufs pasteurisés en carton : environ 30 ml remplacent un blanc et moussent presque aussi bien. Pour une version végane, utilisez la même quantité d’aquafaba, le liquide d’une conserve de pois chiches; il mousse comme le blanc d’œuf et devient neutre une fois secoué avec des agrumes.</p>\n<h2>Facultatif dans certaines recettes</h2>\n<p>Dans le {{recipe:clover-club}} et le {{recipe:pisco-sour}}, le blanc fait partie du cocktail. Dans le {{recipe:whisky-sour}}, le {{recipe:gin-fizz}} et l’{{recipe:amaretto-sour}}, il est facultatif : sans lui, le cocktail est plus léger et plus vif. Voir {{guide:techniques}} pour tout savoir sur le shaker.</p>",
+  "faq": [
+   [
+    "Pourquoi mettre du blanc d’œuf dans un cocktail?",
+    "Pour la texture. Secoué, le blanc d’œuf donne une bouche soyeuse et une mousse épaisse, et adoucit le piquant des agrumes. Il n’ajoute presque aucun goût."
+   ],
+   [
+    "Qu’est-ce qu’un dry shake?",
+    "Secouer les ingrédients sans glace une dizaine de secondes avant de les secouer à nouveau avec de la glace. Le blanc d’œuf monte ainsi en une mousse plus dense et plus durable."
+   ],
+   [
+    "Par quoi remplacer le blanc d’œuf?",
+    "Par des blancs d’œufs pasteurisés en carton (environ 30 ml par cocktail) ou par la même quantité d’aquafaba, le liquide des pois chiches en conserve. Ou omettez-le simplement quand il est facultatif."
+   ],
+   [
+    "Est-ce que le cocktail goûte l’œuf?",
+    "Non, si l’œuf est frais et que le cocktail contient des agrumes. Quelques gouttes de bitters ou un zeste sur la mousse masquent toute légère odeur."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cócteles con clara de huevo: sours con espuma sedosa — Dernier Verre",
+  "desc": "Cócteles con clara de huevo: whisky sour, pisco sour, Clover Club, gin fizz y amaretto sour. Cómo hacer el dry shake y la versión vegana con aquafaba.",
+  "nav": "Cócteles con clara",
+  "h1": "Cócteles con clara de huevo.",
+  "lead": "La clara de huevo no aporta sabor a un cóctel, solo textura: un cuerpo sedoso y una espuma blanca y espesa. Aquí tienes {n} que la usan, casi todos sours.",
+  "body": "<h2>El dry shake</h2>\n<p>La clara espuma mejor si primero se agita sin hielo. Pon todos los ingredientes en la coctelera, ciérrala bien y agita con fuerza unos 10 segundos: es el «dry shake». Después añade hielo, agita otros 15 segundos para enfriar y diluir, y cuela. La espuma se asienta en una capa lisa en pocos segundos. En el {{recipe:pisco-sour}} y el {{recipe:whisky-sour}}, unas gotas de Angostura sobre la espuma aportan aroma y un bonito dibujo.</p>\n<h2>Qué huevo y cuánto</h2>\n<p>Con una clara por cóctel basta. Usa huevos muy frescos, guardados en la nevera, y sepáralos con cuidado para que no caiga yema. Si prefieres no usar huevo crudo, compra claras pasteurizadas en brick: unos 30 ml sustituyen a una clara y espuman casi igual. Para una versión vegana, usa la misma cantidad de aquafaba, el líquido de un bote de garbanzos; espuma como la clara y queda neutra al agitarla con cítricos.</p>\n<h2>Opcional en algunas recetas</h2>\n<p>En el {{recipe:clover-club}} y el {{recipe:pisco-sour}}, la clara forma parte del cóctel. En el {{recipe:whisky-sour}}, el {{recipe:gin-fizz}} y el {{recipe:amaretto-sour}} es opcional: sin ella, el trago es más ligero y más vivo. Consulta {{guide:techniques}} para saber más sobre la coctelera.</p>",
+  "faq": [
+   [
+    "¿Por qué se pone clara de huevo en un cóctel?",
+    "Por la textura. Agitada, la clara da un cuerpo sedoso y una espuma espesa, y suaviza la acidez de los cítricos. Casi no aporta sabor."
+   ],
+   [
+    "¿Qué es el dry shake?",
+    "Agitar los ingredientes sin hielo unos 10 segundos antes de volver a agitarlos con hielo. Así la clara monta una espuma más densa y duradera."
+   ],
+   [
+    "¿Con qué se puede sustituir la clara?",
+    "Con claras pasteurizadas en brick (unos 30 ml por cóctel) o con la misma cantidad de aquafaba, el líquido de los garbanzos de bote. O simplemente omítela cuando es opcional."
+   ],
+   [
+    "¿El cóctel sabe a huevo?",
+    "No, si el huevo es fresco y el cóctel lleva cítricos. Unas gotas de bitter o una piel de cítrico sobre la espuma tapan cualquier olor leve."
+   ]
+  ]
+ }
+}

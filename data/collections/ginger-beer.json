@@ -1,0 +1,80 @@
+{
+ "order": 12,
+ "group": "ingredient",
+ "match": {
+  "ingredient": [
+   "gingerBeer"
+  ]
+ },
+ "slug": {
+  "en": "ginger-beer",
+  "fr": "ginger-beer",
+  "es": "ginger-beer"
+ },
+ "en": {
+  "title": "Ginger beer cocktails: Moscow mule, Dark ’n’ Stormy — Dernier Verre",
+  "desc": "What to make with ginger beer: the Moscow mule, the Dark ’n’ Stormy and an alcohol-free mule, with exact measures in ml and oz.",
+  "nav": "Ginger beer cocktails",
+  "h1": "Ginger beer cocktails.",
+  "lead": "Spicy, fizzy and only a little sweet, ginger beer turns a single spirit and a squeeze of lime into a long, refreshing drink. Here are {n} of them, one without alcohol.",
+  "body": "<h2>The mule formula</h2>\n<p>Every drink here follows the same pattern: ice, a spirit, lime and plenty of ginger beer. The {{recipe:moscow-mule}} uses 50 ml of vodka, 15 ml of lime juice and 120 ml of ginger beer, traditionally in a copper mug. The {{recipe:dark-n-stormy}} swaps vodka for 60 ml of dark rum, floated on top so it sits in a dark layer over the ginger beer. And the {{recipe:ginger-mule-zero}} keeps only the ginger beer, lime and a few mint leaves. The guide {{guide:moscow-mule-dark-n-stormy}} compares the first two.</p>\n<h2>Ginger beer or ginger ale?</h2>\n<p>They are not the same. Ginger beer is brewed or flavoured to be strongly spicy and less sweet; ginger ale is a milder, sweeter soft drink. For a mule, choose a ginger beer with real bite, and taste a few: the spice level varies a lot from brand to brand. If yours is very sweet, add a little extra lime.</p>\n<h2>Keep it cold and fizzy</h2>\n<p>Fill the glass with ice first, use a cold bottle, and pour the ginger beer last, without stirring hard, so it keeps its bubbles. These drinks are built in the glass: no shaker needed.</p>",
+  "faq": [
+   [
+    "What alcohol goes with ginger beer?",
+    "Vodka (Moscow mule) and dark rum (Dark ’n’ Stormy) are the classics. Bourbon, tequila and gin also work with ginger beer and lime."
+   ],
+   [
+    "Is ginger beer alcoholic?",
+    "The ginger beer sold for cocktails is almost always a non-alcoholic soft drink. Check the label, since some brewed ginger beers do contain alcohol."
+   ],
+   [
+    "Do I need a copper mug for a Moscow mule?",
+    "No. The copper mug is traditional and keeps the drink cold, but a highball glass full of ice works just as well."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Cocktails au ginger beer : Moscow mule, Dark ’n’ Stormy — Dernier Verre",
+  "desc": "Que faire avec du ginger beer : le Moscow mule, le Dark ’n’ Stormy et un mule sans alcool, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails au ginger beer",
+  "h1": "Cocktails au ginger beer.",
+  "lead": "Piquant, pétillant et à peine sucré, le ginger beer transforme un seul alcool et un trait de lime en long drink rafraîchissant. En voici {n}, dont un sans alcool.",
+  "body": "<h2>La formule du mule</h2>\n<p>Tous les cocktails de cette page suivent le même modèle : de la glace, un alcool, de la lime et beaucoup de ginger beer. Le {{recipe:moscow-mule}} demande 50 ml de vodka, 15 ml de jus de lime et 120 ml de ginger beer, traditionnellement dans une tasse en cuivre. Le {{recipe:dark-n-stormy}} remplace la vodka par 60 ml de rhum ambré, versé en dernier pour qu’il flotte en couche sombre sur le ginger beer. Et le {{recipe:ginger-mule-zero}} ne garde que le ginger beer, la lime et quelques feuilles de menthe. Le guide {{guide:moscow-mule-dark-n-stormy}} compare les deux premiers.</p>\n<h2>Ginger beer ou ginger ale?</h2>\n<p>Ce n’est pas la même chose. Le ginger beer est brassé ou aromatisé pour être nettement piquant et moins sucré; le ginger ale est une boisson gazeuse plus douce et plus sucrée. Pour un mule, choisissez un ginger beer qui a du mordant, et goûtez-en quelques-uns : le piquant varie beaucoup d’une marque à l’autre. Si le vôtre est très sucré, ajoutez un peu plus de lime.</p>\n<h2>Bien froid, bien pétillant</h2>\n<p>Remplissez d’abord le verre de glace, utilisez une bouteille froide et versez le ginger beer en dernier, sans trop remuer, pour garder les bulles. Ces cocktails se montent au verre : pas besoin de shaker.</p>",
+  "faq": [
+   [
+    "Quel alcool va avec le ginger beer?",
+    "La vodka (Moscow mule) et le rhum ambré (Dark ’n’ Stormy) sont les classiques. Le bourbon, la tequila et le gin fonctionnent aussi avec ginger beer et lime."
+   ],
+   [
+    "Le ginger beer contient-il de l’alcool?",
+    "Le ginger beer vendu pour les cocktails est presque toujours une boisson gazeuse sans alcool. Vérifiez l’étiquette : certains ginger beers brassés contiennent de l’alcool."
+   ],
+   [
+    "Faut-il une tasse en cuivre pour un Moscow mule?",
+    "Non. La tasse en cuivre est traditionnelle et garde le cocktail froid, mais un verre highball rempli de glace fait tout aussi bien l’affaire."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cócteles con ginger beer: Moscow mule, Dark ’n’ Stormy — Dernier Verre",
+  "desc": "Qué hacer con ginger beer: el Moscow mule, el Dark ’n’ Stormy y un mule sin alcohol, con medidas exactas en ml y oz.",
+  "nav": "Cócteles con ginger beer",
+  "h1": "Cócteles con ginger beer.",
+  "lead": "Picante, con burbujas y apenas dulce, la ginger beer convierte un solo destilado y un chorro de lima en un trago largo y refrescante. Aquí tienes {n}, uno sin alcohol.",
+  "body": "<h2>La fórmula del mule</h2>\n<p>Todos los cócteles de esta página siguen el mismo patrón: hielo, un destilado, lima y mucha ginger beer. El {{recipe:moscow-mule}} lleva 50 ml de vodka, 15 ml de zumo de lima y 120 ml de ginger beer, tradicionalmente en taza de cobre. El {{recipe:dark-n-stormy}} cambia el vodka por 60 ml de ron añejo, que se vierte al final para que flote como una capa oscura sobre la ginger beer. Y el {{recipe:ginger-mule-zero}} se queda solo con la ginger beer, la lima y unas hojas de menta. La guía {{guide:moscow-mule-dark-n-stormy}} compara los dos primeros.</p>\n<h2>¿Ginger beer o ginger ale?</h2>\n<p>No son lo mismo. La ginger beer se fermenta o se aromatiza para que pique de verdad y sea menos dulce; el ginger ale es un refresco más suave y más dulce. Para un mule, elige una ginger beer con carácter y prueba varias: el picante cambia mucho de una marca a otra. Si la tuya es muy dulce, añade un poco más de lima.</p>\n<h2>Bien fría y con burbujas</h2>\n<p>Llena primero el vaso de hielo, usa una botella fría y vierte la ginger beer al final, sin remover demasiado, para que conserve el gas. Estos cócteles se montan en el vaso: no hace falta coctelera.</p>",
+  "faq": [
+   [
+    "¿Qué alcohol va con la ginger beer?",
+    "El vodka (Moscow mule) y el ron añejo (Dark ’n’ Stormy) son los clásicos. El bourbon, el tequila y la ginebra también funcionan con ginger beer y lima."
+   ],
+   [
+    "¿La ginger beer lleva alcohol?",
+    "La ginger beer que se vende para cócteles es casi siempre un refresco sin alcohol. Revisa la etiqueta: algunas ginger beers fermentadas sí contienen alcohol."
+   ],
+   [
+    "¿Hace falta una taza de cobre para el Moscow mule?",
+    "No. La taza de cobre es la tradición y mantiene el cóctel frío, pero un vaso highball lleno de hielo funciona igual de bien."
+   ]
+  ]
+ }
+}

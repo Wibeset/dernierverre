@@ -1,0 +1,93 @@
+{
+ "order": 10,
+ "group": "compare",
+ "published": "2026-11-21",
+ "recipes": [
+  "negroni",
+  "boulevardier",
+  "americano"
+ ],
+ "slug": {
+  "en": "negroni-vs-boulevardier-vs-americano",
+  "fr": "negroni-vs-boulevardier-vs-americano",
+  "es": "negroni-vs-boulevardier-vs-americano"
+ },
+ "en": {
+  "title": "Negroni vs Boulevardier vs Americano: the difference — Dernier Verre",
+  "desc": "Negroni, Boulevardier or Americano? Same Campari and sweet vermouth, different third ingredient: gin, bourbon or soda water. Measures and how to choose.",
+  "nav": "Negroni vs Boulevardier",
+  "h1": "Negroni vs Boulevardier.",
+  "lead": "All three share the same core: Campari and sweet vermouth. The third ingredient changes everything. The Negroni adds gin, for a bitter, herbal, bracing drink. The Boulevardier swaps the gin for bourbon, which makes it rounder, warmer and a little sweeter. The Americano adds no spirit at all, only soda water, for a long, light, fizzy apéritif.",
+  "body": "<h2>Side by side</h2>\n{{compare:negroni,boulevardier,americano}}\n<h2>How they taste</h2>\n<p>The {{recipe:negroni}} is the sharpest of the three. Equal parts gin, Campari and sweet vermouth, it opens bitter and orange-peely, then the gin’s juniper dries the finish. It is a drink for people who like Campari.</p>\n<p>The {{recipe:boulevardier}} uses the same bitter and the same vermouth, but bourbon brings vanilla, caramel and oak. It tastes softer and deeper, closer to a {{recipe:manhattan}} than to a spritz. Note the ratio: 40 ml of bourbon for 25 ml each of Campari and vermouth, so the whisky leads instead of sharing the stage.</p>\n<p>The {{recipe:americano}} is the gentle one. With no gin and no whisky, just 30 ml each of Campari and vermouth topped with soda water, it is bittersweet, fizzy and easy to drink before dinner.</p>\n<h2>How they are made</h2>\n<p>The Negroni and the Boulevardier are stirred: everything goes into a mixing glass with ice, then is strained over one large ice cube in an old fashioned glass and finished with an orange zest. Stirring chills and dilutes without clouding the drink. The Americano is built straight in a highball glass over ice, topped with soda and garnished with an orange slice. No mixing glass needed. See {{guide:techniques}} for why some drinks are stirred and others are not.</p>\n<h2>A little history</h2>\n<p>The Americano came first, served in Italian cafés in the late 1800s. The usual story says the Negroni was born in Florence around 1919, when Count Camillo Negroni asked for his Americano with gin instead of soda. The Boulevardier appeared in Paris in the 1920s and is printed in Harry MacElhone’s 1927 book <em>Barflies and Cocktails</em>.</p>\n<h2>Which one to choose</h2>\n<ul>\n<li><strong>Before dinner, on a patio, or if you’re new to Campari:</strong> the Americano.</li>\n<li><strong>For a bitter, dry apéritif:</strong> the Negroni.</li>\n<li><strong>On a cold evening, or if you prefer whisky to gin:</strong> the Boulevardier.</li>\n</ul>\n<p>One bottle of Campari and one of sweet vermouth open all three. Find more in {{collection:campari}} and {{collection:vermouth}}.</p>\n<h2>The recipes</h2>\n{{tiles:negroni,boulevardier,americano}}",
+  "faq": [
+   [
+    "What is the difference between a Negroni and a Boulevardier?",
+    "The base spirit. A Negroni uses gin, a Boulevardier uses bourbon (or rye). Both have Campari and sweet vermouth, but the Boulevardier is rounder and warmer."
+   ],
+   [
+    "Is an Americano a Negroni without gin?",
+    "Yes, more or less. It has the same Campari and sweet vermouth, topped with soda water instead of gin, which makes it much lighter."
+   ],
+   [
+    "Which is stronger, a Negroni or a Boulevardier?",
+    "They are close. Both are all-spirit drinks served short; the Boulevardier has a little more base spirit (40 ml of bourbon against 30 ml of gin)."
+   ],
+   [
+    "Can I make a Boulevardier with rye?",
+    "Yes. Rye gives a spicier, drier Boulevardier than bourbon. Keep the same measures."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Negroni, Boulevardier ou Americano : la différence — Dernier Verre",
+  "desc": "Negroni, Boulevardier ou Americano? Même Campari, même vermouth rouge; seul le 3e ingrédient change : gin, bourbon ou eau gazeuse. Doses et conseils.",
+  "nav": "Negroni vs Boulevardier",
+  "h1": "Negroni vs Boulevardier.",
+  "lead": "Les trois partagent la même base : du Campari et du vermouth rouge. C’est le troisième ingrédient qui change tout. Le Negroni ajoute du gin, pour un cocktail amer, herbacé et tonique. Le Boulevardier remplace le gin par du bourbon, ce qui le rend plus rond, plus chaleureux et un peu plus doux. L’Americano n’ajoute aucun alcool fort, seulement de l’eau gazeuse : c’est un apéritif long, léger et pétillant.",
+  "body": "<h2>Côte à côte</h2>\n{{compare:negroni,boulevardier,americano}}\n<h2>En bouche</h2>\n<p>Le {{recipe:negroni}} est le plus tranchant des trois. Gin, Campari et vermouth rouge à parts égales : il attaque sur l’amertume et l’écorce d’orange, puis le genièvre du gin assèche la finale. C’est le cocktail des amateurs de Campari.</p>\n<p>Le {{recipe:boulevardier}} reprend le même amer et le même vermouth, mais le bourbon apporte vanille, caramel et bois. Il paraît plus doux et plus profond, plus proche du {{recipe:manhattan}} que du spritz. Attention aux proportions : 40 ml de bourbon pour 25 ml de Campari et 25 ml de vermouth, pour que le whisky mène la danse au lieu de la partager.</p>\n<p>L’{{recipe:americano}} est le plus doux. Sans gin ni whisky, seulement 30 ml de Campari et 30 ml de vermouth complétés d’eau gazeuse, il est doux-amer, pétillant et se boit tout seul avant le souper.</p>\n<h2>La préparation</h2>\n<p>Le Negroni et le Boulevardier se font au verre à mélange : on remue tous les ingrédients avec de la glace, puis on filtre sur un gros glaçon dans un verre old fashioned, avec un zeste d’orange. Remuer refroidit et dilue sans troubler le cocktail. L’Americano se monte directement dans un verre highball rempli de glace, complété d’eau gazeuse et garni d’une tranche d’orange : pas besoin de verre à mélange. Le guide {{guide:techniques}} explique pourquoi certains cocktails se remuent et d’autres non.</p>\n<h2>Un peu d’histoire</h2>\n<p>L’Americano est le plus ancien : on le servait déjà dans les cafés italiens à la fin du XIXe siècle. Selon l’histoire la plus répandue, le Negroni serait né à Florence vers 1919, quand le comte Camillo Negroni a demandé son Americano avec du gin au lieu de l’eau gazeuse. Le Boulevardier apparaît à Paris dans les années 1920; on le trouve dans le livre <em>Barflies and Cocktails</em> de Harry MacElhone, publié en 1927.</p>\n<h2>Lequel choisir</h2>\n<ul>\n<li><strong>Pour l’apéro sur la terrasse, ou pour découvrir le Campari :</strong> l’Americano.</li>\n<li><strong>Pour un apéritif amer et sec :</strong> le Negroni.</li>\n<li><strong>Pour une soirée froide, ou si vous préférez le whisky au gin :</strong> le Boulevardier.</li>\n</ul>\n<p>Une bouteille de Campari et une de vermouth rouge suffisent pour les trois. D’autres idées dans {{collection:campari}} et {{collection:vermouth}}.</p>\n<h2>Les recettes</h2>\n{{tiles:negroni,boulevardier,americano}}",
+  "faq": [
+   [
+    "Quelle est la différence entre un Negroni et un Boulevardier?",
+    "L’alcool de base. Le Negroni se fait au gin, le Boulevardier au bourbon (ou au rye). Les deux contiennent du Campari et du vermouth rouge, mais le Boulevardier est plus rond et plus chaleureux."
+   ],
+   [
+    "L’Americano, c’est un Negroni sans gin?",
+    "Oui, à peu de chose près. Il a le même Campari et le même vermouth rouge, mais on remplace le gin par de l’eau gazeuse, ce qui le rend beaucoup plus léger."
+   ],
+   [
+    "Lequel est le plus fort, le Negroni ou le Boulevardier?",
+    "Ils sont proches. Les deux ne contiennent que de l’alcool et se servent courts; le Boulevardier a un peu plus d’alcool de base (40 ml de bourbon contre 30 ml de gin)."
+   ],
+   [
+    "Peut-on faire un Boulevardier au rye?",
+    "Oui. Le rye donne un Boulevardier plus épicé et plus sec que le bourbon. Gardez les mêmes doses."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Negroni, Boulevardier o Americano: la diferencia — Dernier Verre",
+  "desc": "¿Negroni, Boulevardier o Americano? Mismo Campari y vermut rojo; cambia el tercer ingrediente: ginebra, bourbon o agua con gas. Medidas y cuál elegir.",
+  "nav": "Negroni vs Boulevardier",
+  "h1": "Negroni vs Boulevardier.",
+  "lead": "Los tres comparten la misma base: Campari y vermut rojo. Lo que lo cambia todo es el tercer ingrediente. El Negroni añade ginebra y queda amargo, herbal y vivo. El Boulevardier cambia la ginebra por bourbon, así que es más redondo, más cálido y algo más dulce. El Americano no lleva ningún destilado, solo agua con gas: es un aperitivo largo, ligero y con burbujas.",
+  "body": "<h2>Lado a lado</h2>\n{{compare:negroni,boulevardier,americano}}\n<h2>En boca</h2>\n<p>El {{recipe:negroni}} es el más afilado de los tres. Ginebra, Campari y vermut rojo a partes iguales: entra amargo y con notas de piel de naranja, y el enebro de la ginebra seca el final. Es el cóctel de quien disfruta del Campari.</p>\n<p>El {{recipe:boulevardier}} usa el mismo amargo y el mismo vermut, pero el bourbon aporta vainilla, caramelo y madera. Resulta más suave y profundo, más cerca de un {{recipe:manhattan}} que de un spritz. Fíjate en la proporción: 40 ml de bourbon por 25 ml de Campari y 25 ml de vermut, para que el whisky lleve la voz cantante.</p>\n<p>El {{recipe:americano}} es el más amable. Sin ginebra ni whisky, solo 30 ml de Campari y 30 ml de vermut completados con agua con gas, es agridulce, burbujeante y muy fácil de beber antes de cenar.</p>\n<h2>Cómo se preparan</h2>\n<p>El Negroni y el Boulevardier se remueven: todo va a un vaso mezclador con hielo y luego se cuela sobre un cubito grande en un vaso old fashioned, con una piel de naranja. Remover enfría y diluye sin enturbiar. El Americano se monta directamente en un vaso highball con hielo, se completa con agua con gas y se decora con una rodaja de naranja; no hace falta vaso mezclador. La guía {{guide:techniques}} explica por qué unos cócteles se remueven y otros no.</p>\n<h2>Un poco de historia</h2>\n<p>El Americano es el más antiguo: ya se servía en los cafés italianos a finales del siglo XIX. Según la historia más conocida, el Negroni nació en Florencia hacia 1919, cuando el conde Camillo Negroni pidió su Americano con ginebra en lugar de soda. El Boulevardier aparece en París en los años veinte y figura en el libro <em>Barflies and Cocktails</em> de Harry MacElhone, de 1927.</p>\n<h2>Cuál elegir</h2>\n<ul>\n<li><strong>Para el aperitivo en la terraza, o si estás empezando con el Campari:</strong> el Americano.</li>\n<li><strong>Para un aperitivo amargo y seco:</strong> el Negroni.</li>\n<li><strong>Para una noche fría, o si prefieres el whisky a la ginebra:</strong> el Boulevardier.</li>\n</ul>\n<p>Con una botella de Campari y otra de vermut rojo puedes hacer los tres. Más ideas en {{collection:campari}} y {{collection:vermouth}}.</p>\n<h2>Las recetas</h2>\n{{tiles:negroni,boulevardier,americano}}",
+  "faq": [
+   [
+    "¿Qué diferencia hay entre un Negroni y un Boulevardier?",
+    "El destilado base. El Negroni lleva ginebra y el Boulevardier, bourbon (o rye). Los dos llevan Campari y vermut rojo, pero el Boulevardier es más redondo y cálido."
+   ],
+   [
+    "¿El Americano es un Negroni sin ginebra?",
+    "Casi. Lleva el mismo Campari y el mismo vermut rojo, pero con agua con gas en lugar de ginebra, así que es mucho más ligero."
+   ],
+   [
+    "¿Cuál es más fuerte, el Negroni o el Boulevardier?",
+    "Están muy cerca. Los dos son solo alcohol y se sirven cortos; el Boulevardier lleva algo más de destilado base (40 ml de bourbon frente a 30 ml de ginebra)."
+   ],
+   [
+    "¿Se puede hacer un Boulevardier con rye?",
+    "Sí. El rye da un Boulevardier más especiado y seco que el bourbon. Mantén las mismas medidas."
+   ]
+  ]
+ }
+}

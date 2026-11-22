@@ -1,0 +1,92 @@
+{
+ "order": 11,
+ "group": "compare",
+ "published": "2026-11-21",
+ "recipes": [
+  "margarita",
+  "tommys-margarita"
+ ],
+ "slug": {
+  "en": "margarita-vs-tommys-margarita",
+  "fr": "margarita-vs-tommys-margarita",
+  "es": "margarita-vs-tommys-margarita"
+ },
+ "en": {
+  "title": "Margarita vs Tommy's margarita: the difference — Dernier Verre",
+  "desc": "Classic margarita or Tommy's? One uses triple sec, the other agave syrup and no liqueur. Measures, taste and which to make, side by side.",
+  "nav": "Margarita vs Tommy's",
+  "h1": "Margarita vs Tommy's.",
+  "lead": "The sweetener. A classic margarita balances tequila and lime juice with triple sec, an orange liqueur, and is usually served up with a salt rim. A Tommy's margarita drops the liqueur and uses agave syrup instead, so it tastes more of tequila and lime, with no orange, and it is served on the rocks.",
+  "body": "<h2>Side by side</h2>\n{{compare:margarita,tommys-margarita}}\n<h2>How they taste</h2>\n<p>The {{recipe:margarita}} is bright and layered: 50 ml of tequila, 25 ml of lime juice and 20 ml of triple sec. The orange liqueur adds sweetness, a little extra alcohol and a citrus-peel perfume that rounds off the lime. The salt on the rim sharpens everything.</p>\n<p>The {{recipe:tommys-margarita}} is simpler and more direct: 60 ml of tequila, 30 ml of lime juice and 15 ml of agave syrup. Agave comes from the same plant as tequila, so it sweetens without adding a new flavour. What you taste is the tequila itself, which makes the choice of bottle matter more.</p>\n<h2>How they are made</h2>\n<p>Both are shaken hard with ice. The classic is strained into a chilled coupe, with salt on half the rim so each sip can be salty or not, and garnished with a lime wheel. The Tommy's is strained over fresh ice in an old fashioned glass with a lime wedge, usually with no salt. Neither needs a blender: frozen margaritas are another drink.</p>\n<h2>Where the Tommy's comes from</h2>\n<p>The Tommy's margarita was created in the 1990s by Julio Bermejo at Tommy's Mexican Restaurant, his family's restaurant in San Francisco, to show off 100% agave tequila. It has since become a modern classic, poured in bars everywhere.</p>\n<h2>Which one to choose</h2>\n<ul>\n<li><strong>No orange liqueur at home?</strong> Make the Tommy's: tequila, lime and agave syrup are all you need.</li>\n<li><strong>For a party or a salt-rim fan:</strong> the classic margarita.</li>\n<li><strong>To taste a good tequila:</strong> the Tommy's, where nothing hides it.</li>\n</ul>\n<p>Use a blanco tequila made from 100% agave for both. More ideas in {{collection:tequila}} and {{collection:triple-sec}}.</p>\n<h2>The recipes</h2>\n{{tiles:margarita,tommys-margarita}}",
+  "faq": [
+   [
+    "What is the difference between a margarita and a Tommy's margarita?",
+    "A margarita is sweetened with triple sec, an orange liqueur. A Tommy's uses agave syrup instead, with no liqueur, and is served on the rocks."
+   ],
+   [
+    "Does a Tommy's margarita have salt?",
+    "Traditionally no. You can rim the glass if you like, but the drink is designed to let tequila and lime speak."
+   ],
+   [
+    "Can I use Cointreau in a margarita?",
+    "Yes. Cointreau is a triple sec, and it is the most common choice for a classic margarita."
+   ],
+   [
+    "Which is sweeter?",
+    "They are close. The classic gets a little more sweetness, and an orange note, from 20 ml of triple sec; the Tommy's has 15 ml of agave syrup for more tequila and lime."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Margarita ou Tommy's margarita : la différence — Dernier Verre",
+  "desc": "Margarita classique ou Tommy's? L’une contient du triple sec, l’autre du sirop d’agave, sans liqueur. Doses, goût et laquelle préparer.",
+  "nav": "Margarita vs Tommy's",
+  "h1": "Margarita vs Tommy's.",
+  "lead": "Tout est dans l’ingrédient sucrant. La margarita classique équilibre la tequila et le jus de lime avec du triple sec, une liqueur d’orange, et se sert généralement sans glace avec le bord du verre givré au sel. La Tommy's margarita laisse tomber la liqueur au profit du sirop d’agave : elle goûte davantage la tequila et la lime, sans note d’orange, et se sert sur glace.",
+  "body": "<h2>Côte à côte</h2>\n{{compare:margarita,tommys-margarita}}\n<h2>En bouche</h2>\n<p>La {{recipe:margarita}} est vive et complexe : 50 ml de tequila, 25 ml de jus de lime et 20 ml de triple sec. La liqueur d’orange apporte du sucre, un peu plus d’alcool et un parfum d’écorce qui arrondit la lime. Le sel sur le bord du verre relève le tout.</p>\n<p>La {{recipe:tommys-margarita}} est plus simple et plus franche : 60 ml de tequila, 30 ml de jus de lime et 15 ml de sirop d’agave. L’agave vient de la même plante que la tequila; il sucre donc sans ajouter de nouvelle saveur. Ce qu’on goûte, c’est la tequila elle-même, d’où l’importance de bien choisir sa bouteille.</p>\n<h2>La préparation</h2>\n<p>Les deux se secouent vigoureusement au shaker avec de la glace. La classique se filtre dans une coupe bien froide, givrée au sel sur la moitié du bord (chaque gorgée peut ainsi être salée ou non), avec une roue de lime. La Tommy's se filtre sur de la glace fraîche dans un verre old fashioned, avec un quartier de lime, habituellement sans sel. Ni l’une ni l’autre ne demande de mélangeur : la margarita glacée, c’est un autre cocktail.</p>\n<h2>D’où vient la Tommy's</h2>\n<p>La Tommy's margarita a été créée dans les années 1990 par Julio Bermejo au Tommy's Mexican Restaurant, le restaurant familial à San Francisco, pour mettre en valeur la tequila 100 % agave. Elle est depuis devenue un classique moderne, servie dans les bars du monde entier.</p>\n<h2>Laquelle choisir</h2>\n<ul>\n<li><strong>Pas de liqueur d’orange à la maison?</strong> Faites la Tommy's : tequila, lime et sirop d’agave suffisent.</li>\n<li><strong>Pour une fête, ou si vous aimez le sel sur le bord du verre :</strong> la margarita classique.</li>\n<li><strong>Pour goûter une bonne tequila :</strong> la Tommy's, où rien ne la cache.</li>\n</ul>\n<p>Dans les deux cas, prenez une tequila blanco 100 % agave. D’autres idées dans {{collection:tequila}} et {{collection:triple-sec}}.</p>\n<h2>Les recettes</h2>\n{{tiles:margarita,tommys-margarita}}",
+  "faq": [
+   [
+    "Quelle est la différence entre une margarita et une Tommy's margarita?",
+    "La margarita est sucrée avec du triple sec, une liqueur d’orange. La Tommy's utilise du sirop d’agave, sans liqueur, et se sert sur glace."
+   ],
+   [
+    "La Tommy's margarita a-t-elle du sel?",
+    "Traditionnellement, non. Vous pouvez givrer le verre si vous aimez, mais le cocktail est pensé pour laisser parler la tequila et la lime."
+   ],
+   [
+    "Peut-on mettre du Cointreau dans une margarita?",
+    "Oui. Le Cointreau est un triple sec, et c’est le choix le plus courant pour une margarita classique."
+   ],
+   [
+    "Laquelle est la plus sucrée?",
+    "Elles sont proches. La classique tire un peu plus de sucre, et une note d’orange, de ses 20 ml de triple sec; la Tommy's a 15 ml de sirop d’agave et davantage de tequila et de lime."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Margarita o Tommy's margarita: la diferencia — Dernier Verre",
+  "desc": "¿Margarita clásica o Tommy's? Una lleva triple seco; la otra, sirope de agave y nada de licor. Medidas, sabor y cuál preparar, lado a lado.",
+  "nav": "Margarita vs Tommy's",
+  "h1": "Margarita vs Tommy's.",
+  "lead": "La diferencia está en el endulzante. La margarita clásica equilibra el tequila y el zumo de lima con triple seco, un licor de naranja, y suele servirse sin hielo y con el borde escarchado de sal. La Tommy's margarita prescinde del licor y usa sirope de agave: sabe más a tequila y a lima, sin naranja, y se sirve con hielo.",
+  "body": "<h2>Lado a lado</h2>\n{{compare:margarita,tommys-margarita}}\n<h2>En boca</h2>\n<p>La {{recipe:margarita}} es viva y con capas: 50 ml de tequila, 25 ml de zumo de lima y 20 ml de triple seco. El licor de naranja aporta dulzor, algo más de alcohol y un aroma a piel de naranja que redondea la lima. La sal del borde lo realza todo.</p>\n<p>La {{recipe:tommys-margarita}} es más sencilla y directa: 60 ml de tequila, 30 ml de zumo de lima y 15 ml de sirope de agave. El agave sale de la misma planta que el tequila, así que endulza sin añadir un sabor nuevo. Lo que se nota es el propio tequila, por eso importa tanto la botella que elijas.</p>\n<h2>Cómo se preparan</h2>\n<p>Las dos se agitan con fuerza en coctelera con hielo. La clásica se cuela en una copa coupé bien fría, con sal en medio borde para que cada sorbo pueda ser salado o no, y una rueda de lima. La Tommy's se cuela sobre hielo nuevo en un vaso old fashioned, con una cuña de lima y normalmente sin sal. Ninguna necesita batidora: la margarita frozen es otro cóctel.</p>\n<h2>De dónde viene la Tommy's</h2>\n<p>La Tommy's margarita la creó Julio Bermejo en los años noventa en Tommy's Mexican Restaurant, el restaurante de su familia en San Francisco, para lucir el tequila 100 % agave. Hoy es un clásico moderno que se sirve en bares de todo el mundo.</p>\n<h2>Cuál elegir</h2>\n<ul>\n<li><strong>¿No tienes licor de naranja en casa?</strong> Haz la Tommy's: tequila, lima y sirope de agave, nada más.</li>\n<li><strong>Para una fiesta, o si te encanta el borde con sal:</strong> la margarita clásica.</li>\n<li><strong>Para probar un buen tequila:</strong> la Tommy's, donde nada lo esconde.</li>\n</ul>\n<p>En las dos, usa un tequila blanco 100 % agave. Más ideas en {{collection:tequila}} y {{collection:triple-sec}}.</p>\n<h2>Las recetas</h2>\n{{tiles:margarita,tommys-margarita}}",
+  "faq": [
+   [
+    "¿Qué diferencia hay entre una margarita y una Tommy's margarita?",
+    "La margarita se endulza con triple seco, un licor de naranja. La Tommy's usa sirope de agave, sin licor, y se sirve con hielo."
+   ],
+   [
+    "¿La Tommy's margarita lleva sal?",
+    "Tradicionalmente, no. Puedes escarchar el vaso si te gusta, pero el cóctel está pensado para que destaquen el tequila y la lima."
+   ],
+   [
+    "¿Se puede usar Cointreau en una margarita?",
+    "Sí. El Cointreau es un triple seco y es la opción más habitual para una margarita clásica."
+   ],
+   [
+    "¿Cuál es más dulce?",
+    "Están cerca. La clásica tiene algo más de dulzor, y un toque de naranja, por sus 20 ml de triple seco; la Tommy's lleva 15 ml de sirope de agave y más tequila y lima."
+   ]
+  ]
+ }
+}

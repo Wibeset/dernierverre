@@ -1,0 +1,45 @@
+{
+ "order": 31,
+ "group": "style",
+ "match": {"max_ingredients": 3},
+ "slug": {"en": "three-ingredients", "fr": "3-ingredients", "es": "3-ingredientes"},
+ "en": {
+  "title": "{n} cocktails with 3 ingredients or fewer — Dernier Verre",
+  "desc": "{n} cocktail recipes with three ingredients or fewer, from the Negroni and the daiquiri to the mimosa, with exact measures in ml and oz.",
+  "nav": "3-ingredient cocktails",
+  "h1": "Three ingredients.",
+  "lead": "Some of the greatest classics have three ingredients or fewer. Here are {n} of them — garnishes and optional extras aside.",
+  "body": "<h2>The formulas behind them</h2>\n<p>Most three-ingredient cocktails follow one of a few patterns. <strong>Spirit, citrus, sugar</strong> gives the sours: the {{recipe:daiquiri}} (rum, lime, simple syrup), the {{recipe:gimlet}} (gin instead of rum) and the {{recipe:tommys-margarita}} (tequila and agave). <strong>Spirit, bitter, vermouth</strong> gives the {{recipe:negroni}} and the {{recipe:boulevardier}}. <strong>Spirit and a mixer</strong>, with a squeeze of lime, gives the {{recipe:cuba-libre}}, the {{recipe:moscow-mule}} and the {{recipe:dark-n-stormy}}.</p>\n<h2>Fewer ingredients, more precision</h2>\n<p>With so little in the glass, each ingredient shows. A {{recipe:negroni}} is 30 ml each of gin, Campari and sweet vermouth: change one by 10 ml and the whole drink tilts. The same goes for the {{recipe:old-fashioned}}, where 60 ml of bourbon meets only 7.5 ml of syrup and two dashes of bitters. Measure, use fresh citrus and plenty of ice.</p>\n<h2>Two are enough</h2>\n<p>A few drinks here need only two ingredients: the {{recipe:mimosa}} (orange juice and sparkling wine), the {{recipe:kir-royal}} (crème de cassis and champagne) and the {{recipe:bellini}} (peach purée and prosecco). They are the easiest way to serve a crowd.</p>",
+  "faq": [
+   ["What cocktails can I make with three ingredients?", "The Negroni, the daiquiri, the gimlet, the margarita, the old fashioned, the Manhattan, the Moscow mule and the Cuba libre all need three ingredients or fewer, not counting the garnish."],
+   ["Does the garnish count as an ingredient?", "Not here. Garnishes, salt or sugar rims and optional extras like an egg white are left out of the count."],
+   ["What is a good two-ingredient cocktail?", "The mimosa, equal parts orange juice and sparkling wine, or the kir royal, 15 ml of crème de cassis topped with 120 ml of champagne."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails à 3 ingrédients ou moins — Dernier Verre",
+  "desc": "{n} recettes de cocktails à trois ingrédients ou moins, du Negroni et du daiquiri au mimosa, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails à 3 ingrédients",
+  "h1": "Trois ingrédients.",
+  "lead": "Plusieurs des plus grands classiques comptent trois ingrédients ou moins. En voici {n}, sans compter la garniture ni les ingrédients facultatifs.",
+  "body": "<h2>Les formules derrière</h2>\n<p>La plupart des cocktails à trois ingrédients suivent quelques modèles. <strong>Alcool, agrume, sucre</strong> donne les sours : le {{recipe:daiquiri}} (rhum, lime, sirop simple), le {{recipe:gimlet}} (du gin au lieu du rhum) et la {{recipe:tommys-margarita}} (tequila et agave). <strong>Alcool, amer, vermouth</strong> donne le {{recipe:negroni}} et le {{recipe:boulevardier}}. <strong>Alcool et boisson gazeuse</strong>, avec un trait de lime, donne le {{recipe:cuba-libre}}, le {{recipe:moscow-mule}} et le {{recipe:dark-n-stormy}}.</p>\n<h2>Moins d’ingrédients, plus de précision</h2>\n<p>Avec si peu dans le verre, chaque ingrédient se remarque. Un {{recipe:negroni}}, c’est 30 ml de gin, de Campari et de vermouth rouge : changez-en un de 10 ml et tout le cocktail penche. Même chose pour l’{{recipe:old-fashioned}}, où 60 ml de bourbon ne rencontrent que 7,5 ml de sirop et deux traits de bitters. Mesurez, pressez vos agrumes et utilisez beaucoup de glace.</p>\n<h2>Deux suffisent</h2>\n<p>Quelques cocktails n’en demandent que deux : le {{recipe:mimosa}} (jus d’orange et mousseux), le {{recipe:kir-royal}} (crème de cassis et champagne) et le {{recipe:bellini}} (purée de pêche et prosecco). C’est la façon la plus simple de servir une tablée.</p>",
+  "faq": [
+   ["Quels cocktails faire avec trois ingrédients?", "Le Negroni, le daiquiri, le gimlet, la margarita, l’old fashioned, le Manhattan, le Moscow mule et le Cuba libre demandent tous trois ingrédients ou moins, sans compter la garniture."],
+   ["La garniture compte-t-elle comme un ingrédient?", "Pas ici. Les garnitures, le sel ou le sucre sur le rebord du verre et les ingrédients facultatifs comme le blanc d’œuf ne sont pas comptés."],
+   ["Quel est un bon cocktail à deux ingrédients?", "Le mimosa, jus d’orange et mousseux à parts égales, ou le kir royal : 15 ml de crème de cassis complétés de 120 ml de champagne."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con 3 ingredientes o menos — Dernier Verre",
+  "desc": "{n} recetas de cócteles con tres ingredientes o menos, del Negroni y el daiquiri a la mimosa, con medidas exactas en ml y oz.",
+  "nav": "Cócteles de 3 ingredientes",
+  "h1": "Tres ingredientes.",
+  "lead": "Muchos de los grandes clásicos llevan tres ingredientes o menos. Aquí tienes {n}, sin contar la decoración ni los ingredientes opcionales.",
+  "body": "<h2>Las fórmulas detrás</h2>\n<p>Casi todos los cócteles de tres ingredientes siguen unos pocos modelos. <strong>Destilado, cítrico y azúcar</strong> da los sours: el {{recipe:daiquiri}} (ron, lima, almíbar simple), el {{recipe:gimlet}} (ginebra en lugar de ron) y el {{recipe:tommys-margarita}} (tequila y agave). <strong>Destilado, amargo y vermut</strong> da el {{recipe:negroni}} y el {{recipe:boulevardier}}. <strong>Destilado y refresco</strong>, con un poco de lima, da el {{recipe:cuba-libre}}, el {{recipe:moscow-mule}} y el {{recipe:dark-n-stormy}}.</p>\n<h2>Menos ingredientes, más precisión</h2>\n<p>Con tan poco en el vaso, cada ingrediente se nota. Un {{recipe:negroni}} lleva 30 ml de ginebra, de Campari y de vermut rojo: cambia uno en 10 ml y todo el cóctel se desequilibra. Lo mismo con el {{recipe:old-fashioned}}, donde 60 ml de bourbon se encuentran con solo 7,5 ml de almíbar y dos golpes de bitter. Mide, exprime los cítricos al momento y usa mucho hielo.</p>\n<h2>Con dos basta</h2>\n<p>Algunos solo necesitan dos ingredientes: la {{recipe:mimosa}} (zumo de naranja y espumoso), el {{recipe:kir-royal}} (crema de casis y champán) y el {{recipe:bellini}} (puré de melocotón y prosecco). Son la forma más sencilla de servir a mucha gente.</p>",
+  "faq": [
+   ["¿Qué cócteles puedo hacer con tres ingredientes?", "El Negroni, el daiquiri, el gimlet, el margarita, el old fashioned, el Manhattan, el Moscow mule y el Cuba libre llevan tres ingredientes o menos, sin contar la decoración."],
+   ["¿La decoración cuenta como ingrediente?", "Aquí no. La decoración, el borde de sal o de azúcar y los ingredientes opcionales, como la clara de huevo, no se cuentan."],
+   ["¿Qué cóctel de dos ingredientes vale la pena?", "La mimosa, zumo de naranja y espumoso a partes iguales, o el kir royal: 15 ml de crema de casis completados con 120 ml de champán."]
+  ]
+ }
+}

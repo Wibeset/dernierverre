@@ -7,6 +7,7 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), coming soon to t
 ## Pages
 - [Home](https://dernierverre.app/): what the app does, FAQ
 - [All 52 cocktail recipes](https://dernierverre.app/cocktails/)
+- [Cocktail guides](https://dernierverre.app/guides/)
 - [Support](https://dernierverre.app/support/): contact and help with the app
 - [Privacy policy](https://dernierverre.app/privacy/): no account, no network, your bar stays on your iPhone
 - [Version française](https://dernierverre.app/fr/)
@@ -21,6 +22,43 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), coming soon to t
 - **Millilitres or ounces?** Both. Switch units on any recipe and the app remembers your choice. Quantities scale from one glass to twelve.
 - **Any alcohol-free drinks?** Six of them, from a virgin mojito to a cucumber-basil lemonade. Pick “Alcohol-free” as your starting point and the feed shows only those.
 - **Why “Dernier Verre”?** It’s French for “last glass” — the one more round you pour when the night is going well. We’d like it to be a good one.
+
+## Collections
+- [Gin cocktails](https://dernierverre.app/cocktails/gin/): 11 gin cocktail recipes, from the Negroni and the gimlet to the Aviation and the Last Word, with exact measures in ml and oz.
+- [Whisky cocktails](https://dernierverre.app/cocktails/whisky/): 8 whisky cocktail recipes with exact measures: the old fashioned, Manhattan, Sazerac, whisky sour, Penicillin and more, in ml and oz.
+- [Vodka cocktails](https://dernierverre.app/cocktails/vodka/): 7 vodka cocktail recipes: the Caesar, Moscow mule, espresso martini, Cosmopolitan, White Russian and more, with exact measures in ml and oz.
+- [Rum cocktails](https://dernierverre.app/cocktails/rum/): 7 rum cocktail recipes with exact measures: the mojito, daiquiri, piña colada, mai tai, Cuba libre, Dark 'n' Stormy and caipirinha, in ml and oz.
+- [Tequila cocktails](https://dernierverre.app/cocktails/tequila/): 4 tequila and mezcal cocktail recipes with exact measures: the margarita, Tommy's margarita, paloma and Oaxaca old fashioned, in ml and oz.
+- [Sparkling cocktails](https://dernierverre.app/cocktails/sparkling-wine/): 7 sparkling wine cocktails with exact measures: Aperol spritz, mimosa, bellini, French 75, kir royal, Hugo spritz and more, in ml and oz.
+- [Mocktails](https://dernierverre.app/cocktails/mocktails/): 6 alcohol-free cocktails with exact measures: virgin mojito, ginger mule, virgin colada, Shirley Temple, cucumber-basil lemonade and more.
+- [Campari cocktails](https://dernierverre.app/cocktails/campari/): What to make with Campari: the Negroni, the Boulevardier and the Americano, with exact measures in ml and oz and tips to tame the bitterness.
+- [Vermouth cocktails](https://dernierverre.app/cocktails/vermouth/): What to make with vermouth: the Manhattan, the Negroni, the dry martini and more, with exact measures in ml and oz and how to store an open bottle.
+- [Ginger beer cocktails](https://dernierverre.app/cocktails/ginger-beer/): What to make with ginger beer: the Moscow mule, the Dark ’n’ Stormy and an alcohol-free mule, with exact measures in ml and oz.
+- [Egg white cocktails](https://dernierverre.app/cocktails/egg-white/): Cocktails with egg white: the whisky sour, pisco sour, Clover Club, gin fizz and amaretto sour. How to dry shake, and a vegan swap with aquafaba.
+- [Triple sec cocktails](https://dernierverre.app/cocktails/triple-sec/): What to make with triple sec or Cointreau: the Margarita, the Cosmopolitan, the Sidecar and the Mai tai, with exact measures in ml and oz.
+- [Mint cocktails](https://dernierverre.app/cocktails/mint/): What to make with fresh mint: the Mojito, the Southside, the Hugo spritz and two alcohol-free drinks, with exact measures in ml and oz.
+- [Holiday cocktails](https://dernierverre.app/cocktails/holiday/): 15 holiday cocktail recipes for Christmas and New Year’s Eve: bubbles for midnight, cozy after-dinner drinks and an alcohol-free option for everyone.
+- [Brunch cocktails](https://dernierverre.app/cocktails/brunch/): 11 brunch cocktail recipes: the mimosa, the Bellini, the Caesar and the Bloody Mary, light spritzes and alcohol-free drinks, with exact measures.
+- [Aperitif cocktails](https://dernierverre.app/cocktails/aperitif/): 21 aperitif cocktail recipes to open an evening: the Negroni, the Americano, the spritz, the martini and crisp sours, with exact measures.
+- [Summer cocktails](https://dernierverre.app/cocktails/summer/): 23 summer cocktail recipes for the patio: mojito, margarita, paloma, spritz, piña colada and alcohol-free coolers, with exact measures.
+- [Winter cocktails](https://dernierverre.app/cocktails/winter/): 11 winter cocktail recipes for cozy nights in: old fashioned, Manhattan, Negroni, Penicillin, whisky sour and white Russian, with exact measures.
+- [After-dinner cocktails](https://dernierverre.app/cocktails/after-dinner/): 7 after-dinner cocktail recipes: the espresso martini, the white Russian, the Sazerac, the sidecar and the old fashioned, with exact measures.
+- [Easy cocktails](https://dernierverre.app/cocktails/easy/): 38 easy cocktail recipes you can make at home in a few minutes, with exact measures in ml and oz: no special skills, no hard-to-find bottles.
+- [3-ingredient cocktails](https://dernierverre.app/cocktails/three-ingredients/): 31 cocktail recipes with three ingredients or fewer, from the Negroni and the daiquiri to the mimosa, with exact measures in ml and oz.
+- [Light cocktails](https://dernierverre.app/cocktails/low-alcohol/): 16 light cocktail recipes, long and refreshing, from the spritz and the Americano to the mimosa and the Paloma, with exact measures in ml and oz.
+
+## Guides
+- [Oz to ml](https://dernierverre.app/guides/oz-to-ml/): 1 oz = 30 ml behind the bar (29.57 ml exactly). A cocktail conversion chart from ¼ oz to 6 oz, plus dashes, teaspoons and jiggers.
+- [Simple syrup](https://dernierverre.app/guides/simple-syrup/): Simple syrup is equal parts sugar and water. Make it in five minutes, plus the rich 2:1 version, honey, maple, agave and ginger syrups.
+- [Techniques](https://dernierverre.app/guides/cocktail-techniques/): When to shake, stir, build, muddle or blend a cocktail, plus the dry shake, double straining, rinsing and rimming a glass, and why ice matters most.
+- [Cocktail glasses](https://dernierverre.app/guides/cocktail-glasses/): Coupe, martini, old fashioned, highball, flute, wine glass, tiki and copper mug: what each cocktail glass is for, and the three to buy first.
+- [Home bar essentials](https://dernierverre.app/guides/home-bar/): Which bottles to buy first for a home bar, ranked by how many classic cocktails each one unlocks, plus the five tools you actually need.
+- [Negroni vs Boulevardier](https://dernierverre.app/guides/negroni-vs-boulevardier-vs-americano/): Negroni, Boulevardier or Americano? Same Campari and sweet vermouth, different third ingredient: gin, bourbon or soda water. Measures and how to choose.
+- [Margarita vs Tommy's](https://dernierverre.app/guides/margarita-vs-tommys-margarita/): Classic margarita or Tommy's? One uses triple sec, the other agave syrup and no liqueur. Measures, taste and which to make, side by side.
+- [Old fashioned vs Manhattan](https://dernierverre.app/guides/old-fashioned-vs-manhattan-vs-sazerac/): Old fashioned, Manhattan or Sazerac? Three stirred whiskey classics: sugar and Angostura, sweet vermouth, or Peychaud’s and absinthe. Side by side.
+- [Moscow mule vs Dark 'n' Stormy](https://dernierverre.app/guides/moscow-mule-vs-dark-n-stormy/): Moscow mule or Dark 'n' Stormy? Both are ginger beer and lime; one uses vodka in a copper mug, the other dark rum floated on top. Side by side.
+- [Mojito vs caipirinha](https://dernierverre.app/guides/mojito-vs-caipirinha/): Mojito or caipirinha? Cuban white rum, mint and soda, or Brazilian cachaça muddled with lime and sugar. Measures, taste and which to make.
+- [Caesar vs Bloody Mary](https://dernierverre.app/guides/caesar-vs-bloody-mary/): Caesar or Bloody Mary? Canada’s Caesar uses Clamato, lime and a celery salt rim; the Bloody Mary uses tomato juice and lemon. Measures side by side.
 
 ## Recipes
 - [Amaretto sour](https://dernierverre.app/cocktails/amaretto-sour/): An Amaretto sour is made with 45 ml amaretto, 30 ml lemon juice and 7.5 ml simple syrup. Shaken and served in an old fashioned glass.

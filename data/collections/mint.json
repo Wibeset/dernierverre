@@ -1,0 +1,80 @@
+{
+ "order": 15,
+ "group": "ingredient",
+ "match": {
+  "ingredient": [
+   "menthe"
+  ]
+ },
+ "slug": {
+  "en": "mint",
+  "fr": "menthe",
+  "es": "menta"
+ },
+ "en": {
+  "title": "Mint cocktails: Mojito, Southside, Hugo and more — Dernier Verre",
+  "desc": "What to make with fresh mint: the Mojito, the Southside, the Hugo spritz and two alcohol-free drinks, with exact measures in ml and oz.",
+  "nav": "Mint cocktails",
+  "h1": "Mint cocktails.",
+  "lead": "A handful of fresh mint makes almost any drink with lime taste brighter and cooler. Here are {n} cocktails that use it, two of them without alcohol.",
+  "body": "<h2>Press, don’t pound</h2>\n<p>Mint’s aroma sits in oils on the surface of the leaves. Press them gently with the syrup and lime — a few turns of the muddler, no more — or simply clap them between your hands. Crushing them to a pulp releases bitter, grassy notes and leaves bits in your teeth. That is how the {{recipe:mojito}} and the {{recipe:virgin-mojito}} start: 8 leaves, 20 ml of simple syrup and 25 ml of lime juice in the glass, then crushed ice. In the {{recipe:hugo}}, four leaves are lightly bruised in the glass before the prosecco and elderflower liqueur.</p>\n<h2>Shaken mint</h2>\n<p>The {{recipe:southside}} takes another route: six leaves are shaken hard with gin, lime and syrup, then double-strained through a fine sieve so no flecks end up in the coupe. Think of it as a minty gimlet.</p>\n<h2>Keeping mint fresh</h2>\n<p>Treat a bunch of mint like flowers: trim the stems and stand it in a glass of water in the fridge, loosely covered with a bag. It keeps for about a week. Use spearmint, the common garden mint, and save the prettiest sprig for the garnish. For more on muddling and shaking, see {{guide:techniques}}, and {{guide:mojito-caipirinha}} compares the Mojito with its Brazilian cousin.</p>",
+  "faq": [
+   [
+    "What cocktails use fresh mint?",
+    "The Mojito, the Southside and the Hugo spritz, plus the virgin mojito and the alcohol-free mule. The Mint julep and the Moscow mule garnish are other classic uses."
+   ],
+   [
+    "Should mint be muddled?",
+    "Gently. Press the leaves a few times to release their oils without tearing them apart, or shake them with ice. Over-muddled mint turns bitter."
+   ],
+   [
+    "Which mint is best for cocktails?",
+    "Spearmint, the common garden mint sold in grocery stores. Peppermint is stronger and more menthol-like."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Cocktails à la menthe : Mojito, Southside, Hugo et plus — Dernier Verre",
+  "desc": "Que faire avec de la menthe fraîche : le Mojito, le Southside, le Hugo spritz et deux boissons sans alcool, avec doses exactes en ml et en oz.",
+  "nav": "Cocktails à la menthe",
+  "h1": "Cocktails à la menthe.",
+  "lead": "Une poignée de menthe fraîche rend presque tout cocktail à la lime plus vif et plus frais. En voici {n} qui en utilisent, dont deux sans alcool.",
+  "body": "<h2>Presser, pas écraser</h2>\n<p>L’arôme de la menthe se trouve dans des huiles à la surface des feuilles. Pressez-les doucement avec le sirop et la lime — quelques tours de pilon, pas plus — ou tapez-les simplement entre vos mains. Les réduire en bouillie libère des notes amères et herbeuses, et laisse des morceaux entre les dents. C’est ainsi que commencent le {{recipe:mojito}} et le {{recipe:virgin-mojito}} : 8 feuilles, 20 ml de sirop simple et 25 ml de jus de lime dans le verre, puis de la glace pilée. Dans le {{recipe:hugo}}, quatre feuilles sont froissées dans le verre avant le prosecco et la liqueur de fleur de sureau.</p>\n<h2>La menthe au shaker</h2>\n<p>Le {{recipe:southside}} prend un autre chemin : six feuilles secouées vigoureusement avec le gin, la lime et le sirop, puis double filtrées à travers une passoire fine pour qu’aucun brin ne finisse dans la coupe. Pensez-y comme à un gimlet à la menthe.</p>\n<h2>Garder la menthe fraîche</h2>\n<p>Traitez un bouquet de menthe comme des fleurs : coupez le bout des tiges et placez-le dans un verre d’eau au frigo, couvert d’un sac sans serrer. Il se garde environ une semaine. Prenez de la menthe verte, celle qu’on trouve à l’épicerie, et gardez le plus beau brin pour la garniture. Pour le pilon et le shaker, voyez {{guide:techniques}}; {{guide:mojito-caipirinha}} compare le Mojito à son cousin brésilien.</p>",
+  "faq": [
+   [
+    "Quels cocktails se font avec de la menthe fraîche?",
+    "Le Mojito, le Southside et le Hugo spritz, ainsi que le virgin mojito et le mule sans alcool. Le Mint julep est un autre grand classique à la menthe."
+   ],
+   [
+    "Faut-il piler la menthe?",
+    "Doucement. Pressez les feuilles quelques fois pour libérer leurs huiles sans les déchirer, ou secouez-les avec la glace. Trop pilée, la menthe devient amère."
+   ],
+   [
+    "Quelle menthe choisir pour les cocktails?",
+    "La menthe verte, celle qu’on vend couramment à l’épicerie. La menthe poivrée est plus forte et plus mentholée."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cócteles con menta: Mojito, Southside, Hugo y más — Dernier Verre",
+  "desc": "Qué hacer con menta fresca: el Mojito, el Southside, el Hugo spritz y dos bebidas sin alcohol, con medidas exactas en ml y oz.",
+  "nav": "Cócteles con menta",
+  "h1": "Cócteles con menta.",
+  "lead": "Un puñado de menta fresca hace que casi cualquier cóctel con lima sepa más vivo y fresco. Aquí tienes {n} que la usan, dos de ellos sin alcohol.",
+  "body": "<h2>Presionar, no machacar</h2>\n<p>El aroma de la menta está en los aceites de la superficie de las hojas. Presiónalas con suavidad junto con el almíbar y la lima —unas vueltas del mortero, no más— o simplemente dales una palmada entre las manos. Si las machacas hasta deshacerlas, sueltan notas amargas y herbáceas y dejan trocitos entre los dientes. Así empiezan el {{recipe:mojito}} y el {{recipe:virgin-mojito}}: 8 hojas, 20 ml de almíbar simple y 25 ml de zumo de lima en el vaso, y luego hielo picado. En el {{recipe:hugo}}, cuatro hojas se estrujan en la copa antes del prosecco y el licor de flor de saúco.</p>\n<h2>Menta en la coctelera</h2>\n<p>El {{recipe:southside}} va por otro camino: seis hojas se agitan con fuerza con ginebra, lima y almíbar, y se cuela dos veces con un colador fino para que no quede ningún trocito en la copa. Piensa en él como un gimlet con menta.</p>\n<h2>Conservar la menta fresca</h2>\n<p>Trata un manojo de menta como si fueran flores: corta la punta de los tallos y ponlo en un vaso con agua en la nevera, tapado sin apretar con una bolsa. Aguanta una semana más o menos. Usa hierbabuena o menta verde, la habitual en el súper, y guarda la ramita más bonita para decorar. Para machacar y agitar, consulta {{guide:techniques}}; {{guide:mojito-caipirinha}} compara el Mojito con su primo brasileño.</p>",
+  "faq": [
+   [
+    "¿Qué cócteles llevan menta fresca?",
+    "El Mojito, el Southside y el Hugo spritz, además del mojito sin alcohol y el mule sin alcohol. El Mint julep es otro gran clásico con menta."
+   ],
+   [
+    "¿Hay que machacar la menta?",
+    "Con suavidad. Presiona las hojas unas cuantas veces para liberar los aceites sin romperlas, o agítalas con el hielo. Si se machaca demasiado, amarga."
+   ],
+   [
+    "¿Qué menta es mejor para cócteles?",
+    "La hierbabuena o menta verde, la que se vende habitualmente en el súper. La menta piperita es más fuerte y más mentolada."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "order": 2,
+ "group": "practical",
+ "published": "2026-11-21",
+ "recipes": [],
+ "slug": {
+  "en": "simple-syrup",
+  "fr": "sirop-simple",
+  "es": "almibar-simple"
+ },
+ "en": {
+  "title": "How to make simple syrup for cocktails (1:1 and 2:1) — Dernier Verre",
+  "desc": "Simple syrup is equal parts sugar and water. Make it in five minutes, plus the rich 2:1 version, honey, maple, agave and ginger syrups.",
+  "nav": "Simple syrup",
+  "h1": "Simple syrup.",
+  "lead": "Simple syrup is sugar already dissolved in water, so it blends into a cold drink instantly. It takes five minutes to make and sweetens more cocktails on this site than any other ingredient.",
+  "body": "<h2>The basic recipe (1:1)</h2>\n<ol>\n<li>Pour 250 ml of white sugar and 250 ml of hot water into a jar or a small saucepan.</li>\n<li>Stir until the sugar is fully dissolved and the liquid is clear. Warm it gently if needed; there’s no need to boil.</li>\n<li>Let it cool, then close the jar and keep it in the fridge.</li>\n</ol>\n<p>That’s all. Measure by volume or by weight — equal parts either way. This 1:1 syrup is what the recipes here mean by “simple syrup”: 15 ml in a {{recipe:daiquiri}} or a {{recipe:gimlet}}, 20 ml in a {{recipe:mojito}} or a {{recipe:whisky-sour}}, only 7.5 ml in an {{recipe:old-fashioned}}.</p>\n<h2>Why not just use sugar?</h2>\n<p>Granulated sugar dissolves slowly in cold liquid, and a shaken drink is in the shaker for only 15 seconds. Syrup mixes in at once, so every glass is equally sweet. A few drinks still use plain sugar on purpose: the {{recipe:caipirinha}}, where it’s muddled with lime so the grains help press out the juice and oils.</p>\n<h2>Rich syrup (2:1)</h2>\n<p>Two parts sugar to one part water, warmed gently until clear. It is sweeter and silkier, adds less water to the drink and keeps longer. To use it in a recipe written for 1:1 syrup, pour about two-thirds of the amount: 10 ml instead of 15 ml.</p>\n<h2>Other syrups</h2>\n<ul>\n<li><strong>Honey syrup</strong>: equal parts honey and hot water, stirred together. Thick honey won’t mix into a cold drink on its own. It’s what makes a {{recipe:bees-knees}}.</li>\n<li><strong>Maple syrup</strong>: use pure maple syrup straight from the can or bottle. It replaces simple syrup in the {{recipe:old-fashioned-erable}}, in the same 7.5 ml dose.</li>\n<li><strong>Agave syrup</strong>: use it as sold. It’s sweeter than simple syrup and pairs naturally with tequila, as in the {{recipe:tommys-margarita}} and the {{recipe:oaxaca-old-fashioned}}.</li>\n<li><strong>Honey-ginger syrup</strong>: simmer 125 ml of honey, 125 ml of water and a 5 cm piece of fresh ginger, thinly sliced, for 5 minutes. Let it steep for 30 minutes, then strain. It’s the heart of the {{recipe:penicillin}}.</li>\n</ul>\n<h2>How long it keeps</h2>\n<p>In a clean, closed jar in the fridge, 1:1 simple syrup keeps about a month, rich syrup longer. Syrups with fresh ingredients, like honey-ginger, are best used within two weeks. If a syrup turns cloudy or smells off, throw it out and make a new batch: it costs a few cents.</p>\n<h2>Recipes that use simple syrup</h2>\n{{tiles_ing:sirop}}",
+  "faq": [
+   [
+    "What is the ratio for simple syrup?",
+    "One part sugar to one part water, by volume or by weight. Rich simple syrup is two parts sugar to one part water."
+   ],
+   [
+    "How long does simple syrup last in the fridge?",
+    "About a month for 1:1 syrup in a clean, closed jar, and longer for rich 2:1 syrup. Syrups with fresh ginger or herbs are best within two weeks."
+   ],
+   [
+    "Can I use sugar instead of simple syrup?",
+    "It dissolves poorly in cold drinks, so the cocktail can end up gritty or unevenly sweet. Making syrup takes five minutes; the caipirinha is the exception, where sugar is muddled with lime on purpose."
+   ],
+   [
+    "Do I need to boil simple syrup?",
+    "No. Hot water and a good stir are enough to dissolve the sugar. Boiling only evaporates water and makes the syrup richer."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Sirop simple pour cocktails : la recette (1:1 et 2:1) — Dernier Verre",
+  "desc": "Sirop simple : sucre et eau à parts égales. La recette en cinq minutes, la version riche 2:1 et les sirops de miel, d’érable, d’agave et de gingembre.",
+  "nav": "Sirop simple",
+  "h1": "Sirop simple.",
+  "lead": "Le sirop simple, c’est du sucre déjà dissous dans l’eau : il se mélange instantanément à un cocktail froid. Il se prépare en cinq minutes et sucre plus de cocktails de ce site que n’importe quel autre ingrédient.",
+  "body": "<h2>La recette de base (1:1)</h2>\n<ol>\n<li>Versez 250 ml de sucre blanc et 250 ml d’eau chaude dans un pot Mason ou une petite casserole.</li>\n<li>Remuez jusqu’à ce que le sucre soit complètement dissous et le liquide limpide. Chauffez doucement au besoin; inutile de faire bouillir.</li>\n<li>Laissez refroidir, fermez le pot et gardez-le au réfrigérateur.</li>\n</ol>\n<p>C’est tout. Mesurez au volume ou au poids : à parts égales dans les deux cas. C’est ce sirop 1:1 que les recettes de ce site appellent « sirop simple » : 15 ml dans un {{recipe:daiquiri}} ou un {{recipe:gimlet}}, 20 ml dans un {{recipe:mojito}} ou un {{recipe:whisky-sour}}, à peine 7,5 ml dans un {{recipe:old-fashioned}}.</p>\n<h2>Pourquoi pas du sucre tout court?</h2>\n<p>Le sucre granulé se dissout lentement dans un liquide froid, et un cocktail ne passe que 15 secondes au shaker. Le sirop, lui, se mélange d’un coup, et chaque verre est sucré de la même façon. Quelques cocktails utilisent quand même du sucre exprès : la {{recipe:caipirinha}}, où il est pilé avec la lime pour que les grains aident à extraire le jus et les huiles du zeste.</p>\n<h2>Le sirop riche (2:1)</h2>\n<p>Deux parts de sucre pour une part d’eau, chauffées doucement jusqu’à ce que le mélange soit limpide. Il est plus sucré et plus soyeux, ajoute moins d’eau au cocktail et se conserve plus longtemps. Dans une recette écrite pour du sirop 1:1, versez-en environ les deux tiers : 10 ml au lieu de 15 ml.</p>\n<h2>Les autres sirops</h2>\n<ul>\n<li><strong>Sirop de miel</strong> : du miel et de l’eau chaude à parts égales, bien mélangés. Le miel épais ne se mélange pas tout seul à un cocktail froid. C’est lui qui fait le {{recipe:bees-knees}}.</li>\n<li><strong>Sirop d’érable</strong> : du sirop d’érable pur, tel quel, directement de la canne. Il remplace le sirop simple dans l’{{recipe:old-fashioned-erable}}, à la même dose de 7,5 ml.</li>\n<li><strong>Sirop d’agave</strong> : utilisez-le tel quel. Il sucre plus que le sirop simple et s’accorde naturellement à la tequila, comme dans la {{recipe:tommys-margarita}} et l’{{recipe:oaxaca-old-fashioned}}.</li>\n<li><strong>Sirop miel-gingembre</strong> : faites mijoter 5 minutes 125 ml de miel, 125 ml d’eau et un morceau de gingembre frais de 5 cm, tranché finement. Laissez infuser 30 minutes, puis filtrez. C’est le cœur du {{recipe:penicillin}}.</li>\n</ul>\n<h2>La conservation</h2>\n<p>Dans un pot propre et fermé, au réfrigérateur, le sirop simple 1:1 se garde environ un mois, le sirop riche plus longtemps. Les sirops aux ingrédients frais, comme le miel-gingembre, sont meilleurs dans les deux semaines. Si un sirop devient trouble ou sent bizarre, jetez-le et refaites-en : ça coûte quelques sous.</p>\n<h2>Les recettes au sirop simple</h2>\n{{tiles_ing:sirop}}",
+  "faq": [
+   [
+    "Quelle est la proportion du sirop simple?",
+    "Une part de sucre pour une part d’eau, au volume ou au poids. Le sirop riche, c’est deux parts de sucre pour une part d’eau."
+   ],
+   [
+    "Combien de temps se conserve le sirop simple au frigo?",
+    "Environ un mois pour le sirop 1:1 dans un pot propre et fermé, et plus longtemps pour le sirop riche 2:1. Les sirops au gingembre frais ou aux herbes sont meilleurs dans les deux semaines."
+   ],
+   [
+    "Peut-on remplacer le sirop simple par du sucre?",
+    "Le sucre se dissout mal dans un cocktail froid, qui risque d’être granuleux ou inégalement sucré. Le sirop se fait en cinq minutes; la caipirinha est l’exception, où le sucre est pilé avec la lime exprès."
+   ],
+   [
+    "Faut-il faire bouillir le sirop simple?",
+    "Non. De l’eau chaude et un bon coup de cuillère suffisent à dissoudre le sucre. Faire bouillir ne fait qu’évaporer de l’eau et rendre le sirop plus riche."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Cómo hacer almíbar simple para cócteles (1:1 y 2:1) — Dernier Verre",
+  "desc": "El almíbar simple es azúcar y agua a partes iguales. Cómo hacerlo en cinco minutos, la versión rica 2:1 y siropes de miel, arce, agave y jengibre.",
+  "nav": "Almíbar simple",
+  "h1": "Almíbar simple.",
+  "lead": "El almíbar simple es azúcar ya disuelto en agua, así que se mezcla al instante con una bebida fría. Se hace en cinco minutos y endulza más cócteles de esta web que cualquier otro ingrediente.",
+  "body": "<h2>La receta básica (1:1)</h2>\n<ol>\n<li>Pon 250 ml de azúcar blanco y 250 ml de agua caliente en un tarro o un cazo pequeño.</li>\n<li>Remueve hasta que el azúcar se disuelva del todo y el líquido quede transparente. Calienta un poco si hace falta; no hace falta que hierva.</li>\n<li>Deja que se enfríe, cierra el tarro y guárdalo en la nevera.</li>\n</ol>\n<p>Eso es todo. Mide por volumen o por peso: a partes iguales en los dos casos. Este almíbar 1:1 es el que las recetas de esta web llaman «almíbar simple»: 15 ml en un {{recipe:daiquiri}} o un {{recipe:gimlet}}, 20 ml en un {{recipe:mojito}} o un {{recipe:whisky-sour}}, solo 7,5 ml en un {{recipe:old-fashioned}}.</p>\n<h2>¿Por qué no usar azúcar sin más?</h2>\n<p>El azúcar granulado se disuelve despacio en un líquido frío, y un cóctel pasa solo 15 segundos en la coctelera. El almíbar se mezcla de inmediato, así que todos los vasos quedan igual de dulces. Algunos cócteles usan azúcar a propósito: la {{recipe:caipirinha}}, donde se machaca con la lima para que los granos ayuden a sacar el zumo y los aceites de la piel.</p>\n<h2>Almíbar rico (2:1)</h2>\n<p>Dos partes de azúcar por una de agua, calentadas suavemente hasta que el líquido quede transparente. Es más dulce y más sedoso, aporta menos agua al cóctel y dura más. En una receta pensada para almíbar 1:1, usa más o menos dos tercios: 10 ml en lugar de 15 ml.</p>\n<h2>Otros siropes</h2>\n<ul>\n<li><strong>Sirope de miel</strong>: miel y agua caliente a partes iguales, bien mezcladas. La miel espesa no se mezcla sola con una bebida fría. Es la base del {{recipe:bees-knees}}.</li>\n<li><strong>Sirope de arce</strong>: sirope de arce puro, tal cual. Sustituye al almíbar simple en el {{recipe:old-fashioned-erable}}, en la misma dosis de 7,5 ml.</li>\n<li><strong>Sirope de agave</strong>: úsalo tal como se vende. Endulza más que el almíbar simple y combina de forma natural con el tequila, como en el {{recipe:tommys-margarita}} y el {{recipe:oaxaca-old-fashioned}}.</li>\n<li><strong>Sirope de miel y jengibre</strong>: cuece a fuego suave durante 5 minutos 125 ml de miel, 125 ml de agua y un trozo de jengibre fresco de 5 cm en láminas finas. Déjalo infusionar 30 minutos y cuélalo. Es el corazón del {{recipe:penicillin}}.</li>\n</ul>\n<h2>Cuánto dura</h2>\n<p>En un tarro limpio y cerrado, en la nevera, el almíbar simple 1:1 dura alrededor de un mes, y el rico, más. Los siropes con ingredientes frescos, como el de miel y jengibre, es mejor gastarlos en dos semanas. Si un almíbar se enturbia o huele raro, tíralo y haz otro: cuesta unos céntimos.</p>\n<h2>Recetas con almíbar simple</h2>\n{{tiles_ing:sirop}}",
+  "faq": [
+   [
+    "¿Cuál es la proporción del almíbar simple?",
+    "Una parte de azúcar por una de agua, en volumen o en peso. El almíbar rico lleva dos partes de azúcar por una de agua."
+   ],
+   [
+    "¿Cuánto dura el almíbar simple en la nevera?",
+    "Alrededor de un mes el 1:1 en un tarro limpio y cerrado, y más el rico 2:1. Los siropes con jengibre fresco o hierbas, mejor en dos semanas."
+   ],
+   [
+    "¿Puedo usar azúcar en lugar de almíbar simple?",
+    "El azúcar se disuelve mal en una bebida fría, y el cóctel puede quedar arenoso o dulce de forma desigual. El almíbar se hace en cinco minutos; la caipirinha es la excepción, donde el azúcar se machaca con la lima a propósito."
+   ],
+   [
+    "¿Hay que hervir el almíbar simple?",
+    "No. Con agua caliente y remover bien basta para disolver el azúcar. Hervirlo solo evapora agua y lo hace más denso."
+   ]
+  ]
+ }
+}

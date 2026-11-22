@@ -1,0 +1,92 @@
+{
+ "order": 14,
+ "group": "compare",
+ "published": "2026-11-21",
+ "recipes": [
+  "mojito",
+  "caipirinha"
+ ],
+ "slug": {
+  "en": "mojito-vs-caipirinha",
+  "fr": "mojito-vs-caipirinha",
+  "es": "mojito-vs-caipirinha"
+ },
+ "en": {
+  "title": "Mojito vs caipirinha: the difference — Dernier Verre",
+  "desc": "Mojito or caipirinha? Cuban white rum, mint and soda, or Brazilian cachaça muddled with lime and sugar. Measures, taste and which to make.",
+  "nav": "Mojito vs caipirinha",
+  "h1": "Mojito vs caipirinha.",
+  "lead": "Both are lime, sugar and a sugarcane spirit over crushed ice, but they are different drinks. The mojito, from Cuba, uses white rum, fresh mint and a top of soda water: long, light and minty. The caipirinha, from Brazil, uses cachaça and muddled lime wedges with sugar, with no mint and no soda: shorter, stronger and more intensely lime.",
+  "body": "<h2>Side by side</h2>\n{{compare:mojito,caipirinha}}\n<h2>How they taste</h2>\n<p>The {{recipe:mojito}} is all freshness: 50 ml of white rum, 25 ml of lime juice, 20 ml of simple syrup, eight mint leaves and soda water to top. The soda stretches it into a long drink, and the mint is the first thing you smell. It is one of the lightest classics around.</p>\n<p>The {{recipe:caipirinha}} is bolder: 60 ml of cachaça over half a lime cut into wedges and muddled with two teaspoons of sugar. Muddling presses oil from the peel as well as juice from the fruit, so it tastes of the whole lime, slightly bitter and very zesty. Cachaça is distilled from fresh sugarcane juice, not molasses, so it is grassier and funkier than white rum. With no soda, it is short and noticeably stronger.</p>\n<h2>How they are made</h2>\n<p>Both are built in the glass with crushed ice. For the mojito, gently press the mint with the syrup and lime juice in a highball glass, just enough to release its scent without tearing it. Add the rum, fill with crushed ice, top with soda and stir from the bottom up. For the caipirinha, cut half a lime into wedges and muddle it firmly with the sugar in an old fashioned glass, then add crushed ice and the cachaça, and stir. The granulated sugar dissolves as you muddle, so there is no syrup to make.</p>\n<h2>Swapping the spirit</h2>\n<p>A caipirinha made with white rum is often called a caipirissima; one made with vodka, a caipiroska. A mojito with cachaça works too, but it is no longer quite a mojito. For an alcohol-free version, try the {{recipe:virgin-mojito}}.</p>\n<h2>Which one to choose</h2>\n<ul>\n<li><strong>For a long, light drink on a hot day:</strong> the mojito.</li>\n<li><strong>If you love lime, or want something short and punchy:</strong> the caipirinha.</li>\n<li><strong>No mint at hand:</strong> the caipirinha needs only lime, sugar and cachaça.</li>\n</ul>\n<p>More in {{collection:rum}}, {{collection:mint}} and {{collection:summer}}.</p>\n<h2>The recipes</h2>\n{{tiles:mojito,caipirinha,virgin-mojito}}",
+  "faq": [
+   [
+    "What is the difference between a mojito and a caipirinha?",
+    "A mojito is white rum, lime, sugar, mint and soda water. A caipirinha is cachaça muddled with lime wedges and sugar, with no mint and no soda, so it is shorter and stronger."
+   ],
+   [
+    "Is cachaça the same as rum?",
+    "Both come from sugarcane, but cachaça is distilled from fresh cane juice, while most rum is made from molasses. Cachaça tastes grassier."
+   ],
+   [
+    "Which is stronger, a mojito or a caipirinha?",
+    "The caipirinha. It has 60 ml of cachaça and no soda, while the mojito has 50 ml of rum lengthened with soda water."
+   ],
+   [
+    "Can I make a mojito without alcohol?",
+    "Yes: keep the lime, syrup, mint and soda and leave out the rum. See the virgin mojito recipe."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Mojito ou caïpirinha : la différence — Dernier Verre",
+  "desc": "Mojito ou caïpirinha? Rhum blanc cubain, menthe et eau gazeuse, ou cachaça brésilienne pilée avec lime et sucre. Doses, goût et lequel choisir.",
+  "nav": "Mojito vs caïpirinha",
+  "h1": "Mojito vs caïpirinha.",
+  "lead": "Les deux réunissent lime, sucre et un alcool de canne sur glace pilée, mais ce sont deux cocktails différents. Le mojito, cubain, utilise le rhum blanc, la menthe fraîche et un trait d’eau gazeuse : il est long, léger et mentholé. La caïpirinha, brésilienne, utilise la cachaça et des quartiers de lime pilés avec du sucre, sans menthe ni eau gazeuse : elle est plus courte, plus forte et bien plus axée sur la lime.",
+  "body": "<h2>Côte à côte</h2>\n{{compare:mojito,caipirinha}}\n<h2>En bouche</h2>\n<p>Le {{recipe:mojito}} mise sur la fraîcheur : 50 ml de rhum blanc, 25 ml de jus de lime, 20 ml de sirop simple, huit feuilles de menthe et de l’eau gazeuse pour compléter. L’eau gazeuse l’allonge, et la menthe est la première chose qu’on sent. C’est l’un des classiques les plus légers.</p>\n<p>La {{recipe:caipirinha}} a plus de caractère : 60 ml de cachaça sur une demi-lime coupée en quartiers et pilée avec deux cuillères à thé de sucre. En pilant, on extrait les huiles de l’écorce en plus du jus : elle goûte la lime entière, un brin amère et très zestée. La cachaça est distillée à partir de jus de canne frais, pas de mélasse; elle est donc plus végétale que le rhum blanc. Sans eau gazeuse, la caïpirinha est courte et nettement plus forte.</p>\n<h2>La préparation</h2>\n<p>Les deux se montent dans le verre, avec de la glace pilée. Pour le mojito, pressez doucement la menthe avec le sirop et le jus de lime dans un verre highball, juste assez pour libérer son parfum sans la déchiqueter. Ajoutez le rhum, remplissez de glace pilée, complétez d’eau gazeuse et remuez de bas en haut. Pour la caïpirinha, coupez la demi-lime en quartiers et pilez-la fermement avec le sucre dans un verre old fashioned, puis ajoutez la glace pilée et la cachaça, et remuez. Le sucre se dissout en pilant : pas besoin de sirop.</p>\n<h2>Changer d’alcool</h2>\n<p>Une caïpirinha au rhum blanc s’appelle souvent caïpirissima; à la vodka, caïpiroska. Un mojito à la cachaça se boit très bien aussi, mais ce n’est plus tout à fait un mojito. Pour une version sans alcool, essayez le {{recipe:virgin-mojito}}.</p>\n<h2>Lequel choisir</h2>\n<ul>\n<li><strong>Pour un long drink léger par une journée chaude :</strong> le mojito.</li>\n<li><strong>Si vous adorez la lime, ou voulez quelque chose de court et relevé :</strong> la caïpirinha.</li>\n<li><strong>Pas de menthe sous la main :</strong> la caïpirinha ne demande que lime, sucre et cachaça.</li>\n</ul>\n<p>D’autres idées dans {{collection:rum}}, {{collection:mint}} et {{collection:summer}}.</p>\n<h2>Les recettes</h2>\n{{tiles:mojito,caipirinha,virgin-mojito}}",
+  "faq": [
+   [
+    "Quelle est la différence entre un mojito et une caïpirinha?",
+    "Le mojito, c’est du rhum blanc, de la lime, du sucre, de la menthe et de l’eau gazeuse. La caïpirinha, c’est de la cachaça pilée avec des quartiers de lime et du sucre, sans menthe ni eau gazeuse : elle est plus courte et plus forte."
+   ],
+   [
+    "La cachaça, est-ce du rhum?",
+    "Les deux viennent de la canne à sucre, mais la cachaça est distillée à partir de jus de canne frais, alors que la plupart des rhums sont faits de mélasse. La cachaça est plus végétale."
+   ],
+   [
+    "Lequel est le plus fort, le mojito ou la caïpirinha?",
+    "La caïpirinha. Elle contient 60 ml de cachaça et pas d’eau gazeuse, alors que le mojito a 50 ml de rhum allongés d’eau gazeuse."
+   ],
+   [
+    "Peut-on faire un mojito sans alcool?",
+    "Oui : gardez la lime, le sirop, la menthe et l’eau gazeuse, et omettez le rhum. Voyez la recette du virgin mojito."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Mojito o caipiriña: la diferencia — Dernier Verre",
+  "desc": "¿Mojito o caipiriña? Ron blanco cubano, menta y agua con gas, o cachaza brasileña machacada con lima y azúcar. Medidas, sabor y cuál elegir.",
+  "nav": "Mojito vs caipiriña",
+  "h1": "Mojito vs caipiriña.",
+  "lead": "Los dos llevan lima, azúcar y un destilado de caña sobre hielo picado, pero son cócteles distintos. El mojito, cubano, lleva ron blanco, menta fresca y un toque de agua con gas: es largo, ligero y mentolado. La caipiriña, brasileña, lleva cachaza y cuñas de lima machacadas con azúcar, sin menta ni agua con gas: es más corta, más fuerte y mucho más de lima.",
+  "body": "<h2>Lado a lado</h2>\n{{compare:mojito,caipirinha}}\n<h2>En boca</h2>\n<p>El {{recipe:mojito}} es pura frescura: 50 ml de ron blanco, 25 ml de zumo de lima, 20 ml de almíbar simple, ocho hojas de menta y agua con gas para completar. El agua con gas lo alarga, y la menta es lo primero que se huele. Es uno de los clásicos más ligeros.</p>\n<p>La {{recipe:caipirinha}} tiene más carácter: 60 ml de cachaza sobre media lima cortada en cuñas y machacada con dos cucharaditas de azúcar. Al machacar sale el aceite de la piel además del zumo, así que sabe a lima entera, algo amarga y muy cítrica. La cachaza se destila de zumo de caña fresco, no de melaza, por eso es más vegetal que el ron blanco. Sin agua con gas, la caipiriña es corta y bastante más fuerte.</p>\n<h2>Cómo se preparan</h2>\n<p>Los dos se montan en el vaso con hielo picado. Para el mojito, presiona suavemente la menta con el almíbar y el zumo de lima en un vaso highball, lo justo para liberar su aroma sin romperla. Añade el ron, llena de hielo picado, completa con agua con gas y remueve de abajo arriba. Para la caipiriña, corta media lima en cuñas y macháchala con fuerza junto al azúcar en un vaso old fashioned; luego añade el hielo picado y la cachaza, y remueve. El azúcar se disuelve al machacar, así que no hace falta almíbar.</p>\n<h2>Cambiar el destilado</h2>\n<p>Una caipiriña con ron blanco suele llamarse caipirísima; con vodka, caipiroska. Un mojito con cachaza también está rico, pero ya no es exactamente un mojito. Para una versión sin alcohol, prueba el {{recipe:virgin-mojito}}.</p>\n<h2>Cuál elegir</h2>\n<ul>\n<li><strong>Para un trago largo y ligero en un día de calor:</strong> el mojito.</li>\n<li><strong>Si te encanta la lima, o quieres algo corto e intenso:</strong> la caipiriña.</li>\n<li><strong>Si no tienes menta:</strong> la caipiriña solo pide lima, azúcar y cachaza.</li>\n</ul>\n<p>Más ideas en {{collection:rum}}, {{collection:mint}} y {{collection:summer}}.</p>\n<h2>Las recetas</h2>\n{{tiles:mojito,caipirinha,virgin-mojito}}",
+  "faq": [
+   [
+    "¿Qué diferencia hay entre un mojito y una caipiriña?",
+    "El mojito es ron blanco, lima, azúcar, menta y agua con gas. La caipiriña es cachaza machacada con cuñas de lima y azúcar, sin menta ni agua con gas, así que es más corta y más fuerte."
+   ],
+   [
+    "¿La cachaza es ron?",
+    "Los dos salen de la caña de azúcar, pero la cachaza se destila de zumo de caña fresco y la mayoría de los rones, de melaza. La cachaza es más vegetal."
+   ],
+   [
+    "¿Cuál es más fuerte, el mojito o la caipiriña?",
+    "La caipiriña. Lleva 60 ml de cachaza y nada de agua con gas, mientras que el mojito lleva 50 ml de ron alargados con agua con gas."
+   ],
+   [
+    "¿Se puede hacer un mojito sin alcohol?",
+    "Sí: mantén la lima, el almíbar, la menta y el agua con gas y quita el ron. Mira la receta del mojito sin alcohol."
+   ]
+  ]
+ }
+}

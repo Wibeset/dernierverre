@@ -10,19 +10,22 @@ Sources
     data/fr.json           French descriptions and labels (names, taglines, steps come from the app)
     data/es.json           Spanish recipe copy and labels (names, taglines, steps, garnishes from the app's Recipes.xcstrings)
     data/ui.json           interface strings, every language
+    data/collections/*.json, data/guides/*.json   collection and guide pages: slugs, copy in every language (see fill())
     src/privacy.<lang>.html, src/support.<lang>.html   privacy policy and support page bodies
 
 Output (English at the root, French under /fr/, Spanish under /es/)
     index.html, fr/index.html, es/index.html       home
     cocktails/index.html, <lang>/cocktails/        all recipes
     cocktails/<id>/, <lang>/cocktails/<id>/        one page per cocktail
+    cocktails/<slug>/, <lang>/cocktails/<slug>/    one page per collection (data/collections/<key>.json)
+    guides/, guides/<slug>/, es/guias/<slug>/       guides hub and one page per guide (data/guides/<key>.json)
     privacy/, support/, fr/confidentialite/, fr/assistance/, es/privacidad/, es/ayuda/   from src/privacy.<lang>.html, src/support.<lang>.html
     assets/data.<lang>.js                          data for the home page scripts
     404.html, sitemap.xml, robots.txt, llms.txt, site.webmanifest, CNAME, .nojekyll
 
 Images (assets/og/) are rendered separately by tools/images.py. Standard library only.
 """
-import html, json, re
+import html, json, re, sys
 from datetime import date
 from pathlib import Path
 
@@ -79,6 +82,68 @@ def cocktails(lang):
         out.append({**r, **text, 'n': i, 'ink': ink_on(r['color'])})
     return out
 C = {lang: cocktails(lang) for lang in LANGS}
+BYID = {lang: {c['id']: c for c in C[lang]} for lang in LANGS}
+
+# ---------- collections (data/collections/*.json) and guides (data/guides/*.json) ----------
+# A collection is a filtered list of recipes with its own copy: /cocktails/<slug>/ in each language.
+# A guide is an article: /guides/<slug>/ (Spanish: /es/guias/<slug>/). Bodies are HTML with {{…}} placeholders, see fill().
+GROUPS = ('base', 'ingredient', 'occasion', 'style')
+GUIDE_GROUPS = ('practical', 'compare')
+GDIR = {'en': 'guides', 'fr': 'guides', 'es': 'guias'}
+COPY = ('title', 'desc', 'h1', 'nav', 'lead', 'body')
+IDS = {r['id'] for r in recipes}
+
+def load_dir(d):
+    items = []
+    for p in sorted((ROOT / d).glob('*.json')):
+        x = json.loads(p.read_text())
+        x['key'] = p.stem
+        for lang in LANGS:
+            if not x.get('slug', {}).get(lang): raise SystemExit(f'{d}/{p.name}: no {lang} slug')
+            missing = [k for k in COPY if not x.get(lang, {}).get(k)]
+            if missing: raise SystemExit(f'{d}/{p.name}: {lang} is missing {", ".join(missing)}')
+        if 'TODO' in json.dumps(x):
+            if '--check' not in sys.argv: raise SystemExit(f'{d}/{p.name}: still has TODO copy')
+            print(f'warning: {d}/{p.name} still has TODO copy')
+        items.append(x)
+    return sorted(items, key=lambda x: (x.get('order', 99), x['key']))
+
+def matches(r, m):
+    every = {i['id'] for i in r['ingredients']}
+    required = {i['id'] for i in r['ingredients'] if not i.get('optional')}
+    tests = {'base': lambda v: r['base'] in v, 'ingredient': lambda v: bool(every & set(v)),
+             'occasion': lambda v: bool(set(r['occasions']) & set(v)), 'difficulty': lambda v: r['difficulty'] in v,
+             'strength': lambda v: r['strength'] in v, 'max_ingredients': lambda v: len(required) <= v, 'ids': lambda v: r['id'] in v}
+    for k, v in m.items():
+        if k not in tests: raise SystemExit(f'collections: unknown match key "{k}"')
+        if not tests[k](v): return False
+    return True
+
+COLLS, GUIDES = load_dir('data/collections'), load_dir('data/guides')
+COLL, GUIDE = {x['key']: x for x in COLLS}, {x['key']: x for x in GUIDES}
+for x in COLLS:
+    if x.get('group') not in GROUPS: raise SystemExit(f'collection {x["key"]}: group must be one of {GROUPS}')
+    ids = x['match'].get('ids')
+    if ids and set(ids) - IDS: raise SystemExit(f'collection {x["key"]}: unknown recipes {set(ids) - IDS}')
+    x['members'] = [i for i in ids if matches(next(r for r in recipes if r['id'] == i), x['match'])] if ids else \
+                   [r['id'] for r in recipes if matches(r, x['match'])]
+    if len(x['members']) < 3: raise SystemExit(f'collection {x["key"]}: only {len(x["members"])} recipes')
+    n = len(x['members'])  # {n} in the copy is the number of recipes
+    for lang in LANGS:
+        x[lang] = {k: v.replace('{n}', str(n)) if isinstance(v, str) else [[a.replace('{n}', str(n)), b.replace('{n}', str(n))] for a, b in v] if k == 'faq' else v
+                   for k, v in x[lang].items()}
+for x in GUIDES:
+    if x.get('group') not in GUIDE_GROUPS: raise SystemExit(f'guide {x["key"]}: group must be one of {GUIDE_GROUPS}')
+    if set(x.get('recipes', [])) - IDS: raise SystemExit(f'guide {x["key"]}: unknown recipes {set(x["recipes"]) - IDS}')
+for lang in LANGS:
+    slugs = [x['slug'][lang] for x in COLLS]
+    if len(set(slugs)) != len(slugs) or set(slugs) & IDS: raise SystemExit(f'collections: {lang} slugs must be unique and differ from recipe ids')
+    if len({x['slug'][lang] for x in GUIDES}) != len(GUIDES): raise SystemExit(f'guides: duplicate {lang} slug')
+IN_COLLS = {i: [x for x in COLLS if i in x['members']] for i in IDS}
+IN_GUIDES = {i: [x for x in GUIDES if i in x.get('recipes', [])] for i in IDS}
+BASE_COLL = {x['match']['base'][0]: x for x in COLLS if x['group'] == 'base' and list(x['match']) == ['base'] and len(x['match']['base']) == 1}
+coll_path = lambda x, lang: f'/{PREFIX[lang]}cocktails/{x["slug"][lang]}/'
+guide_path = lambda x, lang: f'/{PREFIX[lang]}{GDIR[lang]}/{x["slug"][lang]}/'
 
 # ---------- quantities, formatted like the app (UserLibrary.swift) ----------
 COMMA = {'fr', 'es'}  # languages that write 1,5 rather than 1.5
@@ -207,7 +272,8 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
         f'<a href="{up}{alt[l].lstrip("/") or "./"}" hreflang="{l}" lang="{l}"{cur(l)}>{l.upper()}</a>' for l in LANGS) + '</span>')
     alternates = ''.join(f'<meta property="og:locale:alternate" content="{UI[l]["locale"]}">\n' for l in LANGS if l != lang)
     home = up + PREFIX[lang]
-    kind = 'article' if path.count('/') > (3 if PREFIX[lang] else 2) and '/cocktails/' in path else 'website'
+    seg = path.strip('/').split('/')
+    kind = 'article' if len(seg) >= 2 and ((seg[-2] == 'cocktails' and seg[-1] in IDS) or seg[-2] in GDIR.values()) else 'website'
     robots = '<meta name="robots" content="noindex">\n' if noindex else ''
     return f'''<!doctype html>
 <html lang="{lang}"{style}>
@@ -271,6 +337,7 @@ def foot(lang, up, scripts=('site.js',), current=None):
       <a href="{home}#bar">{u['nav_bar']}</a>
       <a href="{home}#features">{u['nav_features']}</a>
       <a href="{home}cocktails/">{u['all_recipes']}</a>
+      <a href="{home}{GDIR[lang]}/"{cur('guides')}>{u['nav_guides']}</a>
       <a href="{home}#faq">{u['nav_faq']}</a>
       <a href="{home}{PAGES['support'][lang]}/"{cur('support')}>{u['nav_support']}</a>
       <a href="{home}{PAGES['privacy'][lang]}/"{cur('privacy')}>{u['nav_privacy']}</a>
@@ -295,10 +362,126 @@ def crumbs(items):
     return {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': i, 'name': n, 'item': SITE + p} for i, (n, p) in enumerate(items, 1)]}
 
+CHECK = '--check' in sys.argv  # validate data and render everything, but write nothing
 def write(rel, text):
+    if CHECK: return
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text)
+
+def faq_html(items):
+    return '<div class="faq">\n' + '\n'.join(
+        f'<details><summary><h3 class="poster">{q}</h3><span class="plus" aria-hidden="true">+</span></summary><p class="body">{a}</p></details>'
+        for q, a in items) + '\n</div>'
+
+def faq_ld(items, path, lang):
+    strip = lambda s: re.sub(r'<[^>]+>', '', s)
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'url': SITE + path, 'inLanguage': lang, 'mainEntity': [
+        {'@type': 'Question', 'name': strip(q), 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in items]}
+
+# The bottles to buy first: greedy, each step adds the bottle that unlocks the most recipes.
+# Fresh juices, syrups, sodas, herbs, eggs and the like are assumed to be in the kitchen.
+BOTTLES = {'gin', 'vodka', 'rhumBlanc', 'rhumAmbre', 'cachaca', 'tequila', 'mezcal', 'bourbon', 'rye', 'scotch', 'cognac', 'pisco',
+           'absinthe', 'tripleSec', 'campari', 'aperol', 'liqueurCafe', 'amaretto', 'chartreuse', 'marasquin', 'violette', 'cassis',
+           'sureau', 'amaro', 'vermouthRouge', 'vermouthSec', 'champagne', 'angostura', 'orangeBitters', 'peychaud'}
+SAME_BOTTLE = {'prosecco': 'champagne'}  # any dry sparkling wine does for both
+def bar_ranking(steps=12):
+    need = {r['id']: {SAME_BOTTLE.get(i['id'], i['id']) for i in r['ingredients'] if not i.get('optional')} & BOTTLES for r in recipes}
+    have, ready, out = set(), {i for i, n in need.items() if not n}, []
+    start = sorted(ready, key=lambda i: [r['id'] for r in recipes].index(i))
+    for _ in range(steps):
+        def gain(b): return [i for i, n in need.items() if i not in ready and n <= have | {b}]
+        uses = lambda b: sum(b in n for n in need.values())
+        b = max(sorted(BOTTLES - have), key=lambda b: (len(gain(b)), uses(b)))
+        new = gain(b)
+        have.add(b); ready |= set(new)
+        out.append((b, len(ready), new))
+    return start, out
+BAR = bar_ranking()
+
+def table(head, rows, cls=''):
+    th = ''.join(f'<th scope="col">{h}</th>' for h in head)
+    tr = ''.join('<tr>' + ''.join(f'<th scope="row">{c}</th>' if j == 0 else f'<td>{c}</td>' for j, c in enumerate(row)) + '</tr>' for row in rows)
+    return f'<div class="tbl{(" " + cls) if cls else ""}"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
+
+def fill(text, lang, home, where):
+    """Expand {{…}} in collection and guide bodies:
+    {{recipe:id}} link · {{collection:key}} link · {{guide:key}} link · {{tiles:id,id}} recipe tiles
+    {{tiles_ing:ingredient}} {{tiles_glass:glass}} {{tiles_method:method}} tiles of every recipe that matches
+    {{compare:id,id}} side-by-side table · {{oz_table}} oz → ml table · {{bar_ranking}} the bottles to buy first"""
+    u, d, L = UI[lang], DATA[lang], DATA[lang]['labels']
+    link = lambda i: f'<a href="{home}cocktails/{i}/">{e(BYID[lang][i]["name"])}</a>'
+    tiles = lambda cs: '<div class="lib">' + ''.join(tile(c, lang, home) for c in cs) + '</div>'
+    def ids(arg):
+        xs = arg.split(',')
+        if set(xs) - IDS: raise SystemExit(f'{where}: unknown recipe in {arg}')
+        return xs
+    def compare(arg):
+        cs = [BYID[lang][i] for i in ids(arg)]
+        order = list(dict.fromkeys(m['id'] for c in cs for m in c['ingredients']))
+        def cell(c, i):
+            m = next((m for m in c['ingredients'] if m['id'] == i), None)
+            if not m: return '—'
+            q = e(qty(m, lang)) + (f' <span class="muted">({e(qty(m, lang, unit="oz"))})</span>' if 'ml' in m else '')
+            return q + (f' <span class="muted">{u["optional"]}</span>' if m.get('optional') else '')
+        rows = [[e(d['ingredients'][i])] + [cell(c, i) for c in cs] for i in order]
+        rows += [[u[k]] + [e(L[f][c[f]]) for c in cs] for k, f in (('th_glass', 'glass'), ('method', 'method'), ('strength', 'strength'), ('difficulty', 'difficulty'))]
+        return table([u['th_drink']] + [link(c['id']) for c in cs], rows, 'compare')
+    def oz_table(_):
+        rows = [[f'{fraction(oz, lang)} oz', f'{decimal(oz * 30, lang)} ml', f'{decimal(round(oz * 29.5735, 1), lang)} ml']
+                for oz in (.25, .5, .75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3, 4, 5, 6)]
+        return table([u['th_oz'], u['th_ml'], u['th_ml_exact']], rows)
+    def bar(_):
+        start, steps = BAR
+        rows = [['0', e(u['bar_start']), str(len(start)), ', '.join(link(i) for i in start)]]
+        short = lambda b: re.sub(r'\s*\(.*\)$', '', d['ingredients'][b])
+        rows += [[str(n), f'<strong>{e(short(b))}</strong>', str(total), ', '.join(link(i) for i in new) or '—']
+                 for n, (b, total, new) in enumerate(steps, 1)]
+        return table([u['th_rank'], u['th_bottle'], u['th_total'], u['th_new']], rows, 'bar')
+    def where_(field):
+        def f(arg):
+            cs = [c for c in C[lang] if (arg in {m['id'] for m in c['ingredients']} if field == 'ingredients' else c[field] == arg)]
+            if not cs: raise SystemExit(f'{where}: no recipe with {field} {arg}')
+            return tiles(cs)
+        return f
+    def coll(k):
+        if k not in COLL: raise SystemExit(f'{where}: unknown collection {k}')
+        return f'<a href="{home}cocktails/{COLL[k]["slug"][lang]}/">{e(COLL[k][lang]["nav"])}</a>'
+    def guide(k):
+        if k not in GUIDE: raise SystemExit(f'{where}: unknown guide {k}')
+        return f'<a href="{home}{GDIR[lang]}/{GUIDE[k]["slug"][lang]}/">{e(GUIDE[k][lang]["nav"])}</a>'
+    fns = {'recipe': lambda a: link(ids(a)[0]), 'collection': coll, 'guide': guide, 'tiles': lambda a: tiles([BYID[lang][i] for i in ids(a)]),
+           'tiles_ing': where_('ingredients'), 'tiles_glass': where_('glass'), 'tiles_method': where_('method'),
+           'compare': compare, 'oz_table': oz_table, 'bar_ranking': bar}
+    def sub(m):
+        name, _, arg = m[1].partition(':')
+        if name not in fns: raise SystemExit(f'{where}: unknown placeholder {{{{{m[1]}}}}}')
+        return fns[name](arg)
+    return re.sub(r'\{\{([\w]+(?::[^}]*)?)\}\}', sub, text)
+
+def chips(items):
+    """[(label, href)] → a row of link chips."""
+    return ''.join(f'<a class="chip" href="{h}">{e(t)}</a>' for t, h in items)
+
+def explore(lang, home, skip=None):
+    """Every collection and guide, grouped: the 'more ways in' block at the end of lists and articles."""
+    u = UI[lang]
+    rows = [(u[f'grp_{g}'], [(x[lang]['nav'], f'{home}cocktails/{x["slug"][lang]}/') for x in COLLS if x['group'] == g and x['key'] != skip]) for g in GROUPS]
+    rows += [(u[f'grp_{g}'], [(x[lang]['nav'], f'{home}{GDIR[lang]}/{x["slug"][lang]}/') for x in GUIDES if x['group'] == g and x['key'] != skip]) for g in GUIDE_GROUPS]
+    return ''.join(f'<div class="chip-group"><p class="kicker">{t}</p><div class="chips">{chips(items)}</div></div>' for t, items in rows if items)
+
+def app_box(lang):
+    u = UI[lang]
+    return f'''  <section class="col pad" aria-labelledby="app-h">
+    <div class="r-app">
+      <div>
+        <h2 class="poster" id="app-h">{u["app_h2"]}</h2>
+        <p class="body">{u["app_body"]}</p>
+      </div>
+      {store_button(u["download_short"])}
+    </div>
+  </section>
+'''
 
 BY_BASE = {lang: {} for lang in LANGS}
 for lang in LANGS:
@@ -374,7 +557,13 @@ for lang in LANGS:
                                  for m in c['ingredients']],
             'recipeInstructions': [{'@type': 'HowToStep', 'position': j, 'text': s} for j, s in enumerate(c['steps'], 1)],
         }
-        bc = crumbs([(u['home'], f'/{P}'), (u['nav_recipes'], f'/{P}cocktails/'), (c['name'], path)])
+        bcoll = BASE_COLL.get(c['base'])
+        bc = crumbs([(u['home'], f'/{P}'), (u['nav_recipes'], f'/{P}cocktails/')]
+                    + ([(bcoll[lang]['nav'], coll_path(bcoll, lang))] if bcoll else []) + [(c['name'], path)])
+        links = chips([(x[lang]['nav'], f'{home}cocktails/{x["slug"][lang]}/') for x in IN_COLLS[c['id']]]
+                      + [(x[lang]['nav'], f'{home}{GDIR[lang]}/{x["slug"][lang]}/') for x in IN_GUIDES[c['id']]])
+        links = f'<nav class="c-links" aria-label="{u["in_recipe"]}"><p class="kicker">{u["in_recipe"]}</p><div class="chips">{links}</div></nav>' if links else ''
+        more_link = (f'{home}cocktails/{bcoll["slug"][lang]}/', u['coll_all'].format(name=bcoll[lang]['nav'])) if bcoll else (f'{home}cocktails/', u['all_n'].format(n=N))
 
         facts = ''.join(f'<div class="fact"><p class="kicker">{k}</p><p class="poster">{e(v)}</p></div>' for k, v in [
             (u['strength'], L['strength'][c['strength']]), (u['difficulty'], L['difficulty'][c['difficulty']]), (u['method'], L['method'][c['method']])])
@@ -410,6 +599,7 @@ for lang in LANGS:
     </header>
     <p class="r-answer">{e(s1)} {e(s2)}</p>
     <p class="r-desc">{e(c["description"])}</p>
+    {links}
   </div>
 
   <div class="col pad r-grid">
@@ -447,7 +637,7 @@ for lang in LANGS:
   </section>
 
   <section class="col r-more" aria-labelledby="more-h">
-    <div class="pad r-more-head"><h2 class="kicker" id="more-h">{e(more_title)}</h2><a class="kicker" href="{home}cocktails/">{u["all_n"].format(n=N)}</a></div>
+    <div class="pad r-more-head"><h2 class="kicker" id="more-h">{e(more_title)}</h2><a class="kicker" href="{more_link[0]}">{e(more_link[1])}</a></div>
     <div class="lib">{"".join(tile(x, lang, home) for x in same[:6])}</div>
   </section>
 
@@ -467,7 +657,7 @@ for lang in LANGS:
     order = [k for k in L['base'] if k in BY_BASE[lang]]
     groups = ''.join(f'''
   <section class="col r-group" id="{k}" aria-labelledby="g-{k}">
-    <div class="pad r-more-head"><h2 class="kicker" id="g-{k}">{e(L["base"][k])}</h2><span class="kicker">{len(BY_BASE[lang][k])}</span></div>
+    <div class="pad r-more-head"><h2 class="kicker" id="g-{k}">{e(L["base"][k])}</h2>{f'<a class="kicker" href="{home}cocktails/{BASE_COLL[k]["slug"][lang]}/">{e(u["coll_all"].format(name=BASE_COLL[k][lang]["nav"]))}</a>' if k in BASE_COLL else f'<span class="kicker">{len(BY_BASE[lang][k])}</span>'}</div>
     <div class="lib">{"".join(tile(c, lang, home) for c in BY_BASE[lang][k])}</div>
   </section>''' for k in order)
     jump = ''.join(f'<a class="chip" href="#{k}">{e(L["base"][k])}</a>' for k in order)
@@ -485,9 +675,111 @@ for lang in LANGS:
     <nav class="lib-filters jump" aria-label="{u["jump_label"]}">{jump}</nav>
   </section>
   {groups}
+  <section class="col pad c-explore" aria-labelledby="explore-h">
+    <h2 class="poster c-h2" id="explore-h">{u["explore_h2"]}</h2>
+    {explore(lang, home)}
+  </section>
 </main>
 ''' + foot(lang, up, ('site.js', 'recipe.js')))
     if lang == 'en': sitemap.insert(1, alt)
+
+    # ---------- collections: /cocktails/<slug>/ ----------
+    for x in COLLS:
+        alt = {l: coll_path(x, l) for l in LANGS}
+        t, path = x[lang], alt[lang]
+        up = up_for(path)
+        home = up + P
+        cs = [BYID[lang][i] for i in x['members']]
+        faq = t.get('faq', [])
+        where = f'collection {x["key"]} ({lang})'
+        item_list = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['h1'].rstrip('.'), 'description': t['desc'], 'url': SITE + path,
+                     'inLanguage': lang, 'isPartOf': {'@id': f'{SITE}/#website'}, 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(cs), 'itemListElement': [
+                         {'@type': 'ListItem', 'position': j, 'url': f'{SITE}/{P}cocktails/{c["id"]}/', 'name': c['name']} for j, c in enumerate(cs, 1)]}}
+        ld = [item_list, crumbs([(u['home'], f'/{P}'), (u['nav_recipes'], f'/{P}cocktails/'), (t['nav'], path)])] + ([faq_ld(faq, path, lang)] if faq else [])
+        image = f'{SITE}/assets/og/{lang}/c-{x["key"]}.jpg' if (ROOT / f'assets/og/{lang}/c-{x["key"]}.jpg').exists() else f'{SITE}/assets/og/{lang}/cocktails.jpg'
+        write(f'{P}cocktails/{x["slug"][lang]}/index.html', head(lang, t['title'], t['desc'], path, alt, ld, image=image) + f'''
+<main id="top">
+  <section class="col pad r-hero">
+    <a class="chip" href="{home}cocktails/">{u["back"]}</a>
+    <p class="kicker">{u["coll_kicker"].format(n=len(cs))}</p>
+    <h1 class="poster r-title c-title">{e(t["h1"])}</h1>
+    <p class="lead c-lead">{t["lead"]}</p>
+  </section>
+  <section class="col" aria-label="{e(t["nav"])}">
+    <div class="lib">{"".join(tile(c, lang, home, 'h2') for c in cs)}</div>
+  </section>
+  <article class="col pad doc c-doc">
+{fill(t["body"], lang, home, where)}
+{f'<h2>{u["faq_h2"]}</h2>' + faq_html(faq) if faq else ''}
+  </article>
+{app_box(lang)}  <section class="col pad c-explore" aria-labelledby="explore-h">
+    <h2 class="poster c-h2" id="explore-h">{u["related"]}</h2>
+    {explore(lang, home, skip=x["key"])}
+  </section>
+</main>
+''' + foot(lang, up))
+        if lang == 'en': sitemap.append(alt)
+
+    # ---------- guides: /guides/<slug>/ ----------
+    for x in GUIDES:
+        t, alt = x[lang], {l: guide_path(x, l) for l in LANGS}
+        path = alt[lang]
+        up = up_for(path)
+        home = up + P
+        faq = t.get('faq', [])
+        where = f'guide {x["key"]} ({lang})'
+        hub = f'/{P}{GDIR[lang]}/'
+        article = {'@context': 'https://schema.org', '@type': 'Article', 'headline': t['h1'].rstrip('.'), 'description': t['desc'], 'url': SITE + path,
+                   'inLanguage': lang, 'datePublished': x.get('published', TODAY), 'dateModified': x.get('modified', x.get('published', TODAY)),
+                   'author': ORG, 'publisher': ORG, 'isPartOf': {'@id': f'{SITE}/#website'},
+                   'image': f'{SITE}/assets/og/{lang}/g-{x["key"]}.jpg' if (ROOT / f'assets/og/{lang}/g-{x["key"]}.jpg').exists() else f'{SITE}/assets/og/{lang}/home.jpg'}
+        ld = [article, crumbs([(u['home'], f'/{P}'), (u['nav_guides'], hub), (t['nav'], path)])] + ([faq_ld(faq, path, lang)] if faq else [])
+        kicker = u['compare_kicker'] if x['group'] == 'compare' else u['guide_kicker']
+        write(f'{P}{GDIR[lang]}/{x["slug"][lang]}/index.html', head(lang, t['title'], t['desc'], path, alt, ld, image=article['image']) + f'''
+<main id="top">
+  <section class="col pad r-hero">
+    <a class="chip" href="{home}{GDIR[lang]}/">← {u["nav_guides"]}</a>
+    <p class="kicker">{kicker}</p>
+    <h1 class="poster r-title c-title">{e(t["h1"])}</h1>
+  </section>
+  <article class="col pad doc">
+<p class="lede">{t["lead"]}</p>
+{fill(t["body"], lang, home, where)}
+{f'<h2>{u["faq_h2"]}</h2>' + faq_html(faq) if faq else ''}
+  </article>
+{app_box(lang)}  <section class="col pad c-explore" aria-labelledby="explore-h">
+    <h2 class="poster c-h2" id="explore-h">{u["related"]}</h2>
+    {explore(lang, home, skip=x["key"])}
+  </section>
+</main>
+''' + foot(lang, up, current=None))
+        if lang == 'en': sitemap.append(alt)
+
+    # ---------- guides hub: /guides/ ----------
+    alt = {l: f'/{PREFIX[l]}{GDIR[l]}/' for l in LANGS}
+    path = alt[lang]
+    up = up_for(path)
+    home = up + P
+    cards = lambda g: ''.join(f'<li><a href="{home}{GDIR[lang]}/{x["slug"][lang]}/"><span class="poster">{e(x[lang]["nav"])}</span><span class="body">{x[lang]["lead"]}</span></a></li>'
+                              for x in GUIDES if x['group'] == g)
+    hub_list = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': u['guides_title'], 'url': SITE + path, 'inLanguage': lang,
+                'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(GUIDES), 'itemListElement': [
+                    {'@type': 'ListItem', 'position': j, 'url': SITE + guide_path(x, lang), 'name': x[lang]['nav']} for j, x in enumerate(GUIDES, 1)]}}
+    write(f'{P}{GDIR[lang]}/index.html', head(lang, u['guides_title'], u['guides_desc'], path, alt, [hub_list, crumbs([(u['home'], f'/{P}'), (u['nav_guides'], path)])]) + f'''
+<main id="top">
+  <section class="col pad r-hero">
+    <p class="kicker">{u["guide_kicker"]} · {len(GUIDES)}</p>
+    <h1 class="poster r-title list-title">{u["guides_h1"]}</h1>
+    <p class="lead c-lead">{u["guides_lead"]}</p>
+  </section>
+  {"".join(f'<section class="col pad g-group" aria-labelledby="gg-{g}"><h2 class="kicker" id="gg-{g}">{u[f"grp_{g}"]}</h2><ul class="g-list">{cards(g)}</ul></section>' for g in GUIDE_GROUPS if any(x['group'] == g for x in GUIDES))}
+  <section class="col pad c-explore" aria-labelledby="explore-h">
+    <h2 class="poster c-h2" id="explore-h">{u["explore_h2"]}</h2>
+    {explore(lang, home)}
+  </section>
+</main>
+''' + foot(lang, up, current='guides'))
+    if lang == 'en': sitemap.append(alt)
 
     # ---------- privacy policy and support ----------
     for page, slugs in PAGES.items():
@@ -542,10 +834,12 @@ lines = ['# Dernier Verre', '', f'> {en["home_desc"]}', '',
          f'and contains {N} cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. '
          'Tick the ingredients you own and the app shows what you can make.', '',
          '## Pages', f'- [Home]({SITE}/): what the app does, FAQ',
-         f'- [All {N} cocktail recipes]({SITE}/cocktails/)', f'- [Support]({SITE}/support/): contact and help with the app',
+         f'- [All {N} cocktail recipes]({SITE}/cocktails/)', f'- [Cocktail guides]({SITE}/guides/)', f'- [Support]({SITE}/support/): contact and help with the app',
          f'- [Privacy policy]({SITE}/privacy/): no account, no network, your bar stays on your iPhone',
          f'- [Version française]({SITE}/fr/)', f'- [Versión en español]({SITE}/es/)', '',
-         '## FAQ'] + [f'- **{q}** {a}' for q, a in en['faq']] + ['', '## Recipes'] + [
+         '## FAQ'] + [f'- **{q}** {a}' for q, a in en['faq']] + ['', '## Collections'] + [
+         f'- [{x["en"]["nav"]}]({SITE}{coll_path(x, "en")}): {x["en"]["desc"]}' for x in COLLS] + ['', '## Guides'] + [
+         f'- [{x["en"]["nav"]}]({SITE}{guide_path(x, "en")}): {x["en"]["desc"]}' for x in GUIDES] + ['', '## Recipes'] + [
          f'- [{c["name"]}]({SITE}/cocktails/{c["id"]}/): {" ".join(summary(c, "en"))}' for c in C['en']] + ['']
 write('llms.txt', '\n'.join(lines))
 
@@ -560,4 +854,4 @@ write('site.webmanifest', json.dumps({
 write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
 write('CNAME', 'dernierverre.app\n')
 write('.nojekyll', '')
-print(f'Built {N} recipes × {len(LANGS)} languages, home, recipe lists, privacy, support, 404, sitemap ({len(sitemap) * len(LANGS)} URLs), llms.txt.')
+print(f'Built {N} recipes, {len(COLLS)} collections, {len(GUIDES)} guides × {len(LANGS)} languages, home, recipe lists, privacy, support, 404, sitemap ({len(sitemap) * len(LANGS)} URLs), llms.txt.')

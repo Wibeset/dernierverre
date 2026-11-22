@@ -1,0 +1,48 @@
+{
+ "order": 1,
+ "group": "practical",
+ "published": "2026-11-21",
+ "slug": {"en": "oz-to-ml", "fr": "conversion-oz-ml", "es": "conversion-oz-ml"},
+ "en": {
+  "title": "Oz to ml for cocktails: conversion chart — Dernier Verre",
+  "desc": "1 oz = 30 ml behind the bar (29.57 ml exactly). A cocktail conversion chart from ¼ oz to 6 oz, plus dashes, teaspoons and jiggers.",
+  "nav": "Oz to ml",
+  "h1": "Oz to ml.",
+  "lead": "Behind the bar, 1 oz is 30 ml. Strictly, a US fluid ounce is 29.57 ml, but every bartender rounds — and so does this site.",
+  "body": "<h2>The short answer</h2>\n<p><strong>1 oz = 30 ml.</strong> ½ oz = 15 ml, ¾ oz = 22.5 ml, 1½ oz = 45 ml, 2 oz = 60 ml. The exact figure is 29.57 ml for a US fluid ounce (28.41 ml for an imperial one), but in a cocktail the difference is under 2%: less than what one more second of shaking adds in melted ice.</p>\n<p>What matters is the ratio. A {{recipe:negroni}} is equal parts gin, Campari and sweet vermouth: 30 ml each, or 1 oz each. As long as you measure everything with the same jigger, the drink comes out balanced.</p>\n<h2>Conversion chart</h2>\n{{oz_table}}\n<h2>Small measures</h2>\n<ul>\n<li><strong>A dash</strong> of bitters is about 1 ml — one quick shake of the bottle. Two dashes go into an {{recipe:old-fashioned}}.</li>\n<li><strong>A teaspoon</strong> is 5 ml; a bar spoon holds about the same.</li>\n<li><strong>A tablespoon</strong> is 15 ml, or ½ oz.</li>\n<li><strong>A shot</strong> has no fixed size: about 1½ oz (44 ml) in the US, 1 oz (30 ml) in Canada, 25 or 35 ml in the UK.</li>\n</ul>\n<h2>The jigger</h2>\n<p>A double-sided jigger is the easiest way to measure. The most common has 1 oz on one side and 2 oz on the other, often with lines inside for ½ and ¾ oz. Metric jiggers usually read 25/50 ml or 30/45 ml. Fill to the brim, pour, and don’t eyeball the citrus: a few extra millilitres of lime juice tip a {{recipe:daiquiri}} from bright to sour.</p>\n<h2>Scaling up</h2>\n<p>Every recipe on this site switches between ml and oz and scales from one glass to twelve. For a batch, multiply every ingredient by the number of glasses, but add carbonated toppers like tonic or sparkling wine glass by glass, not to the pitcher.</p>",
+  "faq": [
+   ["How many ml is 1 oz in a cocktail?", "30 ml. A US fluid ounce is exactly 29.57 ml, but cocktail recipes round to 30 ml, which keeps the proportions identical."],
+   ["How many ml is 1.5 oz?", "45 ml, the standard pour of spirit in many classic cocktails (44.4 ml exactly)."],
+   ["How many oz is 50 ml?", "About 1⅔ oz. Many metric recipes use 50 ml of base spirit, which is a little more than 1½ oz."],
+   ["How much is a dash?", "About 1 ml, or one quick shake of a bitters bottle with a dasher top."]
+  ]
+ },
+ "fr": {
+  "title": "Conversion oz en ml pour cocktails : tableau — Dernier Verre",
+  "desc": "1 oz = 30 ml au bar (29,57 ml exactement). Tableau de conversion oz-ml pour cocktails, de ¼ oz à 6 oz, plus traits, cuillères et jiggers.",
+  "nav": "Conversion oz-ml",
+  "h1": "Oz en ml.",
+  "lead": "Derrière le bar, 1 oz égale 30 ml. En toute rigueur, une once liquide américaine fait 29,57 ml, mais tous les barmans arrondissent — ce site aussi.",
+  "body": "<h2>La réponse courte</h2>\n<p><strong>1 oz = 30 ml.</strong> ½ oz = 15 ml, ¾ oz = 22,5 ml, 1 ½ oz = 45 ml, 2 oz = 60 ml. La valeur exacte est de 29,57 ml pour l’once américaine (28,41 ml pour l’once impériale), mais dans un cocktail, l’écart est de moins de 2 % : moins que ce qu’ajoute une seconde de plus au shaker en glace fondue.</p>\n<p>Ce qui compte, c’est la proportion. Un {{recipe:negroni}}, c’est du gin, du Campari et du vermouth rouge à parts égales : 30 ml de chaque, ou 1 oz de chaque. Tant que vous mesurez tout avec le même jigger, le cocktail reste équilibré.</p>\n<h2>Tableau de conversion</h2>\n{{oz_table}}\n<h2>Les petites mesures</h2>\n<ul>\n<li><strong>Un trait</strong> de bitters fait environ 1 ml : un coup sec de la bouteille. Il en faut deux dans un {{recipe:old-fashioned}}.</li>\n<li><strong>Une cuillère à thé</strong> fait 5 ml; une cuillère de bar contient à peu près la même chose.</li>\n<li><strong>Une cuillère à soupe</strong> fait 15 ml, soit ½ oz.</li>\n<li><strong>Un shooter</strong> n’a pas de taille fixe : 1 oz (30 ml) au Canada, environ 1 ½ oz (44 ml) aux États-Unis, 25 ou 35 ml au Royaume-Uni.</li>\n</ul>\n<h2>Le jigger</h2>\n<p>Le jigger à deux côtés est la façon la plus simple de doser. Le plus courant a 1 oz d’un côté et 2 oz de l’autre, souvent avec des lignes intérieures pour ½ et ¾ oz. Les jiggers métriques indiquent plutôt 25/50 ml ou 30/45 ml. Remplissez à ras bord, versez, et ne dosez pas les agrumes à l’œil : quelques millilitres de jus de lime en trop font passer un {{recipe:daiquiri}} de vif à acide.</p>\n<h2>Pour plusieurs verres</h2>\n<p>Chaque recette de ce site passe des ml aux oz et s’ajuste de un à douze verres. Pour un pichet, multipliez chaque ingrédient par le nombre de verres, mais ajoutez le tonic, l’eau gazeuse ou le mousseux verre par verre, pas dans le pichet.</p>",
+  "faq": [
+   ["Combien de ml dans 1 oz pour un cocktail?", "30 ml. Une once liquide américaine fait exactement 29,57 ml, mais les recettes de cocktails arrondissent à 30 ml, ce qui garde les proportions identiques."],
+   ["Combien de ml dans 1 ½ oz?", "45 ml, la dose d’alcool de base de bien des cocktails classiques (44,4 ml exactement)."],
+   ["Combien d’oz dans 50 ml?", "Environ 1 ⅔ oz. Beaucoup de recettes métriques utilisent 50 ml d’alcool de base, un peu plus que 1 ½ oz."],
+   ["Combien fait un trait de bitters?", "Environ 1 ml, soit un coup sec d’une bouteille de bitters munie de son bouchon doseur."]
+  ]
+ },
+ "es": {
+  "title": "Conversión de oz a ml para cócteles: tabla — Dernier Verre",
+  "desc": "1 oz = 30 ml en la barra (29,57 ml exactos). Tabla de conversión de oz a ml para cócteles, de ¼ oz a 6 oz, más golpes, cucharaditas y jiggers.",
+  "nav": "Conversión oz-ml",
+  "h1": "Oz a ml.",
+  "lead": "En la barra, 1 oz son 30 ml. En rigor, una onza líquida estadounidense mide 29,57 ml, pero todos los bartenders redondean, y esta web también.",
+  "body": "<h2>La respuesta corta</h2>\n<p><strong>1 oz = 30 ml.</strong> ½ oz = 15 ml, ¾ oz = 22,5 ml, 1 ½ oz = 45 ml, 2 oz = 60 ml. El valor exacto es 29,57 ml para la onza estadounidense (28,41 ml para la imperial), pero en un cóctel la diferencia es inferior al 2 %: menos de lo que añade un segundo más de coctelera en hielo derretido.</p>\n<p>Lo que importa es la proporción. Un {{recipe:negroni}} lleva ginebra, Campari y vermut rojo a partes iguales: 30 ml de cada uno, o 1 oz de cada uno. Mientras midas todo con el mismo jigger, el cóctel sale equilibrado.</p>\n<h2>Tabla de conversión</h2>\n{{oz_table}}\n<h2>Medidas pequeñas</h2>\n<ul>\n<li><strong>Un golpe</strong> de bitter son unos 1 ml: una sacudida rápida de la botella. Un {{recipe:old-fashioned}} lleva dos.</li>\n<li><strong>Una cucharadita</strong> son 5 ml; una cuchara de bar contiene más o menos lo mismo.</li>\n<li><strong>Una cucharada</strong> son 15 ml, o ½ oz.</li>\n<li><strong>Un chupito</strong> no tiene tamaño fijo: unos 1 ½ oz (44 ml) en Estados Unidos, 1 oz (30 ml) en Canadá, 25 o 35 ml en el Reino Unido.</li>\n</ul>\n<h2>El jigger</h2>\n<p>El jigger doble es la forma más sencilla de medir. El más habitual tiene 1 oz por un lado y 2 oz por el otro, a menudo con marcas interiores de ½ y ¾ oz. Los jiggers métricos suelen marcar 25/50 ml o 30/45 ml. Llénalo hasta el borde, vierte, y no midas los cítricos a ojo: unos mililitros de más de zumo de lima convierten un {{recipe:daiquiri}} de vivo a ácido.</p>\n<h2>Para varios vasos</h2>\n<p>Todas las recetas de esta web cambian entre ml y oz y se ajustan de uno a doce vasos. Para una jarra, multiplica cada ingrediente por el número de vasos, pero añade la tónica, el agua con gas o el espumoso vaso a vaso, no en la jarra.</p>",
+  "faq": [
+   ["¿Cuántos ml tiene 1 oz en un cóctel?", "30 ml. Una onza líquida estadounidense mide exactamente 29,57 ml, pero las recetas de cócteles redondean a 30 ml, y las proporciones no cambian."],
+   ["¿Cuántos ml son 1,5 oz?", "45 ml, la medida de destilado base de muchos cócteles clásicos (44,4 ml exactos)."],
+   ["¿Cuántas oz son 50 ml?", "Algo más de 1 ⅔ oz. Muchas recetas métricas usan 50 ml de destilado base, un poco más que 1 ½ oz."],
+   ["¿Cuánto es un golpe de bitter?", "Alrededor de 1 ml: una sacudida rápida de una botella de bitter con su tapón dosificador."]
+  ]
+ }
+}

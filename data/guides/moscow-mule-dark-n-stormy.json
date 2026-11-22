@@ -1,0 +1,92 @@
+{
+ "order": 13,
+ "group": "compare",
+ "published": "2026-11-21",
+ "recipes": [
+  "moscow-mule",
+  "dark-n-stormy"
+ ],
+ "slug": {
+  "en": "moscow-mule-vs-dark-n-stormy",
+  "fr": "moscow-mule-vs-dark-n-stormy",
+  "es": "moscow-mule-vs-dark-n-stormy"
+ },
+ "en": {
+  "title": "Moscow mule vs Dark 'n' Stormy: the difference — Dernier Verre",
+  "desc": "Moscow mule or Dark 'n' Stormy? Both are ginger beer and lime; one uses vodka in a copper mug, the other dark rum floated on top. Side by side.",
+  "nav": "Moscow mule vs Dark 'n' Stormy",
+  "h1": "Mule vs Dark 'n' Stormy.",
+  "lead": "Both are ginger beer and lime over ice; the spirit makes the difference. The Moscow mule uses vodka, which lets the ginger and lime lead, and is traditionally served in a copper mug. The Dark 'n' Stormy uses dark or amber rum, floated on top so it looks like a storm cloud, and tastes richer, with molasses and spice.",
+  "body": "<h2>Side by side</h2>\n{{compare:moscow-mule,dark-n-stormy}}\n<h2>How they taste</h2>\n<p>The {{recipe:moscow-mule}} is crisp and clean: 50 ml of vodka, 15 ml of lime juice and 120 ml of ginger beer. Vodka adds alcohol but almost no flavour, so what you taste is the bite of the ginger and the sharpness of the lime. It is as good as the ginger beer you choose.</p>\n<p>The {{recipe:dark-n-stormy}} is deeper and sweeter: 60 ml of amber rum, 100 ml of ginger beer and 10 ml of lime juice. The rum brings brown sugar, vanilla and spice that echo the ginger. It has a little more rum than the mule has vodka, and a little less mixer, so it drinks a touch stronger.</p>\n<h2>How they are made</h2>\n<p>Neither needs a shaker. For the mule, fill the copper mug with ice, pour in the vodka and lime, then top with ginger beer; garnish with a lime wedge and mint. The copper keeps the drink cold to the touch, but a highball glass works just as well. For the Dark 'n' Stormy, fill a highball glass with ice and ginger beer, add the lime, then pour the rum slowly over the back of a spoon so it floats on top. Stir before drinking, or don't, and let it change sip by sip.</p>\n<h2>Ginger beer, not ginger ale</h2>\n<p>Both drinks need ginger beer, which is spicier and less sweet than ginger ale. With ginger ale, they turn soft and sugary. For an alcohol-free version with the same bite, try the {{recipe:ginger-mule-zero}}.</p>\n<h2>Which one to choose</h2>\n<ul>\n<li><strong>For a crowd, or a hot afternoon:</strong> the Moscow mule, light and refreshing.</li>\n<li><strong>If you like rum, or the evening is cooler:</strong> the Dark 'n' Stormy.</li>\n<li><strong>For a guest who isn't drinking:</strong> the alcohol-free mule.</li>\n</ul>\n<p>More in {{collection:ginger-beer}}.</p>\n<h2>The recipes</h2>\n{{tiles:moscow-mule,dark-n-stormy,ginger-mule-zero}}",
+  "faq": [
+   [
+    "What is the difference between a Moscow mule and a Dark 'n' Stormy?",
+    "The spirit. A Moscow mule is vodka, lime and ginger beer; a Dark 'n' Stormy uses dark or amber rum instead of vodka, floated on top."
+   ],
+   [
+    "Do I need a copper mug for a Moscow mule?",
+    "No. The copper mug is traditional and keeps the drink feeling cold, but a highball glass full of ice works just as well."
+   ],
+   [
+    "Can I use ginger ale instead of ginger beer?",
+    "You can, but the drink will be sweeter and much less spicy. Ginger beer is what gives both cocktails their bite."
+   ],
+   [
+    "Is there an alcohol-free version?",
+    "Yes: ginger beer, lime juice and fresh mint over ice. See the alcohol-free mule recipe."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Moscow mule ou Dark 'n' Stormy : la différence — Dernier Verre",
+  "desc": "Moscow mule ou Dark 'n' Stormy? Les deux misent sur le ginger beer et la lime : vodka en tasse de cuivre, ou rhum ambré flottant sur le dessus.",
+  "nav": "Moscow mule vs Dark 'n' Stormy",
+  "h1": "Mule vs Dark 'n' Stormy.",
+  "lead": "Les deux sont faits de ginger beer et de lime sur glace; c’est l’alcool qui change. Le Moscow mule utilise la vodka, qui laisse toute la place au gingembre et à la lime, et se sert traditionnellement dans une tasse en cuivre. Le Dark 'n' Stormy utilise du rhum ambré ou brun, versé en surface pour imiter un nuage d’orage, et goûte plus riche, avec des notes de mélasse et d’épices.",
+  "body": "<h2>Côte à côte</h2>\n{{compare:moscow-mule,dark-n-stormy}}\n<h2>En bouche</h2>\n<p>Le {{recipe:moscow-mule}} est net et rafraîchissant : 50 ml de vodka, 15 ml de jus de lime et 120 ml de ginger beer. La vodka ajoute de l’alcool mais presque pas de goût; ce qu’on sent, c’est le piquant du gingembre et l’acidité de la lime. Il vaut ce que vaut votre ginger beer.</p>\n<p>Le {{recipe:dark-n-stormy}} est plus profond et plus doux : 60 ml de rhum ambré, 100 ml de ginger beer et 10 ml de jus de lime. Le rhum apporte cassonade, vanille et épices, qui font écho au gingembre. Avec un peu plus de rhum que le mule n’a de vodka, et un peu moins de ginger beer, il est légèrement plus costaud.</p>\n<h2>La préparation</h2>\n<p>Ni l’un ni l’autre ne demande de shaker. Pour le mule, remplissez la tasse en cuivre de glace, versez la vodka et la lime, puis complétez de ginger beer; garnissez d’un quartier de lime et de menthe. Le cuivre garde la tasse froide au toucher, mais un verre highball fait très bien l’affaire. Pour le Dark 'n' Stormy, remplissez un verre highball de glace et de ginger beer, ajoutez la lime, puis versez le rhum lentement sur le dos d’une cuillère pour qu’il flotte. Remuez avant de boire, ou laissez-le évoluer gorgée après gorgée.</p>\n<h2>Du ginger beer, pas du ginger ale</h2>\n<p>Les deux cocktails demandent du ginger beer, plus piquant et moins sucré que le ginger ale. Avec du ginger ale, ils deviennent mous et sucrés. Pour une version sans alcool tout aussi relevée, essayez le {{recipe:ginger-mule-zero}}.</p>\n<h2>Lequel choisir</h2>\n<ul>\n<li><strong>Pour recevoir, ou par un après-midi chaud :</strong> le Moscow mule, léger et rafraîchissant.</li>\n<li><strong>Si vous aimez le rhum, ou quand la soirée fraîchit :</strong> le Dark 'n' Stormy.</li>\n<li><strong>Pour un invité qui ne boit pas :</strong> le mule sans alcool.</li>\n</ul>\n<p>D’autres idées dans {{collection:ginger-beer}}.</p>\n<h2>Les recettes</h2>\n{{tiles:moscow-mule,dark-n-stormy,ginger-mule-zero}}",
+  "faq": [
+   [
+    "Quelle est la différence entre un Moscow mule et un Dark 'n' Stormy?",
+    "L’alcool. Le Moscow mule, c’est de la vodka, de la lime et du ginger beer; le Dark 'n' Stormy remplace la vodka par du rhum ambré, versé en surface."
+   ],
+   [
+    "Faut-il une tasse en cuivre pour un Moscow mule?",
+    "Non. La tasse en cuivre est traditionnelle et donne une sensation de fraîcheur, mais un verre highball rempli de glace fonctionne tout aussi bien."
+   ],
+   [
+    "Peut-on remplacer le ginger beer par du ginger ale?",
+    "Oui, mais le cocktail sera plus sucré et beaucoup moins piquant. C’est le ginger beer qui donne du mordant aux deux recettes."
+   ],
+   [
+    "Existe-t-il une version sans alcool?",
+    "Oui : ginger beer, jus de lime et menthe fraîche sur glace. Voyez la recette du mule sans alcool."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Moscow mule o Dark 'n' Stormy: la diferencia — Dernier Verre",
+  "desc": "¿Moscow mule o Dark 'n' Stormy? Los dos llevan ginger beer y lima: vodka en taza de cobre, o ron añejo flotando encima. Lado a lado.",
+  "nav": "Moscow mule vs Dark 'n' Stormy",
+  "h1": "Mule vs Dark 'n' Stormy.",
+  "lead": "Los dos son ginger beer y lima con hielo; lo que cambia es el destilado. El Moscow mule lleva vodka, que deja todo el protagonismo al jengibre y a la lima, y se sirve tradicionalmente en taza de cobre. El Dark 'n' Stormy lleva ron añejo u oscuro, que se deja flotar encima como una nube de tormenta, y sabe más rico, con notas de melaza y especias.",
+  "body": "<h2>Lado a lado</h2>\n{{compare:moscow-mule,dark-n-stormy}}\n<h2>En boca</h2>\n<p>El {{recipe:moscow-mule}} es limpio y refrescante: 50 ml de vodka, 15 ml de zumo de lima y 120 ml de ginger beer. El vodka aporta alcohol pero casi nada de sabor, así que lo que notas es el picante del jengibre y la acidez de la lima. Será tan bueno como tu ginger beer.</p>\n<p>El {{recipe:dark-n-stormy}} es más profundo y dulce: 60 ml de ron añejo, 100 ml de ginger beer y 10 ml de zumo de lima. El ron aporta azúcar moreno, vainilla y especias que hacen eco al jengibre. Lleva algo más de ron que vodka el mule, y algo menos de ginger beer, así que resulta un poco más intenso.</p>\n<h2>Cómo se preparan</h2>\n<p>Ninguno necesita coctelera. Para el mule, llena la taza de cobre de hielo, añade el vodka y la lima y completa con ginger beer; decora con una cuña de lima y menta. El cobre mantiene la taza fría al tacto, pero un vaso highball funciona igual de bien. Para el Dark 'n' Stormy, llena un vaso highball de hielo y ginger beer, añade la lima y vierte el ron despacio sobre el dorso de una cuchara para que flote. Remueve antes de beber, o déjalo cambiar sorbo a sorbo.</p>\n<h2>Ginger beer, no ginger ale</h2>\n<p>Los dos piden ginger beer, más picante y menos dulce que el ginger ale. Con ginger ale quedan blandos y azucarados. Para una versión sin alcohol con el mismo carácter, prueba el {{recipe:ginger-mule-zero}}.</p>\n<h2>Cuál elegir</h2>\n<ul>\n<li><strong>Para muchos invitados, o una tarde de calor:</strong> el Moscow mule, ligero y refrescante.</li>\n<li><strong>Si te gusta el ron, o la noche refresca:</strong> el Dark 'n' Stormy.</li>\n<li><strong>Para quien no bebe alcohol:</strong> el mule sin alcohol.</li>\n</ul>\n<p>Más ideas en {{collection:ginger-beer}}.</p>\n<h2>Las recetas</h2>\n{{tiles:moscow-mule,dark-n-stormy,ginger-mule-zero}}",
+  "faq": [
+   [
+    "¿Qué diferencia hay entre un Moscow mule y un Dark 'n' Stormy?",
+    "El destilado. El Moscow mule es vodka, lima y ginger beer; el Dark 'n' Stormy cambia el vodka por ron añejo, que flota encima."
+   ],
+   [
+    "¿Hace falta una taza de cobre para el Moscow mule?",
+    "No. La taza de cobre es tradicional y da sensación de frescor, pero un vaso highball lleno de hielo funciona igual de bien."
+   ],
+   [
+    "¿Puedo usar ginger ale en lugar de ginger beer?",
+    "Puedes, pero el cóctel quedará más dulce y mucho menos picante. El ginger beer es lo que da carácter a los dos."
+   ],
+   [
+    "¿Hay versión sin alcohol?",
+    "Sí: ginger beer, zumo de lima y menta fresca con hielo. Mira la receta del mule sin alcohol."
+   ]
+  ]
+ }
+}

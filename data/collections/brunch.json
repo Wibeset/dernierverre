@@ -1,0 +1,45 @@
+{
+ "order": 21,
+ "group": "occasion",
+ "match": {"occasion": ["brunch"]},
+ "slug": {"en": "brunch", "fr": "brunch", "es": "brunch"},
+ "en": {
+  "title": "{n} brunch cocktails: mimosa, Caesar, Bellini and more — Dernier Verre",
+  "desc": "{n} brunch cocktail recipes: the mimosa, the Bellini, the Caesar and the Bloody Mary, light spritzes and alcohol-free drinks, with exact measures.",
+  "nav": "Brunch cocktails",
+  "h1": "Brunch cocktails.",
+  "lead": "Light, bright and easy to pour while the eggs cook: bubbles with fruit, savoury tomato drinks and a few that skip the alcohol. {n} recipes for a late Sunday morning.",
+  "body": "<h2>Bubbles and fruit</h2>\n<p>The {{recipe:mimosa}} is equal parts orange juice and sparkling wine, 75 ml of each, poured into a flute with no ice. The {{recipe:bellini}} works the same way with peach purée and prosecco, one part to two. Pour the juice or purée first, then the bubbles slowly so they don’t foam over, and stir once. The {{recipe:hugo}}, with elderflower liqueur, prosecco, soda water and mint, is lighter still, served in a wine glass full of ice.</p>\n<h2>The savoury side</h2>\n<p>A brunch in Canada isn’t complete without a {{recipe:caesar}}: vodka, Clamato and a little lime juice in a celery salt–rimmed glass, seasoned with Worcestershire and Tabasco. Its cousin the {{recipe:bloody-mary}} uses tomato juice and lemon. Both are built directly in the glass, so you can set out the bottles and let everyone adjust the heat themselves. See {{guide:caesar-bloody-mary}} for the differences.</p>\n<h2>Keep it light</h2>\n<p>Daytime drinking calls for long drinks and smaller pours. The {{recipe:gin-fizz}} and the {{recipe:bees-knees}} bring gin, lemon and some sweetness, and the {{recipe:french-75}} adds bubbles for an occasion. For those who aren’t drinking, the {{recipe:limonade-concombre}} and the {{recipe:virgin-mojito}} look and taste just as festive.</p>",
+  "faq": [
+   ["What is the most popular brunch cocktail?", "The mimosa: orange juice and sparkling wine in equal parts, in a flute. In Canada, the Caesar is just as common on the brunch table."],
+   ["What is the ratio for a mimosa?", "One to one: 75 ml of orange juice and 75 ml of chilled sparkling wine. Pour the juice first, then the bubbles slowly."],
+   ["Can I make brunch cocktails for a crowd?", "Set up the savoury drinks as a bar: Clamato or tomato juice, vodka, lime, Worcestershire and hot sauce, and let everyone build their own. For mimosas and Bellinis, keep the juice in a pitcher and add sparkling wine glass by glass."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails pour le brunch : mimosa, Caesar, Bellini — Dernier Verre",
+  "desc": "{n} recettes de cocktails pour le brunch : mimosa, Bellini, Caesar et Bloody Mary, spritz légers et boissons sans alcool, avec doses exactes.",
+  "nav": "Cocktails de brunch",
+  "h1": "Cocktails de brunch.",
+  "lead": "Légers, vifs et faciles à verser pendant que les œufs cuisent : des bulles et des fruits, des cocktails salés à la tomate et quelques-uns sans alcool. {n} recettes pour un dimanche qui commence tard.",
+  "body": "<h2>Des bulles et des fruits</h2>\n<p>Le {{recipe:mimosa}}, c’est du jus d’orange et du mousseux à parts égales, 75 ml de chaque, dans une flûte sans glace. Le {{recipe:bellini}} suit le même principe avec de la purée de pêche et du prosecco, une part pour deux. Versez d’abord le jus ou la purée, puis les bulles lentement pour éviter que ça déborde, et remuez une seule fois. Le {{recipe:hugo}}, à la liqueur de fleur de sureau, au prosecco, à l’eau gazeuse et à la menthe, est encore plus léger, servi dans un verre à vin rempli de glace.</p>\n<h2>Le côté salé</h2>\n<p>Un brunch au Québec ne serait pas complet sans un {{recipe:caesar}} : vodka, Clamato et un peu de jus de lime dans un verre givré au sel de céleri, relevé de sauce Worcestershire et de Tabasco. Son cousin, le {{recipe:bloody-mary}}, prend du jus de tomate et du citron. Les deux se montent directement dans le verre : sortez les bouteilles et laissez chacun doser le piquant. Le guide {{guide:caesar-bloody-mary}} explique ce qui les distingue.</p>\n<h2>Restez léger</h2>\n<p>En plein jour, on privilégie les longs drinks et les petites doses. Le {{recipe:gin-fizz}} et le {{recipe:bees-knees}} misent sur le gin, le citron et une touche sucrée, et le {{recipe:french-75}} ajoute des bulles pour les grandes occasions. Pour ceux qui ne boivent pas, la {{recipe:limonade-concombre}} et le {{recipe:virgin-mojito}} sont tout aussi festifs.</p>",
+  "faq": [
+   ["Quel est le cocktail de brunch le plus populaire?", "Le mimosa : jus d’orange et mousseux à parts égales, dans une flûte. Au Québec, le Caesar est tout aussi présent sur la table du brunch."],
+   ["Quelles sont les proportions d’un mimosa?", "Moitié-moitié : 75 ml de jus d’orange et 75 ml de mousseux bien froid. Versez le jus d’abord, puis les bulles lentement."],
+   ["Comment servir des cocktails de brunch à un groupe?", "Pour les cocktails salés, montez un bar : Clamato ou jus de tomate, vodka, lime, Worcestershire et sauce piquante, et chacun prépare le sien. Pour les mimosas et les Bellini, gardez le jus en pichet et ajoutez le mousseux verre par verre."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles para el brunch: mimosa, Bellini, Bloody Mary — Dernier Verre",
+  "desc": "{n} recetas de cócteles para el brunch: mimosa, Bellini, Bloody Mary y Caesar, spritz ligeros y bebidas sin alcohol, con medidas exactas.",
+  "nav": "Cócteles de brunch",
+  "h1": "Cócteles de brunch.",
+  "lead": "Ligeros, frescos y fáciles de servir mientras se hacen los huevos: burbujas con fruta, cócteles salados de tomate y algunos sin alcohol. {n} recetas para un domingo sin prisa.",
+  "body": "<h2>Burbujas y fruta</h2>\n<p>La {{recipe:mimosa}} lleva zumo de naranja y espumoso a partes iguales, 75 ml de cada uno, en copa flauta y sin hielo. El {{recipe:bellini}} funciona igual con puré de melocotón y prosecco, una parte por dos. Vierte primero el zumo o el puré, luego las burbujas despacio para que no rebosen, y remueve una sola vez. El {{recipe:hugo}}, con licor de flor de saúco, prosecco, agua con gas y menta, es aún más ligero y se sirve en copa de vino llena de hielo.</p>\n<h2>El lado salado</h2>\n<p>El {{recipe:bloody-mary}} es el clásico de la resaca elegante: vodka, zumo de tomate y limón, con salsa Worcestershire y Tabasco. Su primo canadiense, el {{recipe:caesar}}, cambia el tomate por Clamato y se sirve en un vaso escarchado con sal de apio. Los dos se montan directamente en el vaso, así que puedes sacar las botellas y dejar que cada uno ajuste el picante. La guía {{guide:caesar-bloody-mary}} explica en qué se diferencian.</p>\n<h2>Que sea ligero</h2>\n<p>De día apetecen tragos largos y medidas pequeñas. El {{recipe:gin-fizz}} y el {{recipe:bees-knees}} combinan ginebra, limón y un toque dulce, y el {{recipe:french-75}} añade burbujas para las ocasiones especiales. Para quien no bebe, la {{recipe:limonade-concombre}} y el {{recipe:virgin-mojito}} son igual de festivos.</p>",
+  "faq": [
+   ["¿Cuál es el cóctel de brunch más popular?", "La mimosa: zumo de naranja y espumoso a partes iguales, en copa flauta. El Bloody Mary es la alternativa salada de siempre."],
+   ["¿Qué proporción lleva una mimosa?", "Mitad y mitad: 75 ml de zumo de naranja y 75 ml de espumoso bien frío. Primero el zumo, luego las burbujas despacio."],
+   ["¿Cómo servir cócteles de brunch para un grupo?", "Para los salados, monta una barra con zumo de tomate o Clamato, vodka, lima, Worcestershire y salsa picante, y que cada uno se prepare el suyo. Para mimosas y Bellinis, deja el zumo en una jarra y añade el espumoso copa a copa."]
+  ]
+ }
+}

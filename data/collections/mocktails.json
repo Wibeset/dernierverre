@@ -1,0 +1,45 @@
+{
+ "order": 7,
+ "group": "base",
+ "match": {"base": ["sansAlcool"]},
+ "slug": {"en": "mocktails", "fr": "sans-alcool", "es": "sin-alcohol"},
+ "en": {
+  "title": "{n} mocktails: alcohol-free cocktail recipes — Dernier Verre",
+  "desc": "{n} alcohol-free cocktails with exact measures: virgin mojito, ginger mule, virgin colada, Shirley Temple, cucumber-basil lemonade and more.",
+  "nav": "Mocktails",
+  "h1": "Mocktails.",
+  "lead": "Real drinks with no alcohol: fresh citrus, herbs, ginger and bubbles, made with the same care as any cocktail. Here are {n} of them, for drivers, kids and anyone taking a night off.",
+  "body": "<h2>Built like real cocktails</h2>\n<p>A good mocktail is not juice in a fancy glass. It needs the same balance of sour, sweet and something with bite. The {{recipe:virgin-mojito}} keeps the lime, syrup and mint of the original; the {{recipe:ginger-mule-zero}} relies on a spicy ginger beer; the {{recipe:pamplemousse-romarin}} gets its edge from grapefruit and a pinch of salt. Use fresh juice and plenty of ice, and they hold up next to any drink at the table.</p>\n<h2>Something for everyone</h2>\n<p>For kids, the {{recipe:shirley-temple}} (ginger ale and grenadine) and the creamy {{recipe:virgin-colada}} are always a hit. For grown-ups, the {{recipe:limonade-concombre}} shakes lemon, cucumber and basil, then lengthens it with soda water: fresh and herbal, it is a drink for the patio.</p>\n<h2>Serve them properly</h2>\n<p>Use the same glass you would for the cocktail, with the same garnish. Nobody has to explain what they are drinking, and the drink feels like a treat instead of a substitute. Most of these recipes scale easily to a pitcher: mix the juice and syrup ahead, and add the bubbles glass by glass.</p>",
+  "faq": [
+   ["What is a mocktail?", "A mixed drink with no alcohol, made like a cocktail: fresh citrus, a sweetener, herbs or spices, and often something fizzy."],
+   ["How do I make a virgin mojito?", "Gently press 8 mint leaves with 20 ml of simple syrup and 25 ml of lime juice in a tall glass, fill with crushed ice and top with soda water."],
+   ["Which mocktails are good for kids?", "The Shirley Temple, made with ginger ale and grenadine, and the virgin colada, with coconut cream and pineapple juice."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails sans alcool : recettes de mocktails — Dernier Verre",
+  "desc": "{n} cocktails sans alcool avec doses exactes : virgin mojito, mule sans alcool, virgin colada, Shirley Temple, limonade concombre-basilic et plus.",
+  "nav": "Cocktails sans alcool",
+  "h1": "Cocktails sans alcool.",
+  "lead": "De vrais cocktails, sans alcool : agrumes frais, herbes, gingembre et bulles, préparés avec le même soin que n’importe quel cocktail. En voici {n}, pour ceux qui conduisent, les enfants et quiconque prend congé ce soir.",
+  "body": "<h2>Construits comme de vrais cocktails</h2>\n<p>Un bon mocktail, ce n’est pas du jus dans un beau verre. Il lui faut le même équilibre entre l’acide, le sucré et un peu de mordant. Le {{recipe:virgin-mojito}} garde la lime, le sirop et la menthe de l’original; le {{recipe:ginger-mule-zero}} mise sur une ginger beer bien piquante; la {{recipe:pamplemousse-romarin}} tire son caractère du pamplemousse et d’une pincée de sel. Avec du jus frais et beaucoup de glace, ils tiennent leur place à côté de n’importe quel verre.</p>\n<h2>Pour tout le monde</h2>\n<p>Pour les enfants, le {{recipe:shirley-temple}} (ginger ale et grenadine) et la crémeuse {{recipe:virgin-colada}} font toujours fureur. Pour les grands, la {{recipe:limonade-concombre}} secoue citron, concombre et basilic, puis s’allonge d’eau gazeuse : fraîche et herbacée, c’est une boisson de terrasse.</p>\n<h2>Servez-les comme il se doit</h2>\n<p>Utilisez le même verre que pour le cocktail, avec la même garniture. Personne n’a à expliquer ce qu’il boit, et la boisson a l’air d’une gâterie plutôt que d’un substitut. La plupart de ces recettes se font facilement en pichet : mélangez jus et sirop à l’avance, et ajoutez les bulles verre par verre.</p>",
+  "faq": [
+   ["Qu’est-ce qu’un mocktail?", "Une boisson mélangée sans alcool, préparée comme un cocktail : agrumes frais, sucre, herbes ou épices, et souvent quelque chose de pétillant."],
+   ["Comment faire un virgin mojito?", "Pressez doucement 8 feuilles de menthe avec 20 ml de sirop simple et 25 ml de jus de lime dans un grand verre, remplissez de glace pilée et complétez d’eau gazeuse."],
+   ["Quels cocktails sans alcool pour les enfants?", "Le Shirley Temple, au ginger ale et à la grenadine, et la virgin colada, à la crème de coco et au jus d’ananas."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles sin alcohol: recetas de mocktails — Dernier Verre",
+  "desc": "{n} cócteles sin alcohol con medidas exactas: mojito sin alcohol, mule sin alcohol, piña colada sin alcohol, Shirley Temple, limonada de pepino y más.",
+  "nav": "Cócteles sin alcohol",
+  "h1": "Cócteles sin alcohol.",
+  "lead": "Cócteles de verdad, sin alcohol: cítricos frescos, hierbas, jengibre y burbujas, preparados con el mismo cuidado que cualquier cóctel. Aquí tienes {n}, para quien conduce, para los niños y para quien se toma la noche libre.",
+  "body": "<h2>Hechos como cócteles de verdad</h2>\n<p>Un buen mocktail no es zumo en una copa bonita. Necesita el mismo equilibrio entre ácido, dulce y algo con carácter. El {{recipe:virgin-mojito}} conserva la lima, el almíbar y la menta del original; el {{recipe:ginger-mule-zero}} se apoya en una ginger beer bien picante; la {{recipe:pamplemousse-romarin}} saca su gracia del pomelo y una pizca de sal. Con zumo fresco y mucho hielo, están a la altura de cualquier copa de la mesa.</p>\n<h2>Para todos</h2>\n<p>Para los niños, el {{recipe:shirley-temple}} (ginger ale y granadina) y la cremosa {{recipe:virgin-colada}} siempre triunfan. Para los mayores, la {{recipe:limonade-concombre}} agita limón, pepino y albahaca y se alarga con agua con gas: fresca y herbácea, es una bebida de terraza.</p>\n<h2>Sírvelos como se merecen</h2>\n<p>Usa la misma copa que para el cóctel, con la misma decoración. Nadie tiene que explicar qué está bebiendo, y la bebida parece un capricho y no un sustituto. Casi todas estas recetas se preparan fácilmente en jarra: mezcla zumos y almíbar con antelación y añade las burbujas vaso a vaso.</p>",
+  "faq": [
+   ["¿Qué es un mocktail?", "Una bebida mezclada sin alcohol, preparada como un cóctel: cítricos frescos, algo dulce, hierbas o especias y, a menudo, burbujas."],
+   ["¿Cómo se hace un mojito sin alcohol?", "Presiona con suavidad 8 hojas de menta con 20 ml de almíbar simple y 25 ml de zumo de lima en un vaso alto, llénalo de hielo picado y completa con agua con gas."],
+   ["¿Qué cócteles sin alcohol son buenos para niños?", "El Shirley Temple, con ginger ale y granadina, y la piña colada sin alcohol, con crema de coco y zumo de piña."]
+  ]
+ }
+}

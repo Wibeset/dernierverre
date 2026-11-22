@@ -1,0 +1,89 @@
+{
+ "order": 5,
+ "group": "practical",
+ "published": "2026-11-21",
+ "recipes": [],
+ "slug": {
+  "en": "home-bar",
+  "fr": "bar-maison",
+  "es": "bar-en-casa"
+ },
+ "en": {
+  "title": "Home bar essentials: the bottles to buy first — Dernier Verre",
+  "desc": "Which bottles to buy first for a home bar, ranked by how many classic cocktails each one unlocks, plus the five tools you actually need.",
+  "nav": "Home bar essentials",
+  "h1": "The home bar.",
+  "lead": "You don’t need thirty bottles to make great cocktails. Here is the order to buy them in, worked out from the recipes on this site, and the few tools that make the difference.",
+  "body": "<h2>How the list works</h2>\n<p>We started from the kitchen: lemons and limes, sugar to make syrup (see {{guide:simple-syrup}}), soda water, tonic, ginger beer, fresh mint, an egg or two. With those alone you can already make the alcohol-free drinks. Then, one row at a time, we added the bottle that unlocks the most new recipes, counting only required ingredients — optional extras and garnishes don’t count. Recipes calling for prosecco or champagne share one bottle, since any dry sparkling wine works for both.</p>\n{{bar_ranking}}\n<h2>Reading the table</h2>\n<p>The first few bottles do most of the work: a clean, versatile spirit like gin, vodka or white rum each opens several drinks at once, because so many classics are just spirit, citrus and sugar. Further down, each new bottle adds only one or two recipes; that’s the moment to buy for what you actually like rather than for the count.</p>\n<p>The list adds one bottle at a time, so it misses pairs that only work together. Campari and sweet vermouth unlock nothing alone, but with gin already on the shelf they give you the {{recipe:negroni}}, and with soda water the {{recipe:americano}}. If you like bitter drinks, buy them together. The same goes for bourbon and rye: the table counts them separately, but if you only want one whisky, either will make a fine {{recipe:old-fashioned}} or {{recipe:whisky-sour}}.</p>\n<h2>The tools</h2>\n<ul>\n<li><strong>A shaker.</strong> A two-piece Boston shaker (a large tin and a smaller tin or a glass) or a three-piece shaker with a built-in strainer. Either works for every shaken drink here.</li>\n<li><strong>A jigger.</strong> A double-sided measure, typically 1 oz and 2 oz with lines inside. Measuring is what makes a drink taste the same every time — see the {{guide:oz-ml}} guide.</li>\n<li><strong>A strainer.</strong> A Hawthorne strainer, the one with the spring, holds back the ice when you pour from the shaker. A small fine-mesh sieve catches mint bits and ice shards.</li>\n<li><strong>A bar spoon.</strong> Long and thin, for stirring drinks like the {{recipe:manhattan}} in a mixing glass. Any large glass will do as a mixing glass.</li>\n<li><strong>A citrus press.</strong> Fresh juice is the single biggest upgrade to a home cocktail. A handheld press squeezes a lime in one go.</li>\n</ul>\n<p>And ice, lots of it: more than you think. A full shaker and a full glass melt more slowly than a half-empty one, so the drink stays cold without getting watery. For shaking versus stirring, see {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "What bottle should I buy first for a home bar?",
+    "A versatile base spirit such as gin, vodka or white rum. Each one makes several classics with only citrus, syrup and a mixer."
+   ],
+   [
+    "How many bottles do I need for a good home bar?",
+    "Five or six well-chosen bottles cover most of the classics on this site. After that, each new bottle adds only one or two recipes, so buy for what you enjoy."
+   ],
+   [
+    "What tools do I need to make cocktails at home?",
+    "A shaker, a jigger, a strainer, a bar spoon and a citrus press. A large glass can stand in for a mixing glass."
+   ],
+   [
+    "Do I need both bourbon and rye?",
+    "Not to start. The recipes here specify one or the other, but a single American whisky will make a good old fashioned, Manhattan or whisky sour."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Le bar maison : les bouteilles à acheter en premier — Dernier Verre",
+  "desc": "Les bouteilles à acheter en premier pour votre bar maison, classées selon le nombre de cocktails qu’elles permettent, et les cinq outils essentiels.",
+  "nav": "Le bar maison",
+  "h1": "Le bar maison.",
+  "lead": "Pas besoin de trente bouteilles pour faire d’excellents cocktails. Voici dans quel ordre les acheter, calculé à partir des recettes de ce site, et les quelques outils qui font la différence.",
+  "body": "<h2>Comment la liste est faite</h2>\n<p>Nous sommes partis de la cuisine : des citrons et des limes, du sucre pour le sirop (voir {{guide:simple-syrup}}), de l’eau gazeuse, du tonic, du ginger beer, de la menthe fraîche, un œuf ou deux. Avec ça seulement, vous pouvez déjà faire les cocktails sans alcool. Puis, ligne par ligne, nous avons ajouté la bouteille qui débloque le plus de nouvelles recettes, en ne comptant que les ingrédients obligatoires : les ingrédients facultatifs et les garnitures ne comptent pas. Les recettes au prosecco et au champagne partagent une seule bouteille, puisque n’importe quel mousseux sec fait l’affaire.</p>\n{{bar_ranking}}\n<h2>Comment lire le tableau</h2>\n<p>Les premières bouteilles font l’essentiel du travail : un alcool polyvalent comme le gin, la vodka ou le rhum blanc ouvre plusieurs cocktails d’un coup, parce que tant de classiques ne sont qu’alcool, agrume et sucre. Plus bas, chaque bouteille n’ajoute qu’une ou deux recettes; c’est le moment d’acheter selon vos goûts plutôt que selon le compte.</p>\n<p>La liste ajoute une bouteille à la fois, alors elle rate les paires qui ne fonctionnent qu’ensemble. Le Campari et le vermouth rouge ne débloquent rien seuls, mais avec du gin déjà sur la tablette, ils donnent le {{recipe:negroni}}, et avec de l’eau gazeuse, l’{{recipe:americano}}. Si vous aimez l’amertume, achetez-les ensemble. Même chose pour le bourbon et le rye : le tableau les compte séparément, mais si vous ne voulez qu’un whisky, l’un ou l’autre fera un très bon {{recipe:old-fashioned}} ou {{recipe:whisky-sour}}.</p>\n<h2>Les outils</h2>\n<ul>\n<li><strong>Un shaker.</strong> Un shaker Boston en deux pièces (un grand gobelet et un petit, ou un verre) ou un shaker trois pièces avec passoire intégrée. Les deux conviennent à tous les cocktails secoués du site.</li>\n<li><strong>Un jigger.</strong> Une mesure à deux côtés, souvent 1 oz et 2 oz, avec des lignes à l’intérieur. Doser, c’est ce qui rend un cocktail pareil chaque fois : voyez le guide {{guide:oz-ml}}.</li>\n<li><strong>Une passoire.</strong> La passoire Hawthorne, celle avec un ressort, retient la glace quand on verse depuis le shaker. Une petite passoire fine attrape les bouts de menthe et les éclats de glace.</li>\n<li><strong>Une cuillère de bar.</strong> Longue et fine, pour remuer des cocktails comme le {{recipe:manhattan}} dans un verre à mélange. N’importe quel grand verre peut servir de verre à mélange.</li>\n<li><strong>Un presse-agrumes.</strong> Le jus frais est la plus grosse amélioration possible d’un cocktail maison. Un presse-agrumes à main presse une lime d’un seul geste.</li>\n</ul>\n<p>Et de la glace, beaucoup : plus que vous ne le pensez. Un shaker plein et un verre plein fondent plus lentement qu’à moitié vides, alors le cocktail reste froid sans se diluer. Pour le shaker et le verre à mélange, voyez {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "Quelle bouteille acheter en premier pour un bar maison?",
+    "Un alcool de base polyvalent comme le gin, la vodka ou le rhum blanc. Chacun permet plusieurs classiques avec seulement des agrumes, du sirop et une boisson gazeuse."
+   ],
+   [
+    "Combien de bouteilles faut-il pour un bon bar maison?",
+    "Cinq ou six bouteilles bien choisies couvrent la plupart des classiques de ce site. Ensuite, chaque bouteille n’ajoute qu’une ou deux recettes : achetez selon vos goûts."
+   ],
+   [
+    "Quels outils faut-il pour faire des cocktails à la maison?",
+    "Un shaker, un jigger, une passoire, une cuillère de bar et un presse-agrumes. Un grand verre peut remplacer le verre à mélange."
+   ],
+   [
+    "Faut-il du bourbon et du rye?",
+    "Pas pour commencer. Les recettes précisent l’un ou l’autre, mais un seul whisky américain fera un bon old fashioned, un bon Manhattan ou un bon whisky sour."
+   ]
+  ]
+ },
+ "es": {
+  "title": "El bar en casa: las botellas que comprar primero — Dernier Verre",
+  "desc": "Qué botellas comprar primero para tu bar en casa, según cuántos cócteles clásicos permite cada una, y las cinco herramientas que de verdad necesitas.",
+  "nav": "El bar en casa",
+  "h1": "El bar en casa.",
+  "lead": "No necesitas treinta botellas para hacer grandes cócteles. Este es el orden en que conviene comprarlas, calculado a partir de las recetas de esta web, y las pocas herramientas que marcan la diferencia.",
+  "body": "<h2>Cómo se hizo la lista</h2>\n<p>Partimos de la cocina: limones y limas, azúcar para el almíbar (mira {{guide:simple-syrup}}), agua con gas, tónica, ginger beer, menta fresca y un huevo o dos. Solo con eso ya puedes preparar los cócteles sin alcohol. Después, fila a fila, añadimos la botella que desbloquea más recetas nuevas, contando solo los ingredientes obligatorios: los opcionales y la decoración no cuentan. Las recetas con prosecco o champán comparten una sola botella, porque cualquier espumoso seco sirve para las dos.</p>\n{{bar_ranking}}\n<h2>Cómo leer la tabla</h2>\n<p>Las primeras botellas hacen casi todo el trabajo: un destilado versátil como la ginebra, el vodka o el ron blanco abre varios cócteles a la vez, porque muchísimos clásicos son solo destilado, cítrico y azúcar. Más abajo, cada botella añade una o dos recetas; es el momento de comprar según tus gustos y no según la cuenta.</p>\n<p>La lista añade una botella cada vez, así que se le escapan las parejas que solo funcionan juntas. El Campari y el vermut rojo no desbloquean nada por separado, pero con ginebra en la estantería te dan el {{recipe:negroni}}, y con agua con gas, el {{recipe:americano}}. Si te gusta lo amargo, cómpralos juntos. Lo mismo pasa con el bourbon y el rye: la tabla los cuenta por separado, pero si solo quieres un whisky, cualquiera de los dos hará un buen {{recipe:old-fashioned}} o {{recipe:whisky-sour}}.</p>\n<h2>Las herramientas</h2>\n<ul>\n<li><strong>Una coctelera.</strong> Una Boston de dos piezas (un vaso metálico grande y otro pequeño, o uno de cristal) o una de tres piezas con colador incorporado. Las dos sirven para todos los cócteles agitados de la web.</li>\n<li><strong>Un jigger.</strong> Un medidor doble, normalmente de 1 oz y 2 oz con marcas interiores. Medir es lo que hace que un cóctel sepa igual cada vez: mira la guía {{guide:oz-ml}}.</li>\n<li><strong>Un colador.</strong> El colador Hawthorne, el del muelle, retiene el hielo al servir desde la coctelera. Un colador fino pequeño atrapa trocitos de menta y esquirlas de hielo.</li>\n<li><strong>Una cuchara de bar.</strong> Larga y fina, para remover cócteles como el {{recipe:manhattan}} en un vaso mezclador. Cualquier vaso grande sirve como vaso mezclador.</li>\n<li><strong>Un exprimidor.</strong> El zumo recién exprimido es la mayor mejora posible de un cóctel casero. Un exprimidor de mano exprime una lima de una vez.</li>\n</ul>\n<p>Y hielo, mucho: más del que crees. Una coctelera llena y un vaso lleno se derriten más despacio que medio vacíos, así que el cóctel se mantiene frío sin aguarse. Para agitar o remover, mira {{guide:techniques}}.</p>",
+  "faq": [
+   [
+    "¿Qué botella compro primero para mi bar en casa?",
+    "Un destilado base versátil, como ginebra, vodka o ron blanco. Con cualquiera de ellos haces varios clásicos solo con cítricos, almíbar y un refresco."
+   ],
+   [
+    "¿Cuántas botellas necesito para un buen bar en casa?",
+    "Cinco o seis botellas bien elegidas cubren la mayoría de los clásicos de esta web. A partir de ahí, cada botella añade una o dos recetas, así que compra según lo que te guste."
+   ],
+   [
+    "¿Qué herramientas necesito para hacer cócteles en casa?",
+    "Una coctelera, un jigger, un colador, una cuchara de bar y un exprimidor. Un vaso grande puede hacer de vaso mezclador."
+   ],
+   [
+    "¿Necesito bourbon y rye?",
+    "Para empezar, no. Las recetas indican uno u otro, pero un solo whisky americano sirve para un buen old fashioned, Manhattan o whisky sour."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "order": 6,
+ "group": "base",
+ "match": {
+  "ingredient": [
+   "prosecco",
+   "champagne"
+  ]
+ },
+ "slug": {
+  "en": "sparkling-wine",
+  "fr": "bulles",
+  "es": "espumoso"
+ },
+ "en": {
+  "title": "{n} prosecco and Champagne cocktails: spritz, mimosa… — Dernier Verre",
+  "desc": "{n} sparkling wine cocktails with exact measures: Aperol spritz, mimosa, bellini, French 75, kir royal, Hugo spritz and more, in ml and oz.",
+  "nav": "Sparkling cocktails",
+  "h1": "Prosecco & Champagne cocktails.",
+  "lead": "A bottle of bubbly turns into {n} different drinks: bitter-orange spritzes, fruity brunch flutes and an elegant gin-and-lemon classic.",
+  "body": "<h2>Which bubbles to buy</h2>\n<p>You don’t need Champagne. Any dry sparkling wine works in these recipes: prosecco, cava, crémant or a local sparkling wine. Choose “brut”, the driest common style, so the drink isn’t sweet before you add anything. Save the real Champagne for the {{recipe:kir-royal}} or the {{recipe:french-75}}, where it is the main ingredient.</p>\n<h2>Pour it right</h2>\n<p>Keep the bottle very cold and add the wine last, slowly, down the side of a tilted glass, so it keeps its bubbles. Never shake sparkling wine: in the {{recipe:french-75}}, the gin, lemon and syrup are shaken first, then topped with 60 ml of bubbly in the flute. For the {{recipe:pornstar-martini}}, a small glass of prosecco is served on the side.</p>\n<h2>From brunch to aperitif</h2>\n<p>The {{recipe:mimosa}} (orange juice) and the {{recipe:bellini}} (peach purée) are the brunch pair; mix them in the flute and stir once. In the late afternoon, the {{recipe:aperol-spritz}} and the {{recipe:hugo}} are built in a big wine glass full of ice, each with 90 ml of prosecco and a splash of soda water. Hosting? See {{collection:holidays}}.</p>",
+  "faq": [
+   [
+    "Can I use prosecco instead of Champagne?",
+    "Yes. Any dry (brut) sparkling wine works in these cocktails: prosecco, cava or crémant. Prosecco is a little fruitier, Champagne a little drier and toastier."
+   ],
+   [
+    "What is the ratio for an Aperol spritz?",
+    "This recipe uses 90 ml of prosecco, 60 ml of Aperol and 30 ml of soda water, poured over plenty of ice in a wine glass."
+   ],
+   [
+    "How do I keep the bubbles in a cocktail?",
+    "Chill the wine well, add it last, and pour slowly down the side of the glass. Stir gently once, if at all, and never put sparkling wine in a shaker."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails aux bulles : spritz, mimosa, French 75 et plus — Dernier Verre",
+  "desc": "{n} cocktails au prosecco et au champagne avec doses exactes : Aperol spritz, mimosa, bellini, French 75, kir royal, Hugo spritz et plus, en ml et en oz.",
+  "nav": "Cocktails aux bulles",
+  "h1": "Cocktails aux bulles.",
+  "lead": "Une bouteille de mousseux, {n} cocktails : des spritz à l’orange amère, des flûtes fruitées pour le brunch et un classique élégant au gin et au citron.",
+  "body": "<h2>Quelles bulles acheter</h2>\n<p>Pas besoin de champagne. N’importe quel mousseux sec fait l’affaire dans ces recettes : prosecco, cava, crémant ou un mousseux d’ici. Choisissez « brut », le style sec le plus courant, pour que le cocktail ne soit pas sucré avant même d’ajouter quoi que ce soit. Gardez le vrai champagne pour le {{recipe:kir-royal}} ou le {{recipe:french-75}}, où il est l’ingrédient principal.</p>\n<h2>Bien verser</h2>\n<p>Gardez la bouteille très froide et ajoutez le vin en dernier, lentement, le long de la paroi d’un verre incliné, pour qu’il garde ses bulles. Ne secouez jamais le mousseux : dans le {{recipe:french-75}}, le gin, le citron et le sirop passent d’abord au shaker, puis on complète la flûte de 60 ml de bulles. Pour le {{recipe:pornstar-martini}}, un petit verre de prosecco se sert à côté.</p>\n<h2>Du brunch à l’apéro</h2>\n<p>Le {{recipe:mimosa}} (jus d’orange) et le {{recipe:bellini}} (purée de pêche) forment le duo du brunch; mélangez dans la flûte et remuez une fois. En fin d’après-midi, l’{{recipe:aperol-spritz}} et le {{recipe:hugo}} se montent dans un grand verre à vin rempli de glace, chacun avec 90 ml de prosecco et un trait d’eau gazeuse. Vous recevez? Voyez {{collection:holidays}}.</p>",
+  "faq": [
+   [
+    "Peut-on remplacer le champagne par du prosecco?",
+    "Oui. N’importe quel mousseux sec (brut) convient à ces cocktails : prosecco, cava ou crémant. Le prosecco est un peu plus fruité, le champagne un peu plus sec et brioché."
+   ],
+   [
+    "Quelles sont les proportions de l’Aperol spritz?",
+    "Cette recette utilise 90 ml de prosecco, 60 ml d’Aperol et 30 ml d’eau gazeuse, versés sur beaucoup de glace dans un verre à vin."
+   ],
+   [
+    "Comment garder les bulles dans un cocktail?",
+    "Refroidissez bien le vin, ajoutez-le en dernier et versez lentement le long de la paroi. Remuez une seule fois, doucement, et ne mettez jamais de mousseux dans un shaker."
+   ]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con espumoso: spritz, mimosa, French 75 y más — Dernier Verre",
+  "desc": "{n} cócteles con prosecco, cava o champán con medidas exactas: Aperol spritz, mimosa, bellini, French 75, kir royal, Hugo spritz y más, en ml y oz.",
+  "nav": "Cócteles con espumoso",
+  "h1": "Cócteles con espumoso.",
+  "lead": "Una botella de espumoso, {n} cócteles: spritz de naranja amarga, copas afrutadas para el brunch y un clásico elegante de ginebra y limón.",
+  "body": "<h2>Qué burbujas comprar</h2>\n<p>No hace falta champán. Cualquier espumoso seco sirve para estas recetas: prosecco, cava o crémant. Elige «brut», el estilo seco más habitual, para que el cóctel no resulte dulce antes de añadir nada. Reserva el champán de verdad para el {{recipe:kir-royal}} o el {{recipe:french-75}}, donde es el protagonista.</p>\n<h2>Servirlo bien</h2>\n<p>Mantén la botella muy fría y añade el vino al final, despacio, por la pared de la copa inclinada, para que conserve las burbujas. Nunca agites el espumoso: en el {{recipe:french-75}}, la ginebra, el limón y el almíbar pasan primero por la coctelera y luego se completa la copa flauta con 60 ml de burbujas. Con el {{recipe:pornstar-martini}}, se sirve aparte una copita de prosecco.</p>\n<h2>Del brunch al aperitivo</h2>\n<p>La {{recipe:mimosa}} (zumo de naranja) y el {{recipe:bellini}} (puré de melocotón) son la pareja del brunch; mézclalos en la copa y remueve una vez. A media tarde, el {{recipe:aperol-spritz}} y el {{recipe:hugo}} se montan en una copa de vino grande llena de hielo, cada uno con 90 ml de prosecco y un chorrito de agua con gas. ¿Tienes invitados? Mira {{collection:holidays}}.</p>",
+  "faq": [
+   [
+    "¿Puedo usar prosecco o cava en lugar de champán?",
+    "Sí. Cualquier espumoso seco (brut) funciona en estos cócteles: prosecco, cava o crémant. El prosecco es algo más afrutado; el champán, más seco y tostado."
+   ],
+   [
+    "¿Cuáles son las proporciones del Aperol spritz?",
+    "Esta receta lleva 90 ml de prosecco, 60 ml de Aperol y 30 ml de agua con gas, sobre mucho hielo en una copa de vino."
+   ],
+   [
+    "¿Cómo se conservan las burbujas en un cóctel?",
+    "Enfría bien el vino, añádelo al final y viértelo despacio por la pared de la copa. Remueve una sola vez, con suavidad, y nunca metas espumoso en la coctelera."
+   ]
+  ]
+ }
+}

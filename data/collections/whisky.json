@@ -1,0 +1,45 @@
+{
+ "order": 2,
+ "group": "base",
+ "match": {"base": ["whisky"]},
+ "slug": {"en": "whisky", "fr": "whisky", "es": "whisky"},
+ "en": {
+  "title": "{n} whisky cocktails: bourbon, rye and Scotch recipes — Dernier Verre",
+  "desc": "{n} whisky cocktail recipes with exact measures: the old fashioned, Manhattan, Sazerac, whisky sour, Penicillin and more, in ml and oz.",
+  "nav": "Whisky cocktails",
+  "h1": "Whisky cocktails.",
+  "lead": "Bourbon, rye or Scotch: whisky makes the slow, deep drinks you sip at the end of the day. Here are {n} of them, from the three-ingredient old fashioned to sours with lemon and honey.",
+  "body": "<h2>Bourbon, rye or Scotch</h2>\n<p>Bourbon is rounder and sweeter, with vanilla and caramel: it is the base of the {{recipe:old-fashioned}}, the {{recipe:whisky-sour}}, the {{recipe:boulevardier}} and the {{recipe:paper-plane}}. Rye is drier and spicier, which is why the {{recipe:manhattan}}, the {{recipe:sazerac}} and the {{recipe:old-fashioned-erable}} call for it. The {{recipe:penicillin}} uses blended Scotch. If you only buy one bottle, a bourbon around 45% covers most of this page; a rye brings the stirred classics into reach.</p>\n<h2>Stirred, then shaken</h2>\n<p>The spirit-forward drinks — old fashioned, Manhattan, Sazerac, Boulevardier — are stirred with ice for about 20 to 30 seconds, until the glass is frosty and the drink has lost its burn. The sours — whisky sour, Penicillin, Paper plane — have citrus, so they are shaken. With an egg white, shake once without ice first, then again with ice, for a thick foam. See {{guide:techniques}}.</p>\n<h2>Small details that matter</h2>\n<p>Use one large ice cube in a rocks glass: it melts slowly and keeps the drink from going watery. Express an orange peel over an old fashioned before dropping it in, and keep the cherry for the Manhattan. Not sure which to pick between the three stirred classics? Read {{guide:old-fashioned-manhattan-sazerac}}.</p>",
+  "faq": [
+   ["What is the best whisky for cocktails?", "A bourbon around 45% works in most whisky cocktails. Rye is better in the Manhattan and the Sazerac, where its spice balances the vermouth or the sugar."],
+   ["What is the easiest whisky cocktail?", "The old fashioned: 60 ml of bourbon, 7.5 ml of simple syrup and two dashes of Angostura, stirred and poured over one large ice cube."],
+   ["Can I use Scotch instead of bourbon?", "In a whisky sour, yes, though the drink will be drier and smokier. In an old fashioned or a Manhattan, a blended Scotch changes the drink a lot; the Penicillin is the classic made for it."]
+  ]
+ },
+ "fr": {
+  "title": "{n} cocktails au whisky : bourbon, rye et scotch — Dernier Verre",
+  "desc": "{n} recettes de cocktails au whisky avec doses exactes : old fashioned, Manhattan, Sazerac, whisky sour, Penicillin et plus, en ml et en oz.",
+  "nav": "Cocktails au whisky",
+  "h1": "Cocktails au whisky.",
+  "lead": "Bourbon, rye ou scotch : le whisky donne les cocktails lents et profonds qu’on sirote en fin de journée. En voici {n}, de l’old fashioned à trois ingrédients aux sours au citron et au miel.",
+  "body": "<h2>Bourbon, rye ou scotch</h2>\n<p>Le bourbon est plus rond et plus doux, avec des notes de vanille et de caramel : c’est la base de l’{{recipe:old-fashioned}}, du {{recipe:whisky-sour}}, du {{recipe:boulevardier}} et du {{recipe:paper-plane}}. Le rye, whisky de seigle, est plus sec et plus épicé; c’est pourquoi le {{recipe:manhattan}}, le {{recipe:sazerac}} et l’{{recipe:old-fashioned-erable}} le demandent. Le {{recipe:penicillin}} se fait au scotch d’assemblage. Si vous n’achetez qu’une bouteille, un bourbon autour de 45 % couvre presque toute cette page; un rye ouvre la porte aux grands classiques remués.</p>\n<h2>Remué, puis secoué</h2>\n<p>Les cocktails où l’alcool domine — old fashioned, Manhattan, Sazerac, Boulevardier — se remuent avec de la glace de 20 à 30 secondes, jusqu’à ce que le verre soit givré et que l’alcool ne brûle plus. Les sours — whisky sour, Penicillin, Paper plane — contiennent des agrumes, donc ils se secouent. Avec un blanc d’œuf, secouez d’abord sans glace, puis avec glace, pour une mousse épaisse. Voir {{guide:techniques}}.</p>\n<h2>Les détails qui comptent</h2>\n<p>Servez sur un gros glaçon dans un verre old fashioned : il fond lentement et le cocktail ne se dilue pas trop. Pressez un zeste d’orange au-dessus de l’old fashioned avant de le déposer dans le verre, et gardez la cerise pour le Manhattan. Vous hésitez entre les trois classiques remués? Lisez {{guide:old-fashioned-manhattan-sazerac}}.</p>",
+  "faq": [
+   ["Quel whisky choisir pour les cocktails?", "Un bourbon autour de 45 % convient à la plupart des cocktails au whisky. Le rye est meilleur dans le Manhattan et le Sazerac, où son côté épicé équilibre le vermouth ou le sucre."],
+   ["Quel est le cocktail au whisky le plus facile?", "L’old fashioned : 60 ml de bourbon, 7,5 ml de sirop simple et deux traits d’Angostura, remués puis versés sur un gros glaçon."],
+   ["Peut-on remplacer le bourbon par du scotch?", "Dans un whisky sour, oui, mais le cocktail sera plus sec et plus fumé. Dans un old fashioned ou un Manhattan, le scotch change beaucoup le résultat; le Penicillin est le classique pensé pour lui."]
+  ]
+ },
+ "es": {
+  "title": "{n} cócteles con whisky: bourbon, rye y escocés — Dernier Verre",
+  "desc": "{n} recetas de cócteles con whisky con medidas exactas: old fashioned, Manhattan, Sazerac, whisky sour, Penicillin y más, en ml y oz.",
+  "nav": "Cócteles con whisky",
+  "h1": "Cócteles con whisky.",
+  "lead": "Bourbon, rye o escocés: el whisky da los cócteles lentos y profundos que se beben a sorbos al final del día. Aquí tienes {n}, del old fashioned de tres ingredientes a los sours con limón y miel.",
+  "body": "<h2>Bourbon, rye o escocés</h2>\n<p>El bourbon es más redondo y dulce, con notas de vainilla y caramelo: es la base del {{recipe:old-fashioned}}, el {{recipe:whisky-sour}}, el {{recipe:boulevardier}} y el {{recipe:paper-plane}}. El rye, whisky de centeno, es más seco y especiado; por eso lo piden el {{recipe:manhattan}}, el {{recipe:sazerac}} y el {{recipe:old-fashioned-erable}}. El {{recipe:penicillin}} se prepara con whisky escocés de mezcla. Si solo compras una botella, un bourbon de unos 45 % cubre casi toda esta página; un rye te abre los grandes clásicos removidos.</p>\n<h2>Removido, luego agitado</h2>\n<p>Los cócteles donde manda el destilado —old fashioned, Manhattan, Sazerac, Boulevardier— se remueven con hielo de 20 a 30 segundos, hasta que el vaso se escarcha y el alcohol deja de quemar. Los sours —whisky sour, Penicillin, Paper plane— llevan cítricos, así que se agitan. Con clara de huevo, agita primero sin hielo y luego con hielo, para una espuma densa. Consulta {{guide:techniques}}.</p>\n<h2>Los detalles que cuentan</h2>\n<p>Sirve sobre un cubito grande en un vaso old fashioned: se derrite despacio y el cóctel no se agua. Exprime una piel de naranja sobre el old fashioned antes de dejarla en el vaso, y reserva la cereza para el Manhattan. ¿Dudas entre los tres clásicos removidos? Lee {{guide:old-fashioned-manhattan-sazerac}}.</p>",
+  "faq": [
+   ["¿Qué whisky es mejor para cócteles?", "Un bourbon de unos 45 % funciona en la mayoría de cócteles con whisky. El rye va mejor en el Manhattan y el Sazerac, donde su punto especiado equilibra el vermut o el azúcar."],
+   ["¿Cuál es el cóctel con whisky más fácil?", "El old fashioned: 60 ml de bourbon, 7,5 ml de almíbar simple y dos golpes de Angostura, removidos y servidos sobre un cubito grande."],
+   ["¿Puedo usar whisky escocés en lugar de bourbon?", "En un whisky sour, sí, aunque quedará más seco y ahumado. En un old fashioned o un Manhattan el escocés cambia mucho el cóctel; el Penicillin es el clásico pensado para él."]
+  ]
+ }
+}
