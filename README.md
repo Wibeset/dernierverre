@@ -41,7 +41,7 @@ No account, no sign-up. Your bar and your favourites are stored on your iPhone a
 
 ## Download
 
-Coming soon to the App Store for iPhone — free.
+[Download on the App Store](https://apps.apple.com/app/id6831821663) for iPhone — free.
 
 ---
 
@@ -58,7 +58,7 @@ Dernier Verre est une app iPhone pour préparer des cocktails avec ce que vous a
 - **Laissez le hasard choisir**, gardez vos favoris et partagez la recette complète.
 - **Pour tout le monde** : six boissons sans alcool, du virgin mojito à la limonade concombre-basilic.
 
-Bientôt sur l’App Store pour iPhone, gratuitement. Toutes les recettes sont déjà sur [dernierverre.app/fr](https://dernierverre.app/fr/).
+[Téléchargez-la sur l’App Store](https://apps.apple.com/app/id6831821663) pour iPhone, gratuitement. Toutes les recettes sont déjà sur [dernierverre.app/fr](https://dernierverre.app/fr/).
 
 ---
 

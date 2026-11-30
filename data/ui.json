@@ -7,7 +7,7 @@
   "nav_features": "Features",
   "nav_recipes": "Recipes",
   "nav_faq": "FAQ",
-  "get_app": "Coming soon",
+  "get_app": "Get the app",
   "all_recipes": "All recipes",
   "home": "Home",
   "skip": "Skip to content",
@@ -15,11 +15,11 @@
   "credit": "Made with <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">love</span> by <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> in Quebec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "Please drink responsibly. Never drink and drive.",
   "home_title": "Dernier Verre — Free cocktail app with 52 recipes for iPhone",
-  "home_desc": "Dernier Verre is a free iPhone cocktail app, coming soon: 52 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.",
-  "hero_tag": "Coming soon · Free · iPhone · 52 recipes",
+  "home_desc": "Dernier Verre is a free iPhone cocktail app: 52 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.",
+  "hero_tag": "Free · iPhone · 52 recipes",
   "hero_h1": "<span>One more,</span><span>perfectly</span><span>mixed.</span>",
   "hero_lead": "Dernier Verre turns what’s already in your cabinet into tonight’s cocktail. Swipe through full-screen posters, tick what’s in your bar, and mix with exact measures.",
-  "cta_download": "Coming soon to the App Store",
+  "cta_download": "Download on the App Store",
   "now_on_screen": "Now on screen",
   "phone_label": "App preview — show the next cocktail",
   "phone_filters": "FILTERS",
@@ -68,11 +68,11 @@
   "faq": [
    [
     "Is Dernier Verre free?",
-    "Yes. Dernier Verre will be free to download on the App Store for iPhone, with all 52 recipes included. It’s coming soon."
+    "Yes. Dernier Verre is free to download on the App Store for iPhone, with all 52 recipes included."
    ],
    [
     "When is Dernier Verre available?",
-    "Soon. The app is in its final stretch before launch on the App Store for iPhone. In the meantime, every recipe is on this site."
+    "Now. Dernier Verre is available on the App Store for iPhone. Every recipe is also on this site."
    ],
    [
     "Do I need an account?",
@@ -100,7 +100,7 @@
    ]
   ],
   "final_h2": "Your next favorite cocktail.",
-  "final_lead": "Coming soon to the App Store for iPhone — free, with all 52 recipes.",
+  "final_lead": "Now on the App Store for iPhone — free, with all 52 recipes.",
   "thats_all": "That’s all.",
   "cant_choose": "Can’t choose? Let chance pick.",
   "surprise_me": "Surprise me →",
@@ -145,8 +145,8 @@
   "garnish": "Garnish",
   "preparation": "Preparation",
   "app_h2": "Keep it in your pocket.",
-  "app_body": "In Dernier Verre, tap an ingredient to add it to your bar — the app shows every cocktail you can make tonight. Coming soon, free on iPhone.",
-  "download_short": "Coming soon",
+  "app_body": "In Dernier Verre, tap an ingredient to add it to your bar — the app shows every cocktail you can make tonight. Free on iPhone.",
+  "download_short": "Download",
   "more_with": "More with {base}",
   "also_like": "You might also like",
   "all_n": "All {n} recipes →",
@@ -275,7 +275,7 @@
   "nav_features": "Fonctionnalités",
   "nav_recipes": "Recettes",
   "nav_faq": "FAQ",
-  "get_app": "Bientôt",
+  "get_app": "Télécharger",
   "all_recipes": "Toutes les recettes",
   "home": "Accueil",
   "skip": "Aller au contenu",
@@ -283,11 +283,11 @@
   "credit": "Fait avec <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">amour</span> par <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> au Québec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "La modération a bien meilleur goût. Ne conduisez jamais après avoir bu.",
   "home_title": "Dernier Verre — App de cocktails gratuite, 52 recettes pour iPhone",
-  "home_desc": "Dernier Verre, app de cocktails gratuite pour iPhone, arrive bientôt : 52 recettes classiques en affiches plein écran. Cochez votre bar, voyez quoi servir.",
-  "hero_tag": "Bientôt · Gratuit · iPhone · 52 recettes",
+  "home_desc": "Dernier Verre, app de cocktails gratuite pour iPhone : 52 recettes classiques en affiches plein écran. Cochez votre bar, voyez quoi servir.",
+  "hero_tag": "Gratuit · iPhone · 52 recettes",
   "hero_h1": "<span>Un dernier,</span><span>parfaitement</span><span>dosé.</span>",
   "hero_lead": "Dernier Verre transforme ce qu’il y a déjà dans votre armoire en cocktail de ce soir. Faites défiler des affiches plein écran, cochez votre bar et dosez au millilitre près.",
-  "cta_download": "Bientôt sur l’App Store",
+  "cta_download": "Télécharger sur l’App Store",
   "now_on_screen": "À l’écran",
   "phone_label": "Aperçu de l’app — afficher le cocktail suivant",
   "phone_filters": "FILTRES",
@@ -336,11 +336,11 @@
   "faq": [
    [
     "Dernier Verre est-il gratuit?",
-    "Oui. Dernier Verre sera offert gratuitement sur l’App Store pour iPhone, avec les 52 recettes incluses. L’app arrive bientôt."
+    "Oui. Dernier Verre est offert gratuitement sur l’App Store pour iPhone, avec les 52 recettes incluses."
    ],
    [
     "Quand Dernier Verre sera-t-il disponible?",
-    "Bientôt. L’app est dans le dernier droit avant son lancement sur l’App Store pour iPhone. D’ici là, toutes les recettes sont sur ce site."
+    "Dès maintenant. Dernier Verre est disponible sur l’App Store pour iPhone. Toutes les recettes sont aussi sur ce site."
    ],
    [
     "Faut-il créer un compte?",
@@ -368,7 +368,7 @@
    ]
   ],
   "final_h2": "Votre prochain cocktail préféré.",
-  "final_lead": "Bientôt sur l’App Store pour iPhone — gratuite, avec les 52 recettes.",
+  "final_lead": "Maintenant sur l’App Store pour iPhone — gratuite, avec les 52 recettes.",
   "thats_all": "C’est tout.",
   "cant_choose": "Vous hésitez? Laissez le hasard choisir.",
   "surprise_me": "Surprends-moi →",
@@ -413,8 +413,8 @@
   "garnish": "Garniture",
   "preparation": "Préparation",
   "app_h2": "Gardez-la dans votre poche.",
-  "app_body": "Dans Dernier Verre, touchez un ingrédient pour l’ajouter à votre bar — l’app affiche tous les cocktails que vous pouvez préparer ce soir. Bientôt, gratuitement sur iPhone.",
-  "download_short": "Bientôt disponible",
+  "app_body": "Dans Dernier Verre, touchez un ingrédient pour l’ajouter à votre bar — l’app affiche tous les cocktails que vous pouvez préparer ce soir. Gratuit sur iPhone.",
+  "download_short": "Télécharger",
   "more_with": "Autres recettes · {base}",
   "also_like": "À essayer aussi",
   "all_n": "Les {n} recettes →",
@@ -543,7 +543,7 @@
   "nav_features": "Funciones",
   "nav_recipes": "Recetas",
   "nav_faq": "Preguntas",
-  "get_app": "Próximamente",
+  "get_app": "Descargar",
   "all_recipes": "Todas las recetas",
   "home": "Inicio",
   "skip": "Ir al contenido",
@@ -551,11 +551,11 @@
   "credit": "Hecho con <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">amor</span> por <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> en Quebec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "Bebe con moderación. Si bebes, no conduzcas.",
   "home_title": "Dernier Verre — App de cócteles gratis con 52 recetas para iPhone",
-  "home_desc": "Dernier Verre, la app de cócteles gratis para iPhone, llega pronto: 52 recetas clásicas en pósteres a pantalla completa. Marca tu bar y mira qué preparar.",
-  "hero_tag": "Próximamente · Gratis · iPhone · 52 recetas",
+  "home_desc": "Dernier Verre, la app de cócteles gratis para iPhone: 52 recetas clásicas en pósteres a pantalla completa. Marca tu bar y mira qué preparar.",
+  "hero_tag": "Gratis · iPhone · 52 recetas",
   "hero_h1": "<span>Una más,</span><span>en su punto</span><span>justo.</span>",
   "hero_lead": "Dernier Verre convierte lo que ya tienes en el mueble bar en el cóctel de esta noche. Desliza pósteres a pantalla completa, marca lo que hay en tu bar y prepara con medidas exactas.",
-  "cta_download": "Próximamente en el App Store",
+  "cta_download": "Descárgala en el App Store",
   "now_on_screen": "En pantalla",
   "phone_label": "Vista previa de la app — mostrar el siguiente cóctel",
   "phone_filters": "FILTROS",
@@ -604,11 +604,11 @@
   "faq": [
    [
     "¿Dernier Verre es gratis?",
-    "Sí. Dernier Verre se podrá descargar gratis en el App Store para iPhone, con las 52 recetas incluidas. Llega pronto."
+    "Sí. Dernier Verre se descarga gratis en el App Store para iPhone, con las 52 recetas incluidas."
    ],
    [
     "¿Cuándo estará disponible Dernier Verre?",
-    "Pronto. La app está en la recta final antes de su lanzamiento en el App Store para iPhone. Mientras tanto, todas las recetas están en esta web."
+    "Ya. Dernier Verre está disponible en el App Store para iPhone. Todas las recetas también están en esta web."
    ],
    [
     "¿Necesito una cuenta?",
@@ -636,7 +636,7 @@
    ]
   ],
   "final_h2": "Tu próximo cóctel favorito.",
-  "final_lead": "Próximamente en el App Store para iPhone: gratis, con las 52 recetas.",
+  "final_lead": "Ya en el App Store para iPhone: gratis, con las 52 recetas.",
   "thats_all": "Eso es todo.",
   "cant_choose": "¿No sabes cuál elegir? Deja que decida el azar.",
   "surprise_me": "Sorpréndeme →",
@@ -681,8 +681,8 @@
   "garnish": "Decoración",
   "preparation": "Preparación",
   "app_h2": "Llévala en el bolsillo.",
-  "app_body": "En Dernier Verre, toca un ingrediente para añadirlo a tu bar: la app te muestra todos los cócteles que puedes preparar esta noche. Próximamente, gratis en iPhone.",
-  "download_short": "Próximamente",
+  "app_body": "En Dernier Verre, toca un ingrediente para añadirlo a tu bar: la app te muestra todos los cócteles que puedes preparar esta noche. Gratis en iPhone.",
+  "download_short": "Descargar",
   "more_with": "Más recetas · {base}",
   "also_like": "También te puede gustar",
   "all_n": "Las {n} recetas →",

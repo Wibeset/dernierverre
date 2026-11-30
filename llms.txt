@@ -1,8 +1,8 @@
 # Dernier Verre
 
-> Dernier Verre is a free iPhone cocktail app, coming soon: 52 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.
+> Dernier Verre is a free iPhone cocktail app: 52 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.
 
-Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), coming soon to the App Store. It needs no account, works offline, keeps your bar on your phone, and contains 52 cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. Tick the ingredients you own and the app shows what you can make.
+Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the App Store (https://apps.apple.com/app/id6831821663). It needs no account, works offline, keeps your bar on your phone, and contains 52 cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. Tick the ingredients you own and the app shows what you can make.
 
 ## Pages
 - [Home](https://dernierverre.app/): what the app does, FAQ
@@ -14,8 +14,8 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), coming soon to t
 - [Versión en español](https://dernierverre.app/es/)
 
 ## FAQ
-- **Is Dernier Verre free?** Yes. Dernier Verre will be free to download on the App Store for iPhone, with all 52 recipes included. It’s coming soon.
-- **When is Dernier Verre available?** Soon. The app is in its final stretch before launch on the App Store for iPhone. In the meantime, every recipe is on this site.
+- **Is Dernier Verre free?** Yes. Dernier Verre is free to download on the App Store for iPhone, with all 52 recipes included.
+- **When is Dernier Verre available?** Now. Dernier Verre is available on the App Store for iPhone. Every recipe is also on this site.
 - **Do I need an account?** No. There’s nothing to sign up for. Your bar and your favorites are saved on your iPhone and never leave it.
 - **Does it work offline?** Yes. All 52 recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal.
 - **What if I’m missing one ingredient?** My bar lists the drinks you’re one ingredient away from and says which one. On the poster, the missing ingredient is struck through so you can improvise — or make a grocery run.

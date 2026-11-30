@@ -58,10 +58,10 @@ python3 tools/build.py && python3 tools/images.py <new-ids>
 - `llms.txt` summarizes the app, the FAQ and every recipe for answer engines.
 - `sitemap.xml` lists every language with alternates.
 
-## Before launch
+## App Store
 
-- Set `APP_STORE` in `tools/build.py` to the App Store URL, then rebuild: the "coming soon" pills become download links. When the app has an
-  App Store ID, consider adding `<meta name="apple-itunes-app" content="app-id=…">` in `head()`.
+- `APP_STORE_ID` in `tools/build.py` sets the download buttons, the `apple-itunes-app` Smart App Banner on every page,
+  and `downloadUrl` in the `MobileApplication` structured data. Setting `APP_STORE = None` turns the buttons back into "coming soon" pills.
 
 ## Preview locally
 

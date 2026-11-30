@@ -31,7 +31,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://dernierverre.app'
-APP_STORE = None  # the App Store URL once the app is published; until then buttons say "coming soon"
+APP_STORE_ID = '6831821663'
+APP_STORE = f'https://apps.apple.com/app/id{APP_STORE_ID}'  # None before launch: buttons then say "coming soon"
 LANGS = ('en', 'fr', 'es')
 PREFIX = {'en': '', 'fr': 'fr/', 'es': 'es/'}
 # Privacy and support pages: their slug in each language (body in src/<page>.<lang>.html)
@@ -283,6 +284,7 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {robots}<meta name="theme-color" content="{theme}">
+<meta name="apple-itunes-app" content="app-id={APP_STORE_ID}">
 {links}<meta property="og:site_name" content="Dernier Verre">
 <meta property="og:type" content="{kind}">
 <meta property="og:url" content="{SITE}{path}">
@@ -522,7 +524,7 @@ for lang in LANGS:
     body = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], HOME)
     app = {'@type': 'MobileApplication', '@id': f'{SITE}/#app', 'name': 'Dernier Verre', 'operatingSystem': 'iOS',
            'applicationCategory': 'LifestyleApplication', 'description': u['home_desc'], 'image': f'{SITE}/assets/icons/icon-1024.png',
-           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'CAD'}, 'author': {'@id': ORG['@id']}, 'publisher': {'@id': ORG['@id']}}
+           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'CAD'}, 'downloadUrl': APP_STORE, 'installUrl': APP_STORE, 'author': {'@id': ORG['@id']}, 'publisher': {'@id': ORG['@id']}}
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebSite', '@id': f'{SITE}/#website', 'url': SITE + '/', 'name': 'Dernier Verre', 'inLanguage': lang, 'publisher': {'@id': ORG['@id']}},
         ORG, app,
@@ -830,7 +832,7 @@ write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 
 # ---------- llms.txt: a plain summary for answer engines ----------
 lines = ['# Dernier Verre', '', f'> {en["home_desc"]}', '',
-         'Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), coming soon to the App Store. It needs no account, works offline, keeps your bar on your phone, '
+         f'Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the App Store ({APP_STORE}). It needs no account, works offline, keeps your bar on your phone, '
          f'and contains {N} cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. '
          'Tick the ingredients you own and the app shows what you can make.', '',
          '## Pages', f'- [Home]({SITE}/): what the app does, FAQ',
