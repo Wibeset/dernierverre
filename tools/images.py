@@ -23,9 +23,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 recipes = json.loads((ROOT / 'data/recipes.json').read_text())
 DATA = {l: json.loads((ROOT / f'data/{l}.json').read_text()) for l in ('en', 'fr', 'es')}
-KICK = {'en': ('Cocktail recipe', 'Coming soon on iPhone', 'One more, perfectly mixed.', 'Every cocktail recipe.', 'recipes'),
-        'fr': ('Recette de cocktail', 'Bientôt sur iPhone', 'Un dernier, parfaitement dosé.', 'Toutes les recettes.', 'recettes'),
-        'es': ('Receta de cóctel', 'Próximamente en iPhone', 'Una más, en su punto justo.', 'Todas las recetas.', 'recetas')}
+KICK = {'en': ('Cocktail recipe', 'Now on iPhone', 'One more, perfectly mixed.', 'Every cocktail recipe.', 'recipes'),
+        'fr': ('Recette de cocktail', 'Maintenant sur iPhone', 'Un dernier, parfaitement dosé.', 'Toutes les recettes.', 'recettes'),
+        'es': ('Receta de cóctel', 'Ya en iPhone', 'Una más, en su punto justo.', 'Todas las recetas.', 'recetas')}
 TMP = Path(tempfile.mkdtemp(prefix='dv-img-'))
 GUIDE_WORD = {'en': 'Guide', 'fr': 'Guide', 'es': 'Guía'}
 def matches(r, m):  # same rules as build.py

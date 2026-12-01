@@ -113,6 +113,10 @@
    "limas"
   ],
   "2 c. à thé": "2 cdtas.",
+  "c. à thé": [
+   "cdta.",
+   "cdtas."
+  ],
   "Pour givrer le verre": "Para escarchar el vaso",
   "Pour rincer le verre": "Para enjuagar el vaso",
   "top": "Completar"
@@ -185,7 +189,13 @@
   "sucre": "Azúcar",
   "worcestershire": "Salsa Worcestershire",
   "tabasco": "Tabasco",
-  "selCeleri": "Sal de apio"
+  "selCeleri": "Sal de apio",
+  "ginSansAlcool": "Ginebra sin alcohol",
+  "amerSansAlcool": "Aperitivo amargo sin alcohol",
+  "mousseuxSansAlcool": "Espumoso sin alcohol",
+  "siropSureau": "Sirope de flor de saúco",
+  "siropCassis": "Sirope de casis",
+  "theNoir": "Té negro preparado"
  },
  "cocktails": {
   "amaretto-sour": {
@@ -728,6 +738,164 @@
     "Cubre con la nata y remueve ligeramente."
    ],
    "garnish": ""
+  },
+  "caesar-sans-alcool": {
+   "name": "Caesar sin alcohol",
+   "tagline": "El brunch canadiense, igual de picante",
+   "description": "Clamato, lima, Worcestershire y Tabasco en un vaso escarchado con sal de apio. Todo lo salado del cóctel nacional canadiense, menos el vodka.",
+   "steps": [
+    "Escarcha el borde del vaso con sal de apio.",
+    "Llena de hielo.",
+    "Añade los ingredientes y remueve."
+   ],
+   "garnish": "Rama de apio y gajo de lima"
+  },
+  "bloody-mary-sans-alcool": {
+   "name": "Bloody Mary sin alcohol",
+   "tagline": "Tomate picante, sin el vodka",
+   "description": "Zumo de tomate, limón, Worcestershire y Tabasco con hielo. Un clásico del brunch que no pierde nada sin vodka: sazónalo a tu gusto.",
+   "steps": [
+    "Mezcla todos los ingredientes en un vaso lleno de hielo.",
+    "Remueve y prueba el punto de sazón."
+   ],
+   "garnish": "Rama de apio"
+  },
+  "gin-tonic-sans-alcool": {
+   "name": "Gin tonic sin alcohol",
+   "tagline": "El ritual del aperitivo, con una ginebra al 0 %",
+   "description": "Una ginebra sin alcohol con tónica y mucho hielo. Los botánicos y el amargor de la tónica mantienen intacto el ritual del aperitivo.",
+   "steps": [
+    "Llena un vaso de hielo.",
+    "Vierte la ginebra sin alcohol y luego la tónica con cuidado.",
+    "Remueve una vez."
+   ],
+   "garnish": "Gajo de lima o rodaja de pepino"
+  },
+  "gimlet-sans-alcool": {
+   "name": "Gimlet sin alcohol",
+   "tagline": "Lima viva y notas de enebro, al 0 %",
+   "description": "Ginebra sin alcohol, zumo de lima y almíbar simple, agitados con fuerza y servidos sin hielo. Vivo, limpio y bien frío, como el original.",
+   "steps": [
+    "Agita con fuerza con hielo.",
+    "Cuela en una copa coupé fría."
+   ],
+   "garnish": "Rodaja de lima"
+  },
+  "french-75-sans-alcool": {
+   "name": "French 75 sin alcohol",
+   "tagline": "Limón y burbujas, igual de festivo al 0 %",
+   "description": "Ginebra sin alcohol, limón y almíbar, agitados y completados con espumoso sin alcohol en copa flauta. Un brindis para todos.",
+   "steps": [
+    "Agita la ginebra sin alcohol, el limón y el sirope con hielo.",
+    "Cuela en una copa flauta.",
+    "Completa con espumoso sin alcohol."
+   ],
+   "garnish": "Tira larga de piel de limón"
+  },
+  "spritz-sans-alcool": {
+   "name": "Spritz sin alcohol",
+   "tagline": "La naranja amarga de las terrazas, al 0 %",
+   "description": "Espumoso sin alcohol, aperitivo amargo sin alcohol y agua con gas en una copa de vino llena de hielo. La misma proporción 3-2-1 que el Aperol spritz.",
+   "steps": [
+    "Llena una copa de vino de hielo.",
+    "Vierte el espumoso, luego el aperitivo amargo y después el agua con gas."
+   ],
+   "garnish": "Rodaja de naranja"
+  },
+  "hugo-sans-alcool": {
+   "name": "Hugo sin alcohol",
+   "tagline": "Saúco, menta y burbujas, sin alcohol",
+   "description": "Sirope de flor de saúco, menta fresca, espumoso sin alcohol y agua con gas. Floral, ligero y hecho para la terraza.",
+   "steps": [
+    "Estruja la menta en la copa.",
+    "Añade hielo, sirope de saúco, espumoso y agua con gas."
+   ],
+   "garnish": "Menta y rodaja de lima"
+  },
+  "kir-sans-alcool": {
+   "name": "Kir sin alcohol",
+   "tagline": "Casis y burbujas para brindar al 0 %",
+   "description": "Un chorrito de sirope de casis completado con espumoso sin alcohol bien frío. Morado intenso en la copa y listo en segundos.",
+   "steps": [
+    "Vierte el sirope de casis en la copa.",
+    "Completa con espumoso sin alcohol bien frío."
+   ],
+   "garnish": null
+  },
+  "mimosa-sans-alcool": {
+   "name": "Mimosa sin alcohol",
+   "tagline": "El brunch con burbujas, para todos",
+   "description": "Zumo de naranja frío y espumoso sin alcohol, mitad y mitad en copa flauta. La bebida de brunch más sencilla, para todos los invitados.",
+   "steps": [
+    "Vierte el zumo de naranja frío en la copa flauta.",
+    "Completa con cuidado con espumoso sin alcohol."
+   ],
+   "garnish": null
+  },
+  "bellini-sans-alcool": {
+   "name": "Bellini sin alcohol",
+   "tagline": "Melocotón blanco y burbujas, sin alcohol",
+   "description": "Puré de melocotón blanco completado con espumoso sin alcohol, removido con suavidad en copa flauta. Suave, afrutado y rosa pálido.",
+   "steps": [
+    "Vierte el puré de melocotón en la copa flauta.",
+    "Añade el espumoso despacio mientras remueves."
+   ],
+   "garnish": null
+  },
+  "margarita-sans-alcool": {
+   "name": "Margarita sin alcohol",
+   "tagline": "Lima, naranja y agave, borde con sal",
+   "description": "Lima, zumo de naranja y sirope de agave, agitados y servidos en una copa con media escarcha de sal. El zumo de naranja sustituye al triple seco.",
+   "steps": [
+    "Escarcha con sal la mitad del borde del vaso.",
+    "Agita con hielo.",
+    "Cuela en el vaso."
+   ],
+   "garnish": "Rodaja de lima"
+  },
+  "cosmopolitan-sans-alcool": {
+   "name": "Cosmopolitan sin alcohol",
+   "tagline": "Arándano y cítricos, rosa y vivo, al 0 %",
+   "description": "Zumo de arándano rojo, naranja y lima con un poco de almíbar, agitados y servidos en copa de martini fría. Rosa, ácido y listo para la fiesta.",
+   "steps": [
+    "Agita con hielo.",
+    "Cuela en una copa de martini fría."
+   ],
+   "garnish": "Piel de naranja"
+  },
+  "espresso-martini-sans-alcool": {
+   "name": "Espresso martini sin alcohol",
+   "tagline": "Toda la espuma del café, sin el vodka",
+   "description": "Un espresso doble y almíbar simple, agitados con fuerza y mucho hielo para una espuma espesa y cremosa. Un toque de sirope de vainilla lo redondea.",
+   "steps": [
+    "Prepara un espresso y déjalo templar.",
+    "Agita con mucha fuerza y mucho hielo.",
+    "Cuela dos veces en una copa coupé para lograr una buena espuma."
+   ],
+   "garnish": "3 granos de café"
+  },
+  "whisky-sour-sans-alcool": {
+   "name": "Whisky sour sin alcohol",
+   "tagline": "El té negro sustituye al bourbon, la espuma se queda",
+   "description": "Té negro cargado, limón y sirope de arce, agitados con clara de huevo. El té aporta los taninos y la profundidad del bourbon; la espuma se queda.",
+   "steps": [
+    "Prepara un té negro bien cargado y déjalo enfriar.",
+    "Agita sin hielo 10 s (si usas clara de huevo).",
+    "Añade hielo y agita 15 s.",
+    "Cuela sobre hielo."
+   ],
+   "garnish": "Cereza y rodaja de naranja"
+  },
+  "pornstar-sans-alcool": {
+   "name": "Pornstar martini sin alcohol",
+   "tagline": "Maracuyá y vainilla, con burbujas aparte",
+   "description": "Maracuyá, piña, lima y vainilla, agitados y servidos en copa, con un poco de espumoso sin alcohol aparte.",
+   "steps": [
+    "Agita todos los ingredientes excepto el espumoso con hielo.",
+    "Cuela en una copa coupé.",
+    "Sirve el espumoso aparte, en un vasito."
+   ],
+   "garnish": "Medio maracuyá"
   }
  }
 }

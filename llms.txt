@@ -1,12 +1,12 @@
 # Dernier Verre
 
-> Dernier Verre is a free iPhone cocktail app: 52 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.
+> Dernier Verre is a free iPhone cocktail app: 67 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.
 
-Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the App Store (https://apps.apple.com/app/id6831821663). It needs no account, works offline, keeps your bar on your phone, and contains 52 cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. Tick the ingredients you own and the app shows what you can make.
+Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the App Store (https://apps.apple.com/app/id6831821663). It needs no account, works offline, keeps your bar on your phone, and contains 67 cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. Tick the ingredients you own and the app shows what you can make.
 
 ## Pages
 - [Home](https://dernierverre.app/): what the app does, FAQ
-- [All 52 cocktail recipes](https://dernierverre.app/cocktails/)
+- [All 67 cocktail recipes](https://dernierverre.app/cocktails/)
 - [Cocktail guides](https://dernierverre.app/guides/)
 - [Support](https://dernierverre.app/support/): contact and help with the app
 - [Privacy policy](https://dernierverre.app/privacy/): no account, no network, your bar stays on your iPhone
@@ -14,13 +14,13 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the
 - [Versión en español](https://dernierverre.app/es/)
 
 ## FAQ
-- **Is Dernier Verre free?** Yes. Dernier Verre is free to download on the App Store for iPhone, with all 52 recipes included.
+- **Is Dernier Verre free?** Yes. Dernier Verre is free to download on the App Store for iPhone, with all 67 recipes included.
 - **When is Dernier Verre available?** Now. Dernier Verre is available on the App Store for iPhone. Every recipe is also on this site.
 - **Do I need an account?** No. There’s nothing to sign up for. Your bar and your favorites are saved on your iPhone and never leave it.
-- **Does it work offline?** Yes. All 52 recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal.
+- **Does it work offline?** Yes. All 67 recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal.
 - **What if I’m missing one ingredient?** My bar lists the drinks you’re one ingredient away from and says which one. On the poster, the missing ingredient is struck through so you can improvise — or make a grocery run.
 - **Millilitres or ounces?** Both. Switch units on any recipe and the app remembers your choice. Quantities scale from one glass to twelve.
-- **Any alcohol-free drinks?** Six of them, from a virgin mojito to a cucumber-basil lemonade. Pick “Alcohol-free” as your starting point and the feed shows only those.
+- **Any alcohol-free drinks?** 21 of them: alcohol-free versions of the classics, from the virgin Caesar to the virgin spritz, plus originals like a cucumber-basil lemonade. Set “I drink” to “Alcohol-free” and the whole app shows only those; each recipe links to its other version.
 - **Why “Dernier Verre”?** It’s French for “last glass” — the one more round you pour when the night is going well. We’d like it to be a good one.
 
 ## Collections
@@ -30,21 +30,21 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the
 - [Rum cocktails](https://dernierverre.app/cocktails/rum/): 7 rum cocktail recipes with exact measures: the mojito, daiquiri, piña colada, mai tai, Cuba libre, Dark 'n' Stormy and caipirinha, in ml and oz.
 - [Tequila cocktails](https://dernierverre.app/cocktails/tequila/): 4 tequila and mezcal cocktail recipes with exact measures: the margarita, Tommy's margarita, paloma and Oaxaca old fashioned, in ml and oz.
 - [Sparkling cocktails](https://dernierverre.app/cocktails/sparkling-wine/): 7 sparkling wine cocktails with exact measures: Aperol spritz, mimosa, bellini, French 75, kir royal, Hugo spritz and more, in ml and oz.
-- [Mocktails](https://dernierverre.app/cocktails/mocktails/): 6 alcohol-free cocktails with exact measures: virgin mojito, ginger mule, virgin colada, Shirley Temple, cucumber-basil lemonade and more.
+- [Mocktails](https://dernierverre.app/cocktails/mocktails/): 21 alcohol-free cocktails with exact measures: virgin mojito, ginger mule, virgin colada, Shirley Temple, cucumber-basil lemonade and more.
 - [Campari cocktails](https://dernierverre.app/cocktails/campari/): What to make with Campari: the Negroni, the Boulevardier and the Americano, with exact measures in ml and oz and tips to tame the bitterness.
 - [Vermouth cocktails](https://dernierverre.app/cocktails/vermouth/): What to make with vermouth: the Manhattan, the Negroni, the dry martini and more, with exact measures in ml and oz and how to store an open bottle.
 - [Ginger beer cocktails](https://dernierverre.app/cocktails/ginger-beer/): What to make with ginger beer: the Moscow mule, the Dark ’n’ Stormy and an alcohol-free mule, with exact measures in ml and oz.
 - [Egg white cocktails](https://dernierverre.app/cocktails/egg-white/): Cocktails with egg white: the whisky sour, pisco sour, Clover Club, gin fizz and amaretto sour. How to dry shake, and a vegan swap with aquafaba.
 - [Triple sec cocktails](https://dernierverre.app/cocktails/triple-sec/): What to make with triple sec or Cointreau: the Margarita, the Cosmopolitan, the Sidecar and the Mai tai, with exact measures in ml and oz.
-- [Mint cocktails](https://dernierverre.app/cocktails/mint/): What to make with fresh mint: the Mojito, the Southside, the Hugo spritz and two alcohol-free drinks, with exact measures in ml and oz.
+- [Mint cocktails](https://dernierverre.app/cocktails/mint/): What to make with fresh mint: the Mojito, the Southside, the Hugo spritz and three alcohol-free drinks, with exact measures in ml and oz.
 - [Holiday cocktails](https://dernierverre.app/cocktails/holiday/): 15 holiday cocktail recipes for Christmas and New Year’s Eve: bubbles for midnight, cozy after-dinner drinks and an alcohol-free option for everyone.
-- [Brunch cocktails](https://dernierverre.app/cocktails/brunch/): 11 brunch cocktail recipes: the mimosa, the Bellini, the Caesar and the Bloody Mary, light spritzes and alcohol-free drinks, with exact measures.
-- [Aperitif cocktails](https://dernierverre.app/cocktails/aperitif/): 21 aperitif cocktail recipes to open an evening: the Negroni, the Americano, the spritz, the martini and crisp sours, with exact measures.
-- [Summer cocktails](https://dernierverre.app/cocktails/summer/): 23 summer cocktail recipes for the patio: mojito, margarita, paloma, spritz, piña colada and alcohol-free coolers, with exact measures.
-- [Winter cocktails](https://dernierverre.app/cocktails/winter/): 11 winter cocktail recipes for cozy nights in: old fashioned, Manhattan, Negroni, Penicillin, whisky sour and white Russian, with exact measures.
-- [After-dinner cocktails](https://dernierverre.app/cocktails/after-dinner/): 7 after-dinner cocktail recipes: the espresso martini, the white Russian, the Sazerac, the sidecar and the old fashioned, with exact measures.
-- [Easy cocktails](https://dernierverre.app/cocktails/easy/): 38 easy cocktail recipes you can make at home in a few minutes, with exact measures in ml and oz: no special skills, no hard-to-find bottles.
-- [3-ingredient cocktails](https://dernierverre.app/cocktails/three-ingredients/): 31 cocktail recipes with three ingredients or fewer, from the Negroni and the daiquiri to the mimosa, with exact measures in ml and oz.
+- [Brunch cocktails](https://dernierverre.app/cocktails/brunch/): 17 brunch cocktail recipes: the mimosa, the Bellini, the Caesar and the Bloody Mary, light spritzes and alcohol-free drinks, with exact measures.
+- [Aperitif cocktails](https://dernierverre.app/cocktails/aperitif/): 28 aperitif cocktail recipes to open an evening: the Negroni, the Americano, the spritz, the martini and crisp sours, with exact measures.
+- [Summer cocktails](https://dernierverre.app/cocktails/summer/): 29 summer cocktail recipes for the patio: mojito, margarita, paloma, spritz, piña colada and alcohol-free coolers, with exact measures.
+- [Winter cocktails](https://dernierverre.app/cocktails/winter/): 12 winter cocktail recipes for cozy nights in: old fashioned, Manhattan, Negroni, Penicillin, whisky sour and white Russian, with exact measures.
+- [After-dinner cocktails](https://dernierverre.app/cocktails/after-dinner/): 8 after-dinner cocktail recipes: the espresso martini, the white Russian, the Sazerac, the sidecar and the old fashioned, with exact measures.
+- [Easy cocktails](https://dernierverre.app/cocktails/easy/): 50 easy cocktail recipes you can make at home in a few minutes, with exact measures in ml and oz: no special skills, no hard-to-find bottles.
+- [3-ingredient cocktails](https://dernierverre.app/cocktails/three-ingredients/): 40 cocktail recipes with three ingredients or fewer, from the Negroni and the daiquiri to the mimosa, with exact measures in ml and oz.
 - [Light cocktails](https://dernierverre.app/cocktails/low-alcohol/): 16 light cocktail recipes, long and refreshing, from the spritz and the Americano to the mimosa and the Paloma, with exact measures in ml and oz.
 
 ## Guides
@@ -67,30 +67,43 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the
 - [Aviation](https://dernierverre.app/cocktails/aviation/): An Aviation is made with 50 ml gin, 10 ml maraschino liqueur, 5 ml crème de violette and 15 ml lemon juice. Shaken and served in a coupe.
 - [Bee's Knees](https://dernierverre.app/cocktails/bees-knees/): A Bee's Knees is made with 50 ml gin, 20 ml lemon juice and 20 ml honey syrup. Shaken and served in a coupe.
 - [Bellini](https://dernierverre.app/cocktails/bellini/): A Bellini is made with 50 ml peach purée and 100 ml prosecco. Built in the glass and served in a flute.
+- [Virgin Bellini](https://dernierverre.app/cocktails/bellini-sans-alcool/): A Virgin Bellini is made with 50 ml peach purée and 100 ml alcohol-free sparkling wine. Built in the glass and served in a flute.
 - [Bloody Mary](https://dernierverre.app/cocktails/bloody-mary/): A Bloody Mary is made with 45 ml vodka, 90 ml tomato juice, 15 ml lemon juice, 2 dashes of Worcestershire sauce and 2 dashes of Tabasco. Built in the glass and served in a highball glass.
+- [Virgin Mary](https://dernierverre.app/cocktails/bloody-mary-sans-alcool/): A Virgin Mary is made with 120 ml tomato juice, 15 ml lemon juice, 2 dashes of Worcestershire sauce and 2 dashes of Tabasco. Built in the glass and served in a highball glass.
 - [Boulevardier](https://dernierverre.app/cocktails/boulevardier/): A Boulevardier is made with 40 ml bourbon, 25 ml Campari and 25 ml sweet vermouth. Stirred and served in an old fashioned glass.
 - [Caesar](https://dernierverre.app/cocktails/caesar/): A Caesar is made with 45 ml vodka, 120 ml Clamato, 10 ml lime juice, 2 dashes of Worcestershire sauce and 2 dashes of Tabasco. Built in the glass and served in a highball glass.
-- [Caipirinha](https://dernierverre.app/cocktails/caipirinha/): A Caipirinha is made with 60 ml cachaça, ½ lime and 2 tsp sugar. Muddled and served in an old fashioned glass.
+- [Virgin Caesar](https://dernierverre.app/cocktails/caesar-sans-alcool/): A Virgin Caesar is made with 150 ml Clamato, 15 ml lime juice, 2 dashes of Worcestershire sauce and 2 dashes of Tabasco. Built in the glass and served in a highball glass.
+- [Caipirinha](https://dernierverre.app/cocktails/caipirinha/): A Caipirinha is made with 60 ml cachaça, ½ lime and 2 tsp of sugar. Muddled and served in an old fashioned glass.
 - [Clover Club](https://dernierverre.app/cocktails/clover-club/): A Clover Club is made with 50 ml gin, 20 ml lemon juice, 15 ml raspberry syrup and 1 egg white. Shaken and served in a coupe.
 - [Cosmopolitan](https://dernierverre.app/cocktails/cosmopolitan/): A Cosmopolitan is made with 40 ml vodka, 15 ml triple sec, 30 ml cranberry juice and 15 ml lime juice. Shaken and served in a martini glass.
+- [Virgin cosmopolitan](https://dernierverre.app/cocktails/cosmopolitan-sans-alcool/): A Virgin cosmopolitan is made with 60 ml cranberry juice, 20 ml orange juice, 15 ml lime juice and 10 ml simple syrup. Shaken and served in a martini glass.
 - [Cuba libre](https://dernierverre.app/cocktails/cuba-libre/): A Cuba libre is made with 50 ml white rum, 120 ml cola and 10 ml lime juice. Built in the glass and served in a highball glass.
 - [Daiquiri](https://dernierverre.app/cocktails/daiquiri/): A Daiquiri is made with 60 ml white rum, 25 ml lime juice and 15 ml simple syrup. Shaken and served in a coupe.
 - [Dark 'n' Stormy](https://dernierverre.app/cocktails/dark-n-stormy/): A Dark 'n' Stormy is made with 100 ml ginger beer, 10 ml lime juice and 60 ml dark rum. Built in the glass and served in a highball glass.
 - [Dry martini](https://dernierverre.app/cocktails/dry-martini/): A Dry martini is made with 60 ml gin and 10 ml dry vermouth. Stirred and served in a martini glass.
 - [Espresso martini](https://dernierverre.app/cocktails/espresso-martini/): An Espresso martini is made with 50 ml vodka, 20 ml coffee liqueur and 30 ml espresso. Shaken and served in a coupe.
+- [Virgin espresso martini](https://dernierverre.app/cocktails/espresso-martini-sans-alcool/): A Virgin espresso martini is made with 60 ml espresso and 15 ml simple syrup. Shaken and served in a coupe.
 - [French 75](https://dernierverre.app/cocktails/french-75/): A French 75 is made with 30 ml gin, 15 ml lemon juice, 10 ml simple syrup and 60 ml champagne or sparkling wine. Shaken and served in a flute.
+- [Virgin French 75](https://dernierverre.app/cocktails/french-75-sans-alcool/): A Virgin French 75 is made with 30 ml non-alcoholic gin, 15 ml lemon juice, 10 ml simple syrup and 60 ml alcohol-free sparkling wine. Shaken and served in a flute.
 - [Gimlet](https://dernierverre.app/cocktails/gimlet/): A Gimlet is made with 60 ml gin, 20 ml lime juice and 15 ml simple syrup. Shaken and served in a coupe.
+- [Virgin gimlet](https://dernierverre.app/cocktails/gimlet-sans-alcool/): A Virgin gimlet is made with 60 ml non-alcoholic gin, 20 ml lime juice and 15 ml simple syrup. Shaken and served in a coupe.
 - [Gin fizz](https://dernierverre.app/cocktails/gin-fizz/): A Gin fizz is made with 50 ml gin, 25 ml lemon juice and 15 ml simple syrup, topped with soda water. Shaken and served in a highball glass.
 - [Gin tonic](https://dernierverre.app/cocktails/gin-tonic/): A Gin tonic is made with 50 ml gin and 150 ml tonic water. Built in the glass and served in a highball glass.
+- [Virgin gin and tonic](https://dernierverre.app/cocktails/gin-tonic-sans-alcool/): A Virgin gin and tonic is made with 50 ml non-alcoholic gin and 150 ml tonic water. Built in the glass and served in a highball glass.
+- [Virgin Hugo](https://dernierverre.app/cocktails/hugo-sans-alcool/): A Virgin Hugo is made with 90 ml alcohol-free sparkling wine, 20 ml elderflower syrup, 30 ml soda water and 4 leaves of fresh mint. Built in the glass and served in a wine glass.
 - [Hugo spritz](https://dernierverre.app/cocktails/hugo/): A Hugo spritz is made with 90 ml prosecco, 20 ml elderflower liqueur, 30 ml soda water and 4 leaves of fresh mint. Built in the glass and served in a wine glass.
 - [Kir royal](https://dernierverre.app/cocktails/kir-royal/): A Kir royal is made with 15 ml crème de cassis and 120 ml champagne or sparkling wine. Built in the glass and served in a flute.
+- [Virgin kir](https://dernierverre.app/cocktails/kir-sans-alcool/): A Virgin kir is made with 15 ml blackcurrant syrup and 120 ml alcohol-free sparkling wine. Built in the glass and served in a flute.
 - [Last Word](https://dernierverre.app/cocktails/last-word/): A Last Word is made with 22.5 ml gin, 22.5 ml Green Chartreuse, 22.5 ml maraschino liqueur and 22.5 ml lime juice. Shaken and served in a coupe.
 - [Cucumber-basil lemonade](https://dernierverre.app/cocktails/limonade-concombre/): A Cucumber-basil lemonade is made with 30 ml lemon juice, 20 ml simple syrup, 3 slices of cucumber and 4 leaves of fresh basil, topped with soda water. Shaken and served in a highball glass.
 - [Mai tai](https://dernierverre.app/cocktails/mai-tai/): A Mai tai is made with 40 ml dark rum, 20 ml white rum, 15 ml triple sec, 15 ml orgeat syrup and 25 ml lime juice. Shaken and served in an old fashioned glass.
 - [Manhattan](https://dernierverre.app/cocktails/manhattan/): A Manhattan is made with 50 ml rye whiskey, 20 ml sweet vermouth and 2 dashes of Angostura bitters. Stirred and served in a coupe.
 - [Margarita](https://dernierverre.app/cocktails/margarita/): A Margarita is made with 50 ml tequila blanco, 20 ml triple sec and 25 ml lime juice. Shaken and served in a coupe.
+- [Virgin margarita](https://dernierverre.app/cocktails/margarita-sans-alcool/): A Virgin margarita is made with 30 ml lime juice, 30 ml orange juice and 15 ml agave syrup. Shaken and served in a coupe.
 - [Mimosa](https://dernierverre.app/cocktails/mimosa/): A Mimosa is made with 75 ml orange juice and 75 ml champagne or sparkling wine. Built in the glass and served in a flute.
+- [Virgin mimosa](https://dernierverre.app/cocktails/mimosa-sans-alcool/): A Virgin mimosa is made with 75 ml orange juice and 75 ml alcohol-free sparkling wine. Built in the glass and served in a flute.
 - [Mojito](https://dernierverre.app/cocktails/mojito/): A Mojito is made with 50 ml white rum, 25 ml lime juice, 20 ml simple syrup and 8 leaves of fresh mint, topped with soda water. Muddled and served in a highball glass.
+- [Virgin mojito](https://dernierverre.app/cocktails/virgin-mojito/): A Virgin mojito is made with 25 ml lime juice, 20 ml simple syrup and 8 leaves of fresh mint, topped with soda water. Muddled and served in a highball glass.
 - [Moscow mule](https://dernierverre.app/cocktails/moscow-mule/): A Moscow mule is made with 50 ml vodka, 15 ml lime juice and 120 ml ginger beer. Built in the glass and served in a copper mug.
 - [Virgin mule](https://dernierverre.app/cocktails/ginger-mule-zero/): A Virgin mule is made with 150 ml ginger beer and 20 ml lime juice. Built in the glass and served in a copper mug.
 - [Negroni](https://dernierverre.app/cocktails/negroni/): A Negroni is made with 30 ml gin, 30 ml Campari and 30 ml sweet vermouth. Stirred and served in an old fashioned glass.
@@ -103,13 +116,15 @@ Dernier Verre is a free iPhone app by Wibeset (Quebec, Canada), available on the
 - [Penicillin](https://dernierverre.app/cocktails/penicillin/): A Penicillin is made with 60 ml scotch, 25 ml lemon juice and 25 ml honey-ginger syrup. Shaken and served in an old fashioned glass.
 - [Pisco sour](https://dernierverre.app/cocktails/pisco-sour/): A Pisco sour is made with 60 ml pisco, 30 ml lime juice, 20 ml simple syrup and 1 egg white. Shaken and served in a coupe.
 - [Piña colada](https://dernierverre.app/cocktails/pina-colada/): A Piña colada is made with 50 ml white rum, 30 ml coconut cream and 90 ml pineapple juice. Blended and served in a tiki glass.
+- [Virgin colada](https://dernierverre.app/cocktails/virgin-colada/): A Virgin colada is made with 45 ml coconut cream and 120 ml pineapple juice. Blended and served in a tiki glass.
 - [Pornstar martini](https://dernierverre.app/cocktails/pornstar-martini/): A Pornstar martini is made with 45 ml vodka, 30 ml passion fruit purée, 15 ml lime juice and 15 ml vanilla syrup. Shaken and served in a coupe.
+- [Virgin pornstar martini](https://dernierverre.app/cocktails/pornstar-sans-alcool/): A Virgin pornstar martini is made with 45 ml passion fruit purée, 30 ml pineapple juice, 15 ml lime juice and 15 ml vanilla syrup. Shaken and served in a coupe.
 - [Sazerac](https://dernierverre.app/cocktails/sazerac/): A Sazerac is made with 60 ml rye whiskey, 7.5 ml simple syrup and 3 dashes of Peychaud's bitters. Stirred and served in an old fashioned glass.
 - [Shirley Temple](https://dernierverre.app/cocktails/shirley-temple/): A Shirley Temple is made with 180 ml ginger ale and 15 ml grenadine. Built in the glass and served in a highball glass.
 - [Sidecar](https://dernierverre.app/cocktails/sidecar/): A Sidecar is made with 50 ml cognac, 20 ml triple sec and 20 ml lemon juice. Shaken and served in a coupe.
 - [Southside](https://dernierverre.app/cocktails/southside/): A Southside is made with 50 ml gin, 25 ml lime juice, 15 ml simple syrup and 6 leaves of fresh mint. Shaken and served in a coupe.
+- [Virgin spritz](https://dernierverre.app/cocktails/spritz-sans-alcool/): A Virgin spritz is made with 90 ml alcohol-free sparkling wine, 60 ml non-alcoholic bitter apéritif and 30 ml soda water. Built in the glass and served in a wine glass.
 - [Tommy's margarita](https://dernierverre.app/cocktails/tommys-margarita/): A Tommy's margarita is made with 60 ml tequila blanco, 30 ml lime juice and 15 ml agave syrup. Shaken and served in an old fashioned glass.
-- [Virgin colada](https://dernierverre.app/cocktails/virgin-colada/): A Virgin colada is made with 45 ml coconut cream and 120 ml pineapple juice. Blended and served in a tiki glass.
-- [Virgin mojito](https://dernierverre.app/cocktails/virgin-mojito/): A Virgin mojito is made with 25 ml lime juice, 20 ml simple syrup and 8 leaves of fresh mint, topped with soda water. Muddled and served in a highball glass.
 - [Whisky sour](https://dernierverre.app/cocktails/whisky-sour/): A Whisky sour is made with 50 ml bourbon, 25 ml lemon juice and 20 ml simple syrup. Shaken and served in an old fashioned glass.
+- [Virgin whisky sour](https://dernierverre.app/cocktails/whisky-sour-sans-alcool/): A Virgin whisky sour is made with 60 ml brewed black tea, 25 ml lemon juice and 20 ml maple syrup. Shaken and served in an old fashioned glass.
 - [White Russian](https://dernierverre.app/cocktails/white-russian/): A White Russian is made with 50 ml vodka, 20 ml coffee liqueur and 30 ml cream. Built in the glass and served in an old fashioned glass.

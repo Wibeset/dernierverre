@@ -113,6 +113,10 @@
    "limes"
   ],
   "2 c. à thé": "2 tsp",
+  "c. à thé": [
+   "tsp",
+   "tsp"
+  ],
   "Pour givrer le verre": "To rim the glass",
   "Pour rincer le verre": "To rinse the glass",
   "top": "Top up"
@@ -185,7 +189,13 @@
   "sucre": "Sugar",
   "worcestershire": "Worcestershire sauce",
   "tabasco": "Tabasco",
-  "selCeleri": "Celery salt"
+  "selCeleri": "Celery salt",
+  "ginSansAlcool": "Non-alcoholic gin",
+  "amerSansAlcool": "Non-alcoholic bitter apéritif",
+  "mousseuxSansAlcool": "Alcohol-free sparkling wine",
+  "siropSureau": "Elderflower syrup",
+  "siropCassis": "Blackcurrant syrup",
+  "theNoir": "Brewed black tea"
  },
  "cocktails": {
   "amaretto-sour": {
@@ -652,7 +662,8 @@
     "Blend with a cup of ice.",
     "Pour into a tall glass."
    ],
-   "garnish": "Pineapple chunk"
+   "garnish": "Pineapple chunk",
+   "name": "Virgin colada"
   },
   "virgin-mojito": {
    "tagline": "All the freshness of a mojito, no alcohol",
@@ -661,7 +672,8 @@
     "Gently press the mint with the syrup and lime.",
     "Fill with crushed ice and top up with soda water."
    ],
-   "garnish": "Mint sprig"
+   "garnish": "Mint sprig",
+   "name": "Virgin mojito"
   },
   "whisky-sour": {
    "tagline": "Tart, silky and comforting",
@@ -681,6 +693,164 @@
     "Float the cream on top and stir lightly."
    ],
    "garnish": null
+  },
+  "caesar-sans-alcool": {
+   "name": "Virgin Caesar",
+   "tagline": "The Canadian brunch, just as spicy",
+   "description": "Clamato, lime, Worcestershire and Tabasco in a celery-salt-rimmed glass. Everything savoury about Canada's national cocktail, minus the vodka.",
+   "steps": [
+    "Rim the glass with celery salt.",
+    "Fill with ice.",
+    "Add the ingredients and stir."
+   ],
+   "garnish": "Celery stalk and lime wedge"
+  },
+  "bloody-mary-sans-alcool": {
+   "name": "Virgin Mary",
+   "tagline": "Spicy tomato, minus the vodka",
+   "description": "Tomato juice, lemon, Worcestershire and Tabasco over ice. A brunch classic that loses nothing without the vodka: season it to taste.",
+   "steps": [
+    "Combine all the ingredients in a glass filled with ice.",
+    "Stir and taste for seasoning."
+   ],
+   "garnish": "Celery stalk"
+  },
+  "gin-tonic-sans-alcool": {
+   "name": "Virgin gin and tonic",
+   "tagline": "The aperitif ritual, with a 0% gin",
+   "description": "A non-alcoholic gin topped with tonic over plenty of ice. The botanicals and the bitterness of the tonic keep the ritual of the apéritif intact.",
+   "steps": [
+    "Fill a glass with ice.",
+    "Pour the non-alcoholic gin, then the tonic gently.",
+    "Stir once."
+   ],
+   "garnish": "Lime wedge or cucumber slice"
+  },
+  "gimlet-sans-alcool": {
+   "name": "Virgin gimlet",
+   "tagline": "Bright lime and juniper notes, at 0%",
+   "description": "Non-alcoholic gin, lime juice and simple syrup, shaken hard and served straight up. Sharp, clean and cold, like the original.",
+   "steps": [
+    "Shake hard with ice.",
+    "Strain into a chilled coupe."
+   ],
+   "garnish": "Lime wheel"
+  },
+  "french-75-sans-alcool": {
+   "name": "Virgin French 75",
+   "tagline": "Lemon and bubbles, just as festive at 0%",
+   "description": "Non-alcoholic gin, lemon and syrup, shaken and topped with alcohol-free sparkling wine in a flute. A toast that everyone can raise.",
+   "steps": [
+    "Shake the non-alcoholic gin, lemon and syrup with ice.",
+    "Strain into a flute.",
+    "Top with non-alcoholic sparkling."
+   ],
+   "garnish": "Long lemon twist"
+  },
+  "spritz-sans-alcool": {
+   "name": "Virgin spritz",
+   "tagline": "The bitter orange of patio season, at 0%",
+   "description": "Alcohol-free sparkling wine, a non-alcoholic bitter apéritif and soda water in a wine glass full of ice. The same 3-2-1 build as the Aperol spritz.",
+   "steps": [
+    "Fill a wine glass with ice.",
+    "Pour the sparkling, then the bitter aperitif, then the soda water."
+   ],
+   "garnish": "Orange slice"
+  },
+  "hugo-sans-alcool": {
+   "name": "Virgin Hugo",
+   "tagline": "Elderflower, mint and bubbles, alcohol-free",
+   "description": "Elderflower syrup, fresh mint, alcohol-free sparkling wine and soda water. Floral, light and made for the patio.",
+   "steps": [
+    "Bruise the mint in the glass.",
+    "Add ice, elderflower syrup, sparkling and soda water."
+   ],
+   "garnish": "Mint and lime wheel"
+  },
+  "kir-sans-alcool": {
+   "name": "Virgin kir",
+   "tagline": "Blackcurrant and bubbles for a 0% toast",
+   "description": "A spoonful of blackcurrant syrup topped with well-chilled alcohol-free sparkling wine. Deep purple in the glass and ready in seconds.",
+   "steps": [
+    "Pour the blackcurrant syrup into the flute.",
+    "Top with well-chilled non-alcoholic sparkling."
+   ],
+   "garnish": null
+  },
+  "mimosa-sans-alcool": {
+   "name": "Virgin mimosa",
+   "tagline": "Sparkling brunch, for everyone",
+   "description": "Cold orange juice and alcohol-free sparkling wine, half and half in a flute. The easiest brunch drink there is, for every guest at the table.",
+   "steps": [
+    "Pour the cold orange juice into the flute.",
+    "Gently top with non-alcoholic sparkling."
+   ],
+   "garnish": null
+  },
+  "bellini-sans-alcool": {
+   "name": "Virgin Bellini",
+   "tagline": "White peach and bubbles, alcohol-free",
+   "description": "White peach purée topped with alcohol-free sparkling wine, stirred gently in a flute. Soft, fruity and pale pink.",
+   "steps": [
+    "Pour the peach purée into the flute.",
+    "Add the sparkling slowly while stirring."
+   ],
+   "garnish": null
+  },
+  "margarita-sans-alcool": {
+   "name": "Virgin margarita",
+   "tagline": "Lime, orange and agave, salted rim",
+   "description": "Lime, orange juice and agave syrup, shaken and served in a half-salted glass. The orange juice stands in for the triple sec.",
+   "steps": [
+    "Rim half the glass with salt.",
+    "Shake with ice.",
+    "Strain into the glass."
+   ],
+   "garnish": "Lime wheel"
+  },
+  "cosmopolitan-sans-alcool": {
+   "name": "Virgin cosmopolitan",
+   "tagline": "Cranberry and citrus, pink and bright, at 0%",
+   "description": "Cranberry, orange and lime juice with a little syrup, shaken and served in a chilled martini glass. Pink, tart and party-ready.",
+   "steps": [
+    "Shake with ice.",
+    "Strain into a chilled martini glass."
+   ],
+   "garnish": "Orange twist"
+  },
+  "espresso-martini-sans-alcool": {
+   "name": "Virgin espresso martini",
+   "tagline": "All the coffee foam, minus the vodka",
+   "description": "A double espresso and simple syrup, shaken hard with lots of ice for a thick, creamy foam. A splash of vanilla syrup rounds it out.",
+   "steps": [
+    "Make an espresso and let it cool slightly.",
+    "Shake very hard with plenty of ice.",
+    "Double strain into a coupe for a nice foam."
+   ],
+   "garnish": "3 coffee beans"
+  },
+  "whisky-sour-sans-alcool": {
+   "name": "Virgin whisky sour",
+   "tagline": "Black tea stands in for bourbon, the foam stays",
+   "description": "Strong black tea, lemon and maple syrup, shaken with an egg white. The tea brings the tannins and depth of the bourbon; the foam stays.",
+   "steps": [
+    "Brew a strong black tea and let it cool.",
+    "Shake without ice for 10 s (if using egg white).",
+    "Add ice and shake for 15 s.",
+    "Strain over ice."
+   ],
+   "garnish": "Cherry and orange slice"
+  },
+  "pornstar-sans-alcool": {
+   "name": "Virgin pornstar martini",
+   "tagline": "Passion fruit and vanilla, bubbles on the side",
+   "description": "Passion fruit, pineapple, lime and vanilla, shaken and served in a coupe, with a little alcohol-free sparkling wine on the side.",
+   "steps": [
+    "Shake all ingredients except the sparkling with ice.",
+    "Strain into a coupe.",
+    "Serve the sparkling on the side, in a small glass."
+   ],
+   "garnish": "Half a passion fruit"
   }
  }
 }

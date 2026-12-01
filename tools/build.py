@@ -84,6 +84,11 @@ def cocktails(lang):
     return out
 C = {lang: cocktails(lang) for lang in LANGS}
 BYID = {lang: {c['id']: c for c in C[lang]} for lang in LANGS}
+# Each alcohol-free version and its original link to each other.
+TWIN = {r['original']: r['id'] for r in recipes if r.get('original')}
+TWIN.update({v: k for k, v in list(TWIN.items())})
+for k in TWIN:
+    if k not in BYID['en']: raise SystemExit(f'{k}: linked alcohol-free version or original not found')
 
 # ---------- collections (data/collections/*.json) and guides (data/guides/*.json) ----------
 # A collection is a filtered list of recipes with its own copy: /cocktails/<slug>/ in each language.
@@ -565,6 +570,9 @@ for lang in LANGS:
         links = chips([(x[lang]['nav'], f'{home}cocktails/{x["slug"][lang]}/') for x in IN_COLLS[c['id']]]
                       + [(x[lang]['nav'], f'{home}{GDIR[lang]}/{x["slug"][lang]}/') for x in IN_GUIDES[c['id']]])
         links = f'<nav class="c-links" aria-label="{u["in_recipe"]}"><p class="kicker">{u["in_recipe"]}</p><div class="chips">{links}</div></nav>' if links else ''
+        twin = BYID[lang].get(TWIN.get(c['id']))
+        twin = (f'<p class="r-twin"><a class="chip" href="{home}cocktails/{twin["id"]}/">'
+                + e(u['twin_free' if twin['base'] == 'sansAlcool' else 'twin_original'].format(name=twin['name'])) + ' →</a></p>') if twin else ''
         more_link = (f'{home}cocktails/{bcoll["slug"][lang]}/', u['coll_all'].format(name=bcoll[lang]['nav'])) if bcoll else (f'{home}cocktails/', u['all_n'].format(n=N))
 
         facts = ''.join(f'<div class="fact"><p class="kicker">{k}</p><p class="poster">{e(v)}</p></div>' for k, v in [
@@ -601,6 +609,7 @@ for lang in LANGS:
     </header>
     <p class="r-answer">{e(s1)} {e(s2)}</p>
     <p class="r-desc">{e(c["description"])}</p>
+    {twin}
     {links}
   </div>
 

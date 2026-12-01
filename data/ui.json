@@ -14,9 +14,9 @@
   "tagline": "One more, perfectly mixed.",
   "credit": "Made with <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">love</span> by <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> in Quebec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "Please drink responsibly. Never drink and drive.",
-  "home_title": "Dernier Verre — Free cocktail app with 52 recipes for iPhone",
-  "home_desc": "Dernier Verre is a free iPhone cocktail app: 52 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.",
-  "hero_tag": "Free · iPhone · 52 recipes",
+  "home_title": "Dernier Verre — Free cocktail app with 67 recipes for iPhone",
+  "home_desc": "Dernier Verre is a free iPhone cocktail app: 67 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.",
+  "hero_tag": "Free · iPhone · 67 recipes",
   "hero_h1": "<span>One more,</span><span>perfectly</span><span>mixed.</span>",
   "hero_lead": "Dernier Verre turns what’s already in your cabinet into tonight’s cocktail. Swipe through full-screen posters, tick what’s in your bar, and mix with exact measures.",
   "cta_download": "Download on the App Store",
@@ -57,7 +57,7 @@
   "f6_d": "Heart the keepers. Send a full recipe — ingredients, steps, garnish — to whoever’s pouring.",
   "lib_count": "{n} posters",
   "lib_h2": "{n} classics. <em>Zero filler.</em>",
-  "lib_lead": "From the Negroni to the Caesar, with six alcohol-free drinks so nobody holds an empty glass.",
+  "lib_lead": "From the Negroni to the Caesar, with 21 alcohol-free drinks so nobody holds an empty glass.",
   "lib_filter_label": "Filter by spirit",
   "facts_label": "Privacy",
   "fact1": "No account",
@@ -68,7 +68,7 @@
   "faq": [
    [
     "Is Dernier Verre free?",
-    "Yes. Dernier Verre is free to download on the App Store for iPhone, with all 52 recipes included."
+    "Yes. Dernier Verre is free to download on the App Store for iPhone, with all 67 recipes included."
    ],
    [
     "When is Dernier Verre available?",
@@ -80,7 +80,7 @@
    ],
    [
     "Does it work offline?",
-    "Yes. All 52 recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal."
+    "Yes. All 67 recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal."
    ],
    [
     "What if I’m missing one ingredient?",
@@ -92,7 +92,7 @@
    ],
    [
     "Any alcohol-free drinks?",
-    "Six of them, from a virgin mojito to a cucumber-basil lemonade. Pick “Alcohol-free” as your starting point and the feed shows only those."
+    "21 of them: alcohol-free versions of the classics, from the virgin Caesar to the virgin spritz, plus originals like a cucumber-basil lemonade. Set “I drink” to “Alcohol-free” and the whole app shows only those; each recipe links to its other version."
    ],
    [
     "Why “Dernier Verre”?",
@@ -100,7 +100,7 @@
    ]
   ],
   "final_h2": "Your next favorite cocktail.",
-  "final_lead": "Now on the App Store for iPhone — free, with all 52 recipes.",
+  "final_lead": "Now on the App Store for iPhone — free, with all 67 recipes.",
   "thats_all": "That’s all.",
   "cant_choose": "Can’t choose? Let chance pick.",
   "surprise_me": "Surprise me →",
@@ -149,6 +149,8 @@
   "download_short": "Download",
   "more_with": "More with {base}",
   "also_like": "You might also like",
+  "twin_free": "Alcohol-free version: {name}",
+  "twin_original": "With alcohol: {name}",
   "all_n": "All {n} recipes →",
   "prev": "← Previous",
   "next": "Next →",
@@ -226,7 +228,7 @@
    ],
    [
     "Is Dernier Verre free?",
-    "Yes, with all 52 recipes, no ads and no account."
+    "Yes, with all 67 recipes, no ads and no account."
    ]
   ],
   "ads_label": "From the same makers",
@@ -282,9 +284,9 @@
   "tagline": "Un dernier, parfaitement dosé.",
   "credit": "Fait avec <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">amour</span> par <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> au Québec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "La modération a bien meilleur goût. Ne conduisez jamais après avoir bu.",
-  "home_title": "Dernier Verre — App de cocktails gratuite, 52 recettes pour iPhone",
-  "home_desc": "Dernier Verre, app de cocktails gratuite pour iPhone : 52 recettes classiques en affiches plein écran. Cochez votre bar, voyez quoi servir.",
-  "hero_tag": "Gratuit · iPhone · 52 recettes",
+  "home_title": "Dernier Verre — App de cocktails gratuite, 67 recettes pour iPhone",
+  "home_desc": "Dernier Verre, app de cocktails gratuite pour iPhone : 67 recettes classiques en affiches plein écran. Cochez votre bar, voyez quoi servir.",
+  "hero_tag": "Gratuit · iPhone · 67 recettes",
   "hero_h1": "<span>Un dernier,</span><span>parfaitement</span><span>dosé.</span>",
   "hero_lead": "Dernier Verre transforme ce qu’il y a déjà dans votre armoire en cocktail de ce soir. Faites défiler des affiches plein écran, cochez votre bar et dosez au millilitre près.",
   "cta_download": "Télécharger sur l’App Store",
@@ -325,7 +327,7 @@
   "f6_d": "Gardez vos coups de cœur. Envoyez la recette complète — ingrédients, étapes, garniture — à qui fait le service.",
   "lib_count": "{n} affiches",
   "lib_h2": "{n} classiques. <em>Zéro remplissage.</em>",
-  "lib_lead": "Du Negroni au Caesar, avec six boissons sans alcool pour que personne n’ait le verre vide.",
+  "lib_lead": "Du Negroni au Caesar, avec 21 boissons sans alcool pour que personne n’ait le verre vide.",
   "lib_filter_label": "Filtrer par alcool",
   "facts_label": "Confidentialité",
   "fact1": "Sans compte",
@@ -336,7 +338,7 @@
   "faq": [
    [
     "Dernier Verre est-il gratuit?",
-    "Oui. Dernier Verre est offert gratuitement sur l’App Store pour iPhone, avec les 52 recettes incluses."
+    "Oui. Dernier Verre est offert gratuitement sur l’App Store pour iPhone, avec les 67 recettes incluses."
    ],
    [
     "Quand Dernier Verre sera-t-il disponible?",
@@ -348,7 +350,7 @@
    ],
    [
     "L’app fonctionne-t-elle hors ligne?",
-    "Oui. Les 52 recettes sont intégrées à l’app : elle fonctionne au chalet, sur le bateau ou dans un bar au sous-sol sans réseau."
+    "Oui. Les 67 recettes sont intégrées à l’app : elle fonctionne au chalet, sur le bateau ou dans un bar au sous-sol sans réseau."
    ],
    [
     "Et s’il me manque un ingrédient?",
@@ -360,7 +362,7 @@
    ],
    [
     "Y a-t-il des boissons sans alcool?",
-    "Six, du virgin mojito à la limonade concombre-basilic. Choisissez « Sans alcool » comme point de départ et le fil n’affiche que celles-là."
+    "21 : des versions sans alcool des classiques, du Caesar au Spritz, et des créations comme la limonade concombre-basilic. Réglez « Je bois » sur « Sans alcool » et toute l’app n’affiche que celles-là; chaque recette mène à son autre version."
    ],
    [
     "Pourquoi « Dernier Verre »?",
@@ -368,7 +370,7 @@
    ]
   ],
   "final_h2": "Votre prochain cocktail préféré.",
-  "final_lead": "Maintenant sur l’App Store pour iPhone — gratuite, avec les 52 recettes.",
+  "final_lead": "Maintenant sur l’App Store pour iPhone — gratuite, avec les 67 recettes.",
   "thats_all": "C’est tout.",
   "cant_choose": "Vous hésitez? Laissez le hasard choisir.",
   "surprise_me": "Surprends-moi →",
@@ -417,6 +419,8 @@
   "download_short": "Télécharger",
   "more_with": "Autres recettes · {base}",
   "also_like": "À essayer aussi",
+  "twin_free": "Version sans alcool : {name}",
+  "twin_original": "Avec alcool : {name}",
   "all_n": "Les {n} recettes →",
   "prev": "← Précédent",
   "next": "Suivant →",
@@ -494,7 +498,7 @@
    ],
    [
     "Dernier Verre est-il gratuit?",
-    "Oui, avec les 52 recettes, sans publicité et sans compte."
+    "Oui, avec les 67 recettes, sans publicité et sans compte."
    ]
   ],
   "ads_label": "Des mêmes créateurs",
@@ -550,9 +554,9 @@
   "tagline": "Una más, en su punto justo.",
   "credit": "Hecho con <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">amor</span> por <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> en Quebec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "Bebe con moderación. Si bebes, no conduzcas.",
-  "home_title": "Dernier Verre — App de cócteles gratis con 52 recetas para iPhone",
-  "home_desc": "Dernier Verre, la app de cócteles gratis para iPhone: 52 recetas clásicas en pósteres a pantalla completa. Marca tu bar y mira qué preparar.",
-  "hero_tag": "Gratis · iPhone · 52 recetas",
+  "home_title": "Dernier Verre — App de cócteles gratis con 67 recetas para iPhone",
+  "home_desc": "Dernier Verre, la app de cócteles gratis para iPhone: 67 recetas clásicas en pósteres a pantalla completa. Marca tu bar y mira qué preparar.",
+  "hero_tag": "Gratis · iPhone · 67 recetas",
   "hero_h1": "<span>Una más,</span><span>en su punto</span><span>justo.</span>",
   "hero_lead": "Dernier Verre convierte lo que ya tienes en el mueble bar en el cóctel de esta noche. Desliza pósteres a pantalla completa, marca lo que hay en tu bar y prepara con medidas exactas.",
   "cta_download": "Descárgala en el App Store",
@@ -593,7 +597,7 @@
   "f6_d": "Guarda tus preferidos con un corazón. Envía la receta completa —ingredientes, pasos, decoración— a quien esté sirviendo.",
   "lib_count": "{n} pósteres",
   "lib_h2": "{n} clásicos. <em>Cero relleno.</em>",
-  "lib_lead": "Del Negroni al Caesar, con seis bebidas sin alcohol para que nadie se quede con el vaso vacío.",
+  "lib_lead": "Del Negroni al Caesar, con 21 bebidas sin alcohol para que nadie se quede con el vaso vacío.",
   "lib_filter_label": "Filtrar por alcohol",
   "facts_label": "Privacidad",
   "fact1": "Sin cuenta",
@@ -604,7 +608,7 @@
   "faq": [
    [
     "¿Dernier Verre es gratis?",
-    "Sí. Dernier Verre se descarga gratis en el App Store para iPhone, con las 52 recetas incluidas."
+    "Sí. Dernier Verre se descarga gratis en el App Store para iPhone, con las 67 recetas incluidas."
    ],
    [
     "¿Cuándo estará disponible Dernier Verre?",
@@ -616,7 +620,7 @@
    ],
    [
     "¿Funciona sin conexión?",
-    "Sí. Las 52 recetas están integradas en la app, así que funciona en la casa de campo, en el barco o en un bar de sótano sin cobertura."
+    "Sí. Las 67 recetas están integradas en la app, así que funciona en la casa de campo, en el barco o en un bar de sótano sin cobertura."
    ],
    [
     "¿Y si me falta un ingrediente?",
@@ -628,7 +632,7 @@
    ],
    [
     "¿Hay bebidas sin alcohol?",
-    "Seis, del mojito sin alcohol a la limonada de pepino y albahaca. Elige «Sin alcohol» como punto de partida y el feed mostrará solo esas."
+    "21: versiones sin alcohol de los clásicos, del Caesar al Spritz, y creaciones como la limonada de pepino y albahaca. Pon «Bebo» en «Sin alcohol» y toda la app mostrará solo esas; cada receta enlaza con su otra versión."
    ],
    [
     "¿Por qué «Dernier Verre»?",
@@ -636,7 +640,7 @@
    ]
   ],
   "final_h2": "Tu próximo cóctel favorito.",
-  "final_lead": "Ya en el App Store para iPhone: gratis, con las 52 recetas.",
+  "final_lead": "Ya en el App Store para iPhone: gratis, con las 67 recetas.",
   "thats_all": "Eso es todo.",
   "cant_choose": "¿No sabes cuál elegir? Deja que decida el azar.",
   "surprise_me": "Sorpréndeme →",
@@ -685,6 +689,8 @@
   "download_short": "Descargar",
   "more_with": "Más recetas · {base}",
   "also_like": "También te puede gustar",
+  "twin_free": "Versión sin alcohol: {name}",
+  "twin_original": "Con alcohol: {name}",
   "all_n": "Las {n} recetas →",
   "prev": "← Anterior",
   "next": "Siguiente →",
@@ -762,7 +768,7 @@
    ],
    [
     "¿Dernier Verre es gratis?",
-    "Sí, con las 52 recetas, sin anuncios y sin cuenta."
+    "Sí, con las 67 recetas, sin anuncios y sin cuenta."
    ]
   ],
   "ads_label": "De los mismos creadores",

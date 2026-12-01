@@ -241,6 +241,41 @@
   "garnish": null
  },
  {
+  "id": "bellini-sans-alcool",
+  "name": "Bellini sans alcool",
+  "tagline": "Pêche blanche et bulles, sans alcool",
+  "base": "sansAlcool",
+  "flavors": [
+   "fruite",
+   "petillant"
+  ],
+  "occasions": [
+   "brunch",
+   "apero"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "flute",
+  "color": "#FFD4B5",
+  "ingredients": [
+   {
+    "id": "peche",
+    "ml": 50.0
+   },
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 100.0
+   }
+  ],
+  "steps": [
+   "Verser la purée de pêche dans la flûte.",
+   "Ajouter le mousseux doucement en remuant."
+  ],
+  "garnish": null,
+  "original": "bellini"
+ },
+ {
   "id": "bloody-mary",
   "name": "Bloody Mary",
   "tagline": "Tomate épicée, l'incontournable du brunch",
@@ -291,6 +326,55 @@
    "Remuer et goûter l'assaisonnement."
   ],
   "garnish": "Branche de céleri"
+ },
+ {
+  "id": "bloody-mary-sans-alcool",
+  "name": "Bloody Mary sans alcool",
+  "tagline": "Tomate épicée, sans la vodka",
+  "base": "sansAlcool",
+  "flavors": [
+   "epice"
+  ],
+  "occasions": [
+   "brunch"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "highball",
+  "color": "#B8312F",
+  "ingredients": [
+   {
+    "id": "jusTomate",
+    "ml": 120.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 15.0
+   },
+   {
+    "id": "worcestershire",
+    "count": 2.0,
+    "unit": "trait"
+   },
+   {
+    "id": "tabasco",
+    "count": 2.0,
+    "unit": "trait"
+   },
+   {
+    "id": "sel",
+    "count": 1.0,
+    "unit": "pincée",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Mélanger tous les ingrédients dans un verre rempli de glace.",
+   "Remuer et goûter l'assaisonnement."
+  ],
+  "garnish": "Branche de céleri",
+  "original": "bloody-mary"
  },
  {
   "id": "boulevardier",
@@ -384,6 +468,56 @@
   "garnish": "Branche de céleri et quartier de lime"
  },
  {
+  "id": "caesar-sans-alcool",
+  "name": "Caesar sans alcool",
+  "tagline": "Le brunch canadien, tout aussi relevé",
+  "base": "sansAlcool",
+  "flavors": [
+   "epice",
+   "agrumes"
+  ],
+  "occasions": [
+   "brunch",
+   "terrasse"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "highball",
+  "color": "#C8453E",
+  "ingredients": [
+   {
+    "id": "clamato",
+    "ml": 150.0
+   },
+   {
+    "id": "jusLime",
+    "ml": 15.0
+   },
+   {
+    "id": "worcestershire",
+    "count": 2.0,
+    "unit": "trait"
+   },
+   {
+    "id": "tabasco",
+    "count": 2.0,
+    "unit": "trait"
+   },
+   {
+    "id": "selCeleri",
+    "text": "Pour givrer le verre"
+   }
+  ],
+  "steps": [
+   "Givrer le bord du verre au sel de céleri.",
+   "Remplir de glace.",
+   "Ajouter les ingrédients et remuer."
+  ],
+  "garnish": "Branche de céleri et quartier de lime",
+  "original": "caesar"
+ },
+ {
   "id": "caipirinha",
   "name": "Caïpirinha",
   "tagline": "Le cocktail national du Brésil",
@@ -413,7 +547,8 @@
    },
    {
     "id": "sucre",
-    "text": "2 c. à thé"
+    "count": 2.0,
+    "unit": "c. à thé"
    }
   ],
   "steps": [
@@ -509,6 +644,49 @@
    "Filtrer dans un verre à martini froid."
   ],
   "garnish": "Zeste d'orange"
+ },
+ {
+  "id": "cosmopolitan-sans-alcool",
+  "name": "Cosmopolitan sans alcool",
+  "tagline": "Canneberge et agrumes, rose et vif, à 0 %",
+  "base": "sansAlcool",
+  "flavors": [
+   "fruite",
+   "agrumes"
+  ],
+  "occasions": [
+   "fete",
+   "apero"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "shaker",
+  "glass": "martini",
+  "color": "#E8697A",
+  "ingredients": [
+   {
+    "id": "jusCanneberge",
+    "ml": 60.0
+   },
+   {
+    "id": "jusOrange",
+    "ml": 20.0
+   },
+   {
+    "id": "jusLime",
+    "ml": 15.0
+   },
+   {
+    "id": "sirop",
+    "ml": 10.0
+   }
+  ],
+  "steps": [
+   "Secouer avec de la glace.",
+   "Filtrer dans un verre à martini froid."
+  ],
+  "garnish": "Zeste d'orange",
+  "original": "cosmopolitan"
  },
  {
   "id": "cuba-libre",
@@ -707,6 +885,47 @@
   "garnish": "3 grains de café"
  },
  {
+  "id": "espresso-martini-sans-alcool",
+  "name": "Espresso martini sans alcool",
+  "tagline": "Toute la mousse du café, sans la vodka",
+  "base": "sansAlcool",
+  "flavors": [
+   "cremeux",
+   "sucre"
+  ],
+  "occasions": [
+   "fete",
+   "digestif"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "moyen",
+  "method": "shaker",
+  "glass": "coupe",
+  "color": "#5C3A28",
+  "ingredients": [
+   {
+    "id": "espresso",
+    "ml": 60.0
+   },
+   {
+    "id": "sirop",
+    "ml": 15.0
+   },
+   {
+    "id": "vanille",
+    "ml": 10.0,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Préparer un espresso et le laisser tiédir.",
+   "Secouer très vigoureusement avec beaucoup de glace.",
+   "Double filtrer dans une coupe pour obtenir une belle mousse."
+  ],
+  "garnish": "3 grains de café",
+  "original": "espresso-martini"
+ },
+ {
   "id": "french-75",
   "name": "French 75",
   "tagline": "Gin, citron et bulles : chic et festif",
@@ -750,6 +969,50 @@
   "garnish": "Long zeste de citron"
  },
  {
+  "id": "french-75-sans-alcool",
+  "name": "French 75 sans alcool",
+  "tagline": "Citron et bulles, aussi festif à 0 %",
+  "base": "sansAlcool",
+  "flavors": [
+   "agrumes",
+   "petillant"
+  ],
+  "occasions": [
+   "fete",
+   "brunch"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "shaker",
+  "glass": "flute",
+  "color": "#F9EDB8",
+  "ingredients": [
+   {
+    "id": "ginSansAlcool",
+    "ml": 30.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 15.0
+   },
+   {
+    "id": "sirop",
+    "ml": 10.0
+   },
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 60.0
+   }
+  ],
+  "steps": [
+   "Secouer le gin sans alcool, le citron et le sirop avec de la glace.",
+   "Filtrer dans une flûte.",
+   "Compléter de mousseux sans alcool."
+  ],
+  "garnish": "Long zeste de citron",
+  "original": "french-75"
+ },
+ {
   "id": "gimlet",
   "name": "Gimlet",
   "tagline": "Gin et lime, tout simplement",
@@ -786,6 +1049,45 @@
    "Filtrer dans une coupe froide."
   ],
   "garnish": "Roue de lime"
+ },
+ {
+  "id": "gimlet-sans-alcool",
+  "name": "Gimlet sans alcool",
+  "tagline": "Lime vive et notes de genièvre, à 0 %",
+  "base": "sansAlcool",
+  "flavors": [
+   "agrumes",
+   "herbace"
+  ],
+  "occasions": [
+   "apero",
+   "terrasse"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "shaker",
+  "glass": "coupe",
+  "color": "#E0EEB4",
+  "ingredients": [
+   {
+    "id": "ginSansAlcool",
+    "ml": 60.0
+   },
+   {
+    "id": "jusLime",
+    "ml": 20.0
+   },
+   {
+    "id": "sirop",
+    "ml": 15.0
+   }
+  ],
+  "steps": [
+   "Secouer vigoureusement avec de la glace.",
+   "Filtrer dans une coupe froide."
+  ],
+  "garnish": "Roue de lime",
+  "original": "gimlet"
  },
  {
   "id": "gin-fizz",
@@ -879,6 +1181,94 @@
   "garnish": "Quartier de lime ou de concombre"
  },
  {
+  "id": "gin-tonic-sans-alcool",
+  "name": "Gin tonic sans alcool",
+  "tagline": "Le rituel de l'apéro, avec un gin à 0 %",
+  "base": "sansAlcool",
+  "flavors": [
+   "amer",
+   "petillant",
+   "agrumes"
+  ],
+  "occasions": [
+   "apero",
+   "terrasse"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "highball",
+  "color": "#B5E3D8",
+  "ingredients": [
+   {
+    "id": "ginSansAlcool",
+    "ml": 50.0
+   },
+   {
+    "id": "tonic",
+    "ml": 150.0
+   },
+   {
+    "id": "lime",
+    "count": 1.0,
+    "unit": "quartier",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Remplir un verre de glace.",
+   "Verser le gin sans alcool, puis le tonic doucement.",
+   "Remuer une fois."
+  ],
+  "garnish": "Quartier de lime ou de concombre",
+  "original": "gin-tonic"
+ },
+ {
+  "id": "hugo-sans-alcool",
+  "name": "Hugo sans alcool",
+  "tagline": "Sureau, menthe et bulles, sans alcool",
+  "base": "sansAlcool",
+  "flavors": [
+   "herbace",
+   "petillant",
+   "fruite"
+  ],
+  "occasions": [
+   "terrasse",
+   "brunch"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "vin",
+  "color": "#E6F4C8",
+  "ingredients": [
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 90.0
+   },
+   {
+    "id": "siropSureau",
+    "ml": 20.0
+   },
+   {
+    "id": "soda",
+    "ml": 30.0
+   },
+   {
+    "id": "menthe",
+    "count": 4.0,
+    "unit": "feuille"
+   }
+  ],
+  "steps": [
+   "Froisser la menthe dans le verre.",
+   "Ajouter glace, sirop de sureau, mousseux et eau gazeuse."
+  ],
+  "garnish": "Menthe et roue de lime",
+  "original": "hugo"
+ },
+ {
   "id": "hugo",
   "name": "Hugo spritz",
   "tagline": "Fleur de sureau, menthe et bulles",
@@ -955,6 +1345,41 @@
    "Compléter de champagne bien froid."
   ],
   "garnish": null
+ },
+ {
+  "id": "kir-sans-alcool",
+  "name": "Kir sans alcool",
+  "tagline": "Cassis et bulles pour trinquer à 0 %",
+  "base": "sansAlcool",
+  "flavors": [
+   "fruite",
+   "petillant"
+  ],
+  "occasions": [
+   "apero",
+   "fete"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "flute",
+  "color": "#A3355F",
+  "ingredients": [
+   {
+    "id": "siropCassis",
+    "ml": 15.0
+   },
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 120.0
+   }
+  ],
+  "steps": [
+   "Verser le sirop de cassis dans la flûte.",
+   "Compléter de mousseux sans alcool bien froid."
+  ],
+  "garnish": null,
+  "original": "kir-royal"
  },
  {
   "id": "last-word",
@@ -1178,6 +1603,50 @@
   "garnish": "Roue de lime"
  },
  {
+  "id": "margarita-sans-alcool",
+  "name": "Margarita sans alcool",
+  "tagline": "Lime, orange et agave, bord salé",
+  "base": "sansAlcool",
+  "flavors": [
+   "agrumes"
+  ],
+  "occasions": [
+   "fete",
+   "terrasse"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "shaker",
+  "glass": "coupe",
+  "color": "#E0ED8E",
+  "ingredients": [
+   {
+    "id": "jusLime",
+    "ml": 30.0
+   },
+   {
+    "id": "jusOrange",
+    "ml": 30.0
+   },
+   {
+    "id": "agave",
+    "ml": 15.0
+   },
+   {
+    "id": "sel",
+    "text": "Pour givrer le verre",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Givrer la moitié du bord du verre au sel.",
+   "Secouer avec de la glace.",
+   "Filtrer dans le verre."
+  ],
+  "garnish": "Roue de lime",
+  "original": "margarita"
+ },
+ {
   "id": "mimosa",
   "name": "Mimosa",
   "tagline": "Bulles et jus d'orange pour le brunch",
@@ -1209,6 +1678,40 @@
    "Compléter doucement de mousseux."
   ],
   "garnish": null
+ },
+ {
+  "id": "mimosa-sans-alcool",
+  "name": "Mimosa sans alcool",
+  "tagline": "Le brunch pétillant, pour tout le monde",
+  "base": "sansAlcool",
+  "flavors": [
+   "agrumes",
+   "petillant"
+  ],
+  "occasions": [
+   "brunch"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "flute",
+  "color": "#FFC56E",
+  "ingredients": [
+   {
+    "id": "jusOrange",
+    "ml": 75.0
+   },
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 75.0
+   }
+  ],
+  "steps": [
+   "Verser le jus d'orange froid dans la flûte.",
+   "Compléter doucement de mousseux sans alcool."
+  ],
+  "garnish": null,
+  "original": "mimosa"
  },
  {
   "id": "mojito",
@@ -1258,6 +1761,51 @@
    "Compléter d'eau gazeuse et remuer de bas en haut."
   ],
   "garnish": "Brin de menthe"
+ },
+ {
+  "id": "virgin-mojito",
+  "name": "Mojito sans alcool",
+  "tagline": "Toute la fraîcheur du mojito, sans alcool",
+  "base": "sansAlcool",
+  "flavors": [
+   "herbace",
+   "agrumes",
+   "petillant"
+  ],
+  "occasions": [
+   "terrasse",
+   "brunch"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "pile",
+  "glass": "highball",
+  "color": "#9ED89E",
+  "ingredients": [
+   {
+    "id": "jusLime",
+    "ml": 25.0
+   },
+   {
+    "id": "sirop",
+    "ml": 20.0
+   },
+   {
+    "id": "menthe",
+    "count": 8.0,
+    "unit": "feuille"
+   },
+   {
+    "id": "soda",
+    "top": true
+   }
+  ],
+  "steps": [
+   "Presser doucement la menthe avec le sirop et la lime.",
+   "Remplir de glace pilée et compléter d'eau gazeuse."
+  ],
+  "garnish": "Brin de menthe",
+  "original": "mojito"
  },
  {
   "id": "moscow-mule",
@@ -1338,7 +1886,8 @@
    "Remplir la tasse de glace.",
    "Ajouter la lime et compléter de ginger beer."
   ],
-  "garnish": "Menthe et quartier de lime"
+  "garnish": "Menthe et quartier de lime",
+  "original": "moscow-mule"
  },
  {
   "id": "negroni",
@@ -1598,7 +2147,8 @@
    "Remplir le verre de glace.",
    "Ajouter jus, agave et sel, puis compléter d'eau gazeuse."
   ],
-  "garnish": "Tranche de pamplemousse"
+  "garnish": "Tranche de pamplemousse",
+  "original": "paloma"
  },
  {
   "id": "paper-plane",
@@ -1769,6 +2319,46 @@
   "garnish": "Morceau d'ananas et cerise"
  },
  {
+  "id": "virgin-colada",
+  "name": "Piña colada sans alcool",
+  "tagline": "Ananas-coco onctueux pour tous",
+  "base": "sansAlcool",
+  "flavors": [
+   "tropical",
+   "cremeux"
+  ],
+  "occasions": [
+   "terrasse",
+   "fete"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "melangeur",
+  "glass": "tiki",
+  "color": "#FFF4D0",
+  "ingredients": [
+   {
+    "id": "cremeCoco",
+    "ml": 45.0
+   },
+   {
+    "id": "jusAnanas",
+    "ml": 120.0
+   },
+   {
+    "id": "jusLime",
+    "ml": 10.0,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Passer au mélangeur avec une tasse de glace.",
+   "Verser dans un grand verre."
+  ],
+  "garnish": "Morceau d'ananas",
+  "original": "pina-colada"
+ },
+ {
   "id": "pornstar-martini",
   "name": "Pornstar martini",
   "tagline": "Fruit de la passion et vanille, avec bulles à côté",
@@ -1815,6 +2405,55 @@
    "Servir le prosecco à côté, dans un petit verre."
   ],
   "garnish": "Demi fruit de la passion"
+ },
+ {
+  "id": "pornstar-sans-alcool",
+  "name": "Pornstar martini sans alcool",
+  "tagline": "Fruit de la passion et vanille, bulles à côté",
+  "base": "sansAlcool",
+  "flavors": [
+   "fruite",
+   "tropical",
+   "sucre"
+  ],
+  "occasions": [
+   "fete"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "moyen",
+  "method": "shaker",
+  "glass": "coupe",
+  "color": "#F7B654",
+  "ingredients": [
+   {
+    "id": "passion",
+    "ml": 45.0
+   },
+   {
+    "id": "jusAnanas",
+    "ml": 30.0
+   },
+   {
+    "id": "jusLime",
+    "ml": 15.0
+   },
+   {
+    "id": "vanille",
+    "ml": 15.0
+   },
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 60.0,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Secouer tous les ingrédients sauf le mousseux avec de la glace.",
+   "Filtrer dans une coupe.",
+   "Servir le mousseux à côté, dans un petit verre."
+  ],
+  "garnish": "Demi fruit de la passion",
+  "original": "pornstar-martini"
  },
  {
   "id": "sazerac",
@@ -1985,6 +2624,46 @@
   "garnish": "Feuille de menthe"
  },
  {
+  "id": "spritz-sans-alcool",
+  "name": "Spritz sans alcool",
+  "tagline": "L'orange amère des terrasses, à 0 %",
+  "base": "sansAlcool",
+  "flavors": [
+   "amer",
+   "petillant",
+   "agrumes"
+  ],
+  "occasions": [
+   "apero",
+   "terrasse"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "vin",
+  "color": "#F5823A",
+  "ingredients": [
+   {
+    "id": "mousseuxSansAlcool",
+    "ml": 90.0
+   },
+   {
+    "id": "amerSansAlcool",
+    "ml": 60.0
+   },
+   {
+    "id": "soda",
+    "ml": 30.0
+   }
+  ],
+  "steps": [
+   "Remplir un verre à vin de glace.",
+   "Verser le mousseux, puis l'apéritif amer, puis l'eau gazeuse."
+  ],
+  "garnish": "Tranche d'orange",
+  "original": "aperol-spritz"
+ },
+ {
   "id": "tommys-margarita",
   "name": "Tommy's margarita",
   "tagline": "La margarita moderne à l'agave",
@@ -2019,89 +2698,6 @@
    "Filtrer sur glace fraîche."
   ],
   "garnish": "Quartier de lime"
- },
- {
-  "id": "virgin-colada",
-  "name": "Virgin colada",
-  "tagline": "Ananas-coco onctueux pour tous",
-  "base": "sansAlcool",
-  "flavors": [
-   "tropical",
-   "cremeux"
-  ],
-  "occasions": [
-   "terrasse",
-   "fete"
-  ],
-  "strength": "sansAlcool",
-  "difficulty": "facile",
-  "method": "melangeur",
-  "glass": "tiki",
-  "color": "#FFF4D0",
-  "ingredients": [
-   {
-    "id": "cremeCoco",
-    "ml": 45.0
-   },
-   {
-    "id": "jusAnanas",
-    "ml": 120.0
-   },
-   {
-    "id": "jusLime",
-    "ml": 10.0,
-    "optional": true
-   }
-  ],
-  "steps": [
-   "Passer au mélangeur avec une tasse de glace.",
-   "Verser dans un grand verre."
-  ],
-  "garnish": "Morceau d'ananas"
- },
- {
-  "id": "virgin-mojito",
-  "name": "Virgin mojito",
-  "tagline": "Toute la fraîcheur du mojito, sans alcool",
-  "base": "sansAlcool",
-  "flavors": [
-   "herbace",
-   "agrumes",
-   "petillant"
-  ],
-  "occasions": [
-   "terrasse",
-   "brunch"
-  ],
-  "strength": "sansAlcool",
-  "difficulty": "facile",
-  "method": "pile",
-  "glass": "highball",
-  "color": "#9ED89E",
-  "ingredients": [
-   {
-    "id": "jusLime",
-    "ml": 25.0
-   },
-   {
-    "id": "sirop",
-    "ml": 20.0
-   },
-   {
-    "id": "menthe",
-    "count": 8.0,
-    "unit": "feuille"
-   },
-   {
-    "id": "soda",
-    "top": true
-   }
-  ],
-  "steps": [
-   "Presser doucement la menthe avec le sirop et la lime.",
-   "Remplir de glace pilée et compléter d'eau gazeuse."
-  ],
-  "garnish": "Brin de menthe"
  },
  {
   "id": "whisky-sour",
@@ -2153,6 +2749,53 @@
    "Filtrer sur glace, quelques gouttes d'angostura sur la mousse."
   ],
   "garnish": "Cerise et tranche d'orange"
+ },
+ {
+  "id": "whisky-sour-sans-alcool",
+  "name": "Whisky sour sans alcool",
+  "tagline": "Le thé noir remplace le bourbon, la mousse reste",
+  "base": "sansAlcool",
+  "flavors": [
+   "agrumes",
+   "cremeux"
+  ],
+  "occasions": [
+   "apero",
+   "cosy"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "moyen",
+  "method": "shaker",
+  "glass": "rocks",
+  "color": "#EDBE6A",
+  "ingredients": [
+   {
+    "id": "theNoir",
+    "ml": 60.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 25.0
+   },
+   {
+    "id": "erable",
+    "ml": 20.0
+   },
+   {
+    "id": "blancOeuf",
+    "count": 1.0,
+    "unit": "blanc",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Infuser un thé noir bien corsé et le laisser refroidir.",
+   "Secouer sans glace 10 s (si blanc d'œuf).",
+   "Ajouter de la glace et secouer 15 s.",
+   "Filtrer sur glace."
+  ],
+  "garnish": "Cerise et tranche d'orange",
+  "original": "whisky-sour"
  },
  {
   "id": "white-russian",

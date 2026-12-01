@@ -7,7 +7,7 @@
 <p align="center"><strong>One more, perfectly mixed.</strong></p>
 
 <p align="center">
-  52 cocktail recipes as full-screen posters. Tick what’s in your bar and see what you can mix tonight. No account needed.
+  67 cocktail recipes as full-screen posters. Tick what’s in your bar and see what you can mix tonight. No account needed.
 </p>
 
 <p align="center">
@@ -29,9 +29,9 @@ Dernier Verre is an iPhone app for making cocktails with what you already have. 
 - **Pour it right.** Exact measures in ml or oz, scaled from one glass to twelve, with numbered steps and the garnish.
 - **Let chance pick.** Reached the end of the feed? Surprise me picks a drink. Not feeling it? One more idea.
 - **Keep the keepers.** Heart your favourites and share a full recipe — ingredients, steps, garnish — with whoever’s pouring.
-- **Pour for everyone.** Six alcohol-free drinks, from a virgin mojito to a cucumber-basil lemonade.
+- **Pour for everyone.** 21 alcohol-free drinks, from a virgin Caesar to a cucumber-basil lemonade. Set “I drink” to alcohol-free and the whole app follows.
 
-## 52 classics, zero filler
+## 67 classics, zero filler
 
 From the Negroni to the Caesar, the Last Word to the Maple old fashioned. Every recipe is also on the web, in English and French: [dernierverre.app/cocktails](https://dernierverre.app/cocktails/).
 
@@ -56,7 +56,7 @@ Dernier Verre est une app iPhone pour préparer des cocktails avec ce que vous a
 - **Trouvez le bon verre** : filtrez par occasion, saveurs, intensité et difficulté.
 - **Dosez juste** : doses exactes en ml ou en oz, de un à douze verres, avec les étapes et la garniture.
 - **Laissez le hasard choisir**, gardez vos favoris et partagez la recette complète.
-- **Pour tout le monde** : six boissons sans alcool, du virgin mojito à la limonade concombre-basilic.
+- **Pour tout le monde** : 21 boissons sans alcool, du Caesar sans alcool à la limonade concombre-basilic. Réglez « Je bois » sur sans alcool et toute l’app suit.
 
 [Téléchargez-la sur l’App Store](https://apps.apple.com/app/id6831821663) pour iPhone, gratuitement. Toutes les recettes sont déjà sur [dernierverre.app/fr](https://dernierverre.app/fr/).
 

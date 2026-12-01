@@ -84,6 +84,8 @@ for m in re.finditer(r'\bCocktail\(\s*id:', src):
         'ingredients': ings,
         'steps': strings(args['steps']),
         'garnish': (strings(args['garnish']) or [None])[0] if 'garnish' in args else None,
+        # alcohol-free version of another cocktail: that cocktail's id
+        **({'original': strings(args['original'])[0]} if 'original' in args else {}),
     })
 
 out.sort(key=lambda c: c['name'].lower())
