@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin margarita",
+  "origin": "An alcohol-free version of the classic Margarita, the tequila, lime and orange liqueur sour of disputed origin, with orange juice and agave in place of the spirits.",
+  "history": [
+   "The Virgin margarita keeps what makes the Margarita recognizable: sharp lime, a touch of orange and a salted rim. The original has no single inventor. Several bartenders in Mexico and Texas claimed it from the late 1930s. It probably grew out of the Daisy, an older drink of spirit, citrus and orange liqueur.",
+   "Without tequila or triple sec, the Virgin margarita needs other sources of body and balance. Orange juice brings the citrus sweetness of the liqueur. Agave syrup, from the plant family behind tequila, adds roundness and a faint earthy note. The salt works harder here than in the original, lifting the fruit the way the spirit would."
+  ],
+  "quote": null,
+  "trivia": [
+   "Agave syrup comes from the sap of agave plants, the same family used to make tequila and mezcal.",
+   "A tiny pinch of salt in the shaker, not just on the rim, makes alcohol-free sours taste fuller."
+  ],
+  "faq": [
+   [
+    "Does a virgin margarita taste like the real thing?",
+    "A virgin margarita has the same tart lime, orange and salt profile as the original. Without tequila’s bite and warmth, it is lighter and fruitier."
+   ],
+   [
+    "What can replace triple sec in a mocktail?",
+    "Fresh orange juice is the simplest substitute for triple sec in a mocktail, as in this Virgin margarita. A strip of orange zest shaken with the drink adds more of the liqueur’s aroma."
+   ],
+   [
+    "Can I make a frozen virgin margarita?",
+    "Yes, a virgin margarita blends well. Blend it with a cup of ice until smooth; you may want a little extra agave, since cold dulls sweetness."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire de la Margarita sans alcool",
+  "origin": "Une version sans alcool de la Margarita classique, le sour à la tequila, à la lime et à la liqueur d’orange aux origines contestées, avec jus d’orange et agave à la place des alcools.",
+  "history": [
+   "La Margarita sans alcool garde ce qui rend la Margarita reconnaissable : la lime bien vive, une touche d’orange et le bord salé. L’originale n’a pas d’inventeur unique. Plusieurs barmans du Mexique et du Texas l’ont revendiquée dès la fin des années 1930. Elle descend probablement de la Daisy, un vieux cocktail d’alcool, d’agrumes et de liqueur d’orange.",
+   "Sans tequila ni triple sec, la Margarita sans alcool doit trouver son corps et son équilibre autrement. Le jus d’orange apporte la douceur d’agrume de la liqueur. Le sirop d’agave, tiré de la famille de plantes de la tequila, ajoute de la rondeur et une note légèrement terreuse. Le sel travaille plus fort que dans l’original : il relève le fruit comme le ferait l’alcool."
+  ],
+  "quote": null,
+  "trivia": [
+   "Le sirop d’agave est tiré de la sève de l’agave, la même famille de plantes qui donne la tequila et le mezcal.",
+   "Une toute petite pincée de sel dans le shaker, et pas seulement sur le bord, donne plus de corps aux sours sans alcool."
+  ],
+  "faq": [
+   [
+    "La margarita sans alcool goûte-t-elle comme la vraie?",
+    "La margarita sans alcool garde la lime acidulée, l’orange et le sel de l’originale. Sans le mordant et la chaleur de la tequila, elle est plus légère et plus fruitée."
+   ],
+   [
+    "Par quoi remplacer le triple sec dans un mocktail?",
+    "Le jus d’orange frais est le substitut le plus simple du triple sec dans un mocktail, comme dans cette Margarita sans alcool. Un zeste d’orange secoué avec le cocktail ajoute davantage l’arôme de la liqueur."
+   ],
+   [
+    "Peut-on faire une margarita sans alcool glacée?",
+    "Oui, la margarita sans alcool se passe très bien au mélangeur. Mixez-la avec une tasse de glaçons jusqu’à consistance lisse; ajoutez un peu d’agave, car le froid atténue le sucre."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia de la Margarita sin alcohol",
+  "origin": "Una versión sin alcohol de la clásica Margarita, el sour de tequila, lima y licor de naranja de origen disputado, con zumo de naranja y agave en lugar de los destilados.",
+  "history": [
+   "La Margarita sin alcohol conserva lo que hace reconocible a la Margarita: la lima intensa, un toque de naranja y el borde con sal. La original no tiene un único inventor. Varios bármanes de México y Texas la reivindicaron desde finales de los años treinta. Probablemente deriva del Daisy, un antiguo cóctel de destilado, cítricos y licor de naranja.",
+   "Sin tequila ni triple seco, la Margarita sin alcohol necesita encontrar cuerpo y equilibrio por otros caminos. El zumo de naranja aporta el dulzor cítrico del licor. El sirope de agave, de la familia de plantas del tequila, suma redondez y un leve toque terroso. La sal trabaja más que en el original: realza la fruta como lo haría el alcohol."
+  ],
+  "quote": null,
+  "trivia": [
+   "El sirope de agave se obtiene de la savia del agave, la misma familia de plantas que da el tequila y el mezcal.",
+   "Una pizca mínima de sal en la coctelera, y no solo en el borde, da más cuerpo a los sours sin alcohol."
+  ],
+  "faq": [
+   [
+    "¿La margarita sin alcohol sabe como la original?",
+    "La margarita sin alcohol tiene la misma lima ácida, la naranja y la sal que la original. Sin el golpe y el calor del tequila, resulta más ligera y afrutada."
+   ],
+   [
+    "¿Con qué se sustituye el triple seco en un cóctel sin alcohol?",
+    "El zumo de naranja fresco es el sustituto más sencillo del triple seco en un cóctel sin alcohol, como en esta Margarita sin alcohol. Una tira de piel de naranja agitada con la bebida aporta más aroma de licor."
+   ],
+   [
+    "¿Se puede hacer una margarita sin alcohol frozen?",
+    "Sí, la margarita sin alcohol queda muy bien en batidora. Tritúrala con un vaso de hielo hasta que esté lisa; quizá necesites algo más de agave, porque el frío apaga el dulzor."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin paloma",
+  "origin": "An alcohol-free version of the classic Paloma, Mexico’s grapefruit and tequila highball, with agave syrup in place of the tequila.",
+  "history": [
+   "The Virgin paloma keeps everything that makes the Paloma refreshing: tart grapefruit, lime, a pinch of salt and plenty of bubbles. The original is a Mexican tequila highball of unknown origin. It spread in the mid-20th century along with grapefruit sodas such as Squirt.",
+   "The Paloma is one of the easiest cocktails to turn alcohol-free, because grapefruit already does most of the work. In the Virgin paloma, a touch of agave syrup stands in for the tequila’s roundness, and nods to the plant tequila comes from. The salt matters even more here, softening the grapefruit’s bitterness."
+  ],
+  "quote": null,
+  "trivia": [
+   "Grapefruit can interact with some medications, so check with a pharmacist if you take prescription drugs.",
+   "Pink or red grapefruit makes a softer, sweeter Virgin paloma than white grapefruit."
+  ],
+  "faq": [
+   [
+    "Does a virgin paloma taste like a real Paloma?",
+    "A virgin paloma is very close to the original, since grapefruit, lime and salt carry the flavour. It lacks tequila’s peppery warmth, so it is lighter and slightly sweeter."
+   ],
+   [
+    "Can I use grapefruit soda for a virgin paloma?",
+    "Yes, a grapefruit soda such as Squirt or Jarritos toronja makes a quick virgin paloma. It is sweeter, so skip the agave syrup and keep the lime and salt."
+   ],
+   [
+    "Why put salt in a mocktail?",
+    "A pinch of salt makes citrus taste brighter and less bitter. In a virgin paloma, it also adds some of the depth the tequila would have brought."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire de la Paloma sans alcool",
+  "origin": "Une version sans alcool de la Paloma classique, le long drink mexicain au pamplemousse et à la tequila, avec du sirop d’agave à la place de la tequila.",
+  "history": [
+   "La Paloma sans alcool garde tout ce qui rend la Paloma rafraîchissante : le pamplemousse acidulé, la lime, une pincée de sel et beaucoup de bulles. L’originale est un long drink mexicain à la tequila, d’origine inconnue. Elle s’est répandue au milieu du XXe siècle avec les boissons gazeuses au pamplemousse comme Squirt.",
+   "La Paloma est l’un des cocktails les plus faciles à faire sans alcool, car le pamplemousse fait déjà presque tout le travail. Dans la Paloma sans alcool, un peu de sirop d’agave remplace la rondeur de la tequila et rappelle la plante dont elle est tirée. Le sel compte encore plus ici : il adoucit l’amertume du pamplemousse."
+  ],
+  "quote": null,
+  "trivia": [
+   "Le pamplemousse peut interagir avec certains médicaments : demandez conseil à votre pharmacien si vous en prenez.",
+   "Un pamplemousse rose ou rouge donne une Paloma sans alcool plus douce que le pamplemousse blanc."
+  ],
+  "faq": [
+   [
+    "La paloma sans alcool goûte-t-elle comme la vraie?",
+    "La paloma sans alcool est très proche de l’originale, car le pamplemousse, la lime et le sel portent le goût. Il lui manque la chaleur poivrée de la tequila : elle est plus légère et un peu plus douce."
+   ],
+   [
+    "Peut-on faire une paloma sans alcool avec une boisson gazeuse au pamplemousse?",
+    "Oui, un Squirt ou un Jarritos toronja donne une paloma sans alcool express. C’est plus sucré : oubliez le sirop d’agave et gardez la lime et le sel."
+   ],
+   [
+    "Pourquoi mettre du sel dans un mocktail?",
+    "Une pincée de sel rend les agrumes plus vifs et moins amers. Dans une paloma sans alcool, elle apporte aussi un peu de la profondeur qu’aurait donnée la tequila."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia de la Paloma sin alcohol",
+  "origin": "Una versión sin alcohol de la clásica Paloma, el trago largo mexicano de pomelo y tequila, con sirope de agave en lugar del tequila.",
+  "history": [
+   "La Paloma sin alcohol conserva todo lo que hace refrescante a la Paloma: pomelo ácido, lima, una pizca de sal y muchas burbujas. La original es un trago largo mexicano de tequila, de origen desconocido. Se extendió a mediados del siglo XX junto a refrescos de toronja como Squirt.",
+   "La Paloma es uno de los cócteles más fáciles de hacer sin alcohol, porque el pomelo ya hace casi todo el trabajo. En la Paloma sin alcohol, un toque de sirope de agave sustituye la redondez del tequila y recuerda la planta de la que procede. La sal importa aún más: suaviza el amargor del pomelo."
+  ],
+  "quote": null,
+  "trivia": [
+   "El pomelo puede interactuar con algunos medicamentos; consulta a tu farmacéutico si tomas alguno.",
+   "El pomelo rosa o rojo da una Paloma sin alcohol más suave y dulce que el blanco."
+  ],
+  "faq": [
+   [
+    "¿La paloma sin alcohol sabe como la original?",
+    "La paloma sin alcohol se parece mucho a la original, porque el pomelo, la lima y la sal llevan el sabor. Le falta el calor especiado del tequila, así que es más ligera y algo más dulce."
+   ],
+   [
+    "¿Se puede hacer una paloma sin alcohol con refresco de pomelo?",
+    "Sí, un Squirt o un Jarritos de toronja dan una paloma sin alcohol rápida. Es más dulce: prescinde del sirope de agave y conserva la lima y la sal."
+   ],
+   [
+    "¿Por qué se pone sal en un cóctel sin alcohol?",
+    "Una pizca de sal hace que los cítricos sepan más vivos y menos amargos. En una paloma sin alcohol, aporta además parte de la profundidad que daría el tequila."
+   ]
+  ]
+ }
+}

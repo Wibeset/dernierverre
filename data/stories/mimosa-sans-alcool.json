@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin mimosa",
+  "origin": "An alcohol-free version of the classic Mimosa, the orange juice and sparkling wine cocktail usually credited to the Ritz in Paris around 1925.",
+  "history": [
+   "The Virgin mimosa keeps the Mimosa’s equal-parts formula and swaps the champagne for alcohol-free sparkling wine. The original is usually credited to Frank Meier at the Ritz in Paris around 1925. It went on to become the signature drink of North American brunch.",
+   "The Virgin mimosa answers an old brunch problem. There have always been guests who skip alcohol: drivers, expectant parents, kids, anyone with plans for the afternoon. For years they got plain orange juice. As zero-proof drinks went mainstream in the 2010s, dealcoholized sparkling wines improved and spread. Now the whole table can share the same drink."
+  ],
+  "quote": null,
+  "trivia": [
+   "For a simpler version for kids, top the orange juice with soda water instead: lighter, less sweet and just as fizzy.",
+   "Freshly squeezed orange juice makes the biggest difference in a Virgin mimosa; the bubbles come second."
+  ],
+  "faq": [
+   [
+    "Does a virgin mimosa taste like a regular Mimosa?",
+    "A virgin mimosa tastes very close to a regular Mimosa. Orange juice carries most of the flavour, so a dry alcohol-free sparkling wine gives almost the same result, just softer."
+   ],
+   [
+    "Can I use sparkling water instead of alcohol-free sparkling wine?",
+    "Yes, a virgin mimosa can be made with sparkling water. It will be lighter and less complex, since the wine’s acidity and grape notes are missing."
+   ],
+   [
+    "Is there alcohol in non-alcoholic sparkling wine?",
+    "Non-alcoholic sparkling wine can contain a trace of alcohol, usually up to 0.5%, while some brands are labelled 0.0%. Check the label if you need no alcohol at all."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Mimosa sans alcool",
+  "origin": "Une version sans alcool du classique Mimosa, le cocktail de jus d’orange et de mousseux généralement attribué au Ritz de Paris vers 1925.",
+  "history": [
+   "Le Mimosa sans alcool garde la formule à parts égales du Mimosa et remplace le champagne par du mousseux sans alcool. L’original est généralement attribué à Frank Meier, au Ritz de Paris, vers 1925. Il est devenu la boisson emblématique du brunch en Amérique du Nord.",
+   "Le Mimosa sans alcool règle un vieux problème de brunch. Il y a toujours des invités qui ne boivent pas : ceux qui conduisent, les futurs parents, les enfants, ceux qui ont des projets pour l’après-midi. Longtemps, ils avaient droit à un simple jus d’orange. Avec l’essor du sans alcool dans les années 2010, les mousseux désalcoolisés se sont améliorés et répandus. Toute la tablée peut maintenant trinquer avec la même boisson."
+  ],
+  "quote": null,
+  "trivia": [
+   "Pour une version encore plus simple pour les enfants, complétez le jus d’orange d’eau gazeuse : plus léger, moins sucré et tout aussi pétillant.",
+   "Dans un Mimosa sans alcool, c’est le jus d’orange fraîchement pressé qui fait la plus grande différence; les bulles viennent ensuite."
+  ],
+  "faq": [
+   [
+    "Le mimosa sans alcool goûte-t-il comme le vrai?",
+    "Le mimosa sans alcool goûte presque comme le vrai. Le jus d’orange porte l’essentiel du goût : un mousseux sans alcool sec donne un résultat très proche, juste plus doux."
+   ],
+   [
+    "Peut-on remplacer le mousseux sans alcool par de l’eau gazeuse?",
+    "Oui, un mimosa sans alcool peut se faire à l’eau gazeuse. Il sera plus léger et moins complexe, car il manquera l’acidité et les notes de raisin du vin."
+   ],
+   [
+    "Y a-t-il de l’alcool dans le mousseux sans alcool?",
+    "Le mousseux sans alcool peut contenir une trace d’alcool, généralement jusqu’à 0,5 %, alors que certaines marques affichent 0,0 %. Vérifiez l’étiquette si vous ne voulez aucun alcool."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia de la Mimosa sin alcohol",
+  "origin": "Una versión sin alcohol de la clásica Mimosa, el cóctel de zumo de naranja y espumoso que se atribuye habitualmente al Ritz de París hacia 1925.",
+  "history": [
+   "La Mimosa sin alcohol conserva la fórmula a partes iguales de la Mimosa y cambia el champán por espumoso sin alcohol. La original se atribuye habitualmente a Frank Meier, en el Ritz de París, hacia 1925. Acabó siendo la bebida emblemática del brunch en Norteamérica.",
+   "La Mimosa sin alcohol resuelve un viejo problema del brunch. Siempre hay invitados que no beben: quien conduce, las futuras madres, los niños, quien tiene planes para la tarde. Durante años les tocaba un simple zumo de naranja. Con el auge de las bebidas sin alcohol en la década de 2010, los espumosos desalcoholizados mejoraron y se extendieron. Ahora toda la mesa puede brindar con lo mismo."
+  ],
+  "quote": null,
+  "trivia": [
+   "Para una versión aún más sencilla para niños, completa el zumo de naranja con agua con gas: más ligera, menos dulce e igual de burbujeante.",
+   "En una Mimosa sin alcohol, lo que más se nota es un zumo de naranja recién exprimido; las burbujas vienen después."
+  ],
+  "faq": [
+   [
+    "¿La mimosa sin alcohol sabe como la original?",
+    "La mimosa sin alcohol sabe muy parecida a la original. El zumo de naranja aporta casi todo el sabor, así que un espumoso sin alcohol seco da un resultado muy cercano, solo más suave."
+   ],
+   [
+    "¿Se puede usar agua con gas en lugar de espumoso sin alcohol?",
+    "Sí, una mimosa sin alcohol puede hacerse con agua con gas. Será más ligera y menos compleja, porque le faltarán la acidez y las notas de uva del vino."
+   ],
+   [
+    "¿El espumoso sin alcohol lleva alcohol?",
+    "El espumoso sin alcohol puede contener una traza, normalmente hasta un 0,5 %, mientras que algunas marcas indican 0,0 %. Revisa la etiqueta si no quieres nada de alcohol."
+   ]
+  ]
+ }
+}

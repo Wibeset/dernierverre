@@ -11,6 +11,7 @@ Sources
     data/es.json           Spanish recipe copy and labels (names, taglines, steps, garnishes from the app's Recipes.xcstrings)
     data/ui.json           interface strings, every language
     data/collections/*.json, data/guides/*.json   collection and guide pages: slugs, copy in every language (see fill())
+    data/stories/<id>.json the story behind each cocktail, every language: history, quote, trivia, FAQ
     src/privacy.<lang>.html, src/support.<lang>.html   privacy policy and support page bodies
 
 Output (English at the root, French under /fr/, Spanish under /es/)
@@ -38,6 +39,9 @@ PREFIX = {'en': '', 'fr': 'fr/', 'es': 'es/'}
 # Privacy and support pages: their slug in each language (body in src/<page>.<lang>.html)
 PAGES = {'privacy': {'en': 'privacy', 'fr': 'confidentialite', 'es': 'privacidad'},
          'support': {'en': 'support', 'fr': 'assistance', 'es': 'ayuda'}}
+
+sys.path.insert(0, str(ROOT / 'tools'))
+import posters  # tools/posters.py: one illustrated poster per cocktail
 
 recipes = json.loads((ROOT / 'data/recipes.json').read_text())
 DATA = {lang: json.loads((ROOT / f'data/{lang}.json').read_text()) for lang in LANGS}
@@ -147,6 +151,58 @@ for lang in LANGS:
     if len({x['slug'][lang] for x in GUIDES}) != len(GUIDES): raise SystemExit(f'guides: duplicate {lang} slug')
 IN_COLLS = {i: [x for x in COLLS if i in x['members']] for i in IDS}
 IN_GUIDES = {i: [x for x in GUIDES if i in x.get('recipes', [])] for i in IDS}
+
+# ---------- stories (data/stories/<id>.json): history, quote, trivia and FAQ on each recipe page ----------
+# {lang: {h2, origin, history: [p…], quote: {text, by, source?} | null, trivia: [s…], faq: [[q, a]…], sources: [s…]}}, plain text.
+STORIES = {}
+for p in sorted((ROOT / 'data/stories').glob('*.json')):
+    x = json.loads(p.read_text())
+    if p.stem not in IDS: raise SystemExit(f'data/stories/{p.name}: no cocktail with that id')
+    for lang in LANGS:
+        t = x.get(lang) or {}
+        missing = [k for k in ('h2', 'origin', 'history', 'faq') if not t.get(k)]
+        if missing: raise SystemExit(f'data/stories/{p.name}: {lang} is missing {", ".join(missing)}')
+        q = t.get('quote')
+        if q and not (q.get('text') and q.get('by')): raise SystemExit(f'data/stories/{p.name}: {lang} quote needs text and by')
+    STORIES[p.stem] = x
+for i in sorted(IDS - set(STORIES)): print(f'warning: no story for {i} (data/stories/{i}.json)')
+QUOTES = {'en': ('“', '”'), 'fr': ('« ', ' »'), 'es': ('«', '»')}
+
+RAYS = '<svg viewBox="0 0 120 36" aria-hidden="true"><path d="M60 34 L28 8 M60 34 L44 2 M60 34 L60 0 M60 34 L76 2 M60 34 L92 8"/><path d="M10 34 H110"/></svg>'
+
+def story_title(h2):
+    """'Florence, around 1919' → 'Florence, <em>around 1919</em>', as on the posters."""
+    head, sep, tail = h2.partition(', ')
+    return f'{e(head)},<br> <em>{e(tail)}</em>' if sep and len(tail) <= 40 else e(h2)
+
+def story_html(c, lang, u):
+    t = STORIES.get(c['id'], {}).get(lang)
+    if not t: return '', None
+    q = t.get('quote')
+    quote = (f'<figure class="r-quote">{RAYS}<blockquote><p>{QUOTES[lang][0]}{e(q["text"])}{QUOTES[lang][1]}</p></blockquote>'
+             f'<figcaption>— {e(q["by"])}' + (f', <cite>{e(q["source"])}</cite>' if q.get('source') else '') + '</figcaption></figure>') if q else ''
+    trivia = (f'<aside class="r-trivia" aria-labelledby="trivia-h"><h3 class="kicker" id="trivia-h">{u["story_trivia"]}</h3><ul>'
+              + ''.join(f'<li>{e(x)}</li>' for x in t['trivia']) + '</ul></aside>') if t.get('trivia') else ''
+    sources = (f'<p class="r-sources"><b>{u["story_sources"]}</b> ' + ' · '.join(e(x) for x in t['sources']) + '</p>') if t.get('sources') else ''
+    faq = [(e(a), e(b)) for a, b in t['faq']]
+    out = f'''
+  <div class="band-bg">
+  <section class="col pad r-story" aria-labelledby="story-h">
+    <p class="kicker">{u["story_kicker"]}</p>
+    <h2 class="poster" id="story-h">{story_title(t["h2"])}</h2>
+    <div class="r-story-body">{"".join(f'<p>{e(x)}</p>' for x in t["history"])}</div>
+    {quote}
+    {trivia}
+    {sources}
+  </section>
+  </div>
+
+  <section class="col pad r-faq" aria-labelledby="rfaq-h">
+    <h2 class="kicker" id="rfaq-h">{u["faq_about"].format(name=e(c["name"]))}</h2>
+    {faq_html(faq)}
+  </section>
+'''
+    return out, faq
 BASE_COLL = {x['match']['base'][0]: x for x in COLLS if x['group'] == 'base' and list(x['match']) == ['base'] and len(x['match']['base']) == 1}
 coll_path = lambda x, lang: f'/{PREFIX[lang]}cocktails/{x["slug"][lang]}/'
 guide_path = lambda x, lang: f'/{PREFIX[lang]}{GDIR[lang]}/{x["slug"][lang]}/'
@@ -235,8 +291,7 @@ OTHER_APPS = [
 def ads(lang, up):
     u = UI[lang]
     return '\n'.join(
-        f'      <a class="ad ad-{k} rv" href="{fr if lang == "fr" else en}">'
-        f'<span class="kicker">{u["ads_label"]}</span>'
+        f'      <a class="ad rv" href="{fr if lang == "fr" else en}">'
         f'<h3><img src="{up}assets/ads/{icon}" width="40" height="40" alt="" loading="lazy">{name}</h3>'
         f'<p class="ad-tagline">{u["ad_" + k]}</p>'
         f'<span class="ad-cta">{APPLE} {u[cta]}</span></a>'
@@ -249,14 +304,17 @@ def minify_css(css):
     return re.sub(r'\s*([{};,])\s*', r'\1', css).replace(';}', '}').strip()
 
 CSS = minify_css((ROOT / 'assets/site.css').read_text())
-FONT_FACE = ("@font-face{{font-family:Archivo;font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;"
-             "src:url({up}assets/fonts/archivo-{subset}.woff2) format('woff2');unicode-range:{range}}}")
+# Jost (titles, labels) and Cormorant Garamond (text, roman and italic), variable, SIL OFL (assets/fonts/*-OFL.txt).
 FONT_RANGES = {
     'latin-ext': 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF',
     'latin': 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD',
 }
+FONT_FILES = [('Jost', 'normal', '300 600', 'jost'), ('Cormorant Garamond', 'normal', '400 600', 'cormorant'),
+              ('Cormorant Garamond', 'italic', '400 500', 'cormorant-italic')]
 def fonts(up):
-    return ''.join(FONT_FACE.format(up=up, subset=k, range=v) for k, v in FONT_RANGES.items())
+    return ''.join(f"@font-face{{font-family:'{fam}';font-style:{style};font-weight:{weight};font-display:swap;"
+                   f"src:url({up}assets/fonts/{file}-{subset}.woff2) format('woff2');unicode-range:{rng}}}"
+                   for fam, style, weight, file in FONT_FILES for subset, rng in FONT_RANGES.items())
 
 def up_for(path):
     """Relative prefix from a page's URL path back to the site root."""
@@ -266,15 +324,15 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
     """alt: {lang: path} — the same page in each language."""
     u = UI[lang]
     up = base if base is not None else up_for(path)
-    theme = color or '#F4F2EC'
-    style = f' style="--bg:{color};--ink:{ink_on(color)}"' if color else ''
+    theme = '#F6F2EA'
+    style = ''
     image = image or f'{SITE}/assets/og/{lang}/home.jpg'
     links = '' if noindex else (f'<link rel="canonical" href="{SITE}{path}">\n'
              + ''.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{p}">\n' for l, p in alt.items())
              + f'<link rel="alternate" hreflang="x-default" href="{SITE}{alt["en"]}">\n')
     ld = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in extra)
     cur = lambda l: ' aria-current="true"' if l == lang else ''
-    switch = ('<span class="langs">' + '<span aria-hidden="true">/</span>'.join(
+    switch = ('<span class="langs">' + '<span aria-hidden="true">·</span>'.join(
         f'<a href="{up}{alt[l].lstrip("/") or "./"}" hreflang="{l}" lang="{l}"{cur(l)}>{l.upper()}</a>' for l in LANGS) + '</span>')
     alternates = ''.join(f'<meta property="og:locale:alternate" content="{UI[l]["locale"]}">\n' for l in LANGS if l != lang)
     home = up + PREFIX[lang]
@@ -288,7 +346,9 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-{robots}<meta name="theme-color" content="{theme}">
+{robots}<meta name="theme-color" content="{theme}" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
+<script>{THEME_JS}</script>
 <meta name="apple-itunes-app" content="app-id={APP_STORE_ID}">
 {links}<meta property="og:site_name" content="Dernier Verre">
 <meta property="og:type" content="{kind}">
@@ -307,63 +367,102 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="{up}assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>{fonts(up)}{CSS}</style>
 {ld}</head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#top">{u['skip']}</a>
-<header class="site surface">
+<header class="site">
   <div class="col pad">
-    <a href="{home or './'}" class="logo poster" aria-label="Dernier Verre — {e(u['home'])}"><i aria-hidden="true"></i>Dernier Verre</a>
+    <a href="{home or './'}" class="logo" aria-label="Dernier Verre — {e(u['home'])}">Dernier Verre</a>
     <nav class="main" aria-label="Sections">
-      <a href="{home}#how">{u['nav_how']}</a>
+      <a href="{home}cocktails/">{u['carte']}</a>
+      <a href="{home}{GDIR[lang]}/">{u['nav_guides']}</a>
       <a href="{home}#bar">{u['nav_bar']}</a>
-      <a href="{home}#features">{u['nav_features']}</a>
-      <a href="{home}cocktails/">{u['nav_recipes']}</a>
-      <a href="{home}#faq">{u['nav_faq']}</a>
+      <a href="{home}#faq">{u['faq_h2']}</a>
     </nav>
     {switch}
-    <a class="pill" href="{home}#download">{u['get_app']}</a>
+    <button class="theme" type="button" aria-pressed="false" aria-label="{u['theme_dark']}" title="{u['theme_dark']}">{THEME_ICONS}</button>
+    <a class="pill" href="#download">{u['get_app']}</a>
   </div>
 </header>
 '''
+
+# Dark mode. Before the first paint, apply the choice saved by the header button (else the system's);
+# the button flips it and saves it. The two theme-color metas follow the choice too.
+THEME_JS = ("(()=>{const r=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)'),"
+            "k='dv-theme',c={light:'#F6F2EA',dark:'#14110E'};"
+            "let s=null;try{s=localStorage.getItem(k)}catch(e){}"
+            "const cur=()=>r.dataset.theme||(m.matches?'dark':'light');"
+            "const set=t=>{if(t)r.dataset.theme=t;"
+            "document.querySelectorAll('meta[name=theme-color]').forEach(x=>{if(t)x.content=c[t]});"
+            "const b=document.querySelector('.theme');if(b)b.setAttribute('aria-pressed',cur()==='dark')};"
+            "if(s==='light'||s==='dark')r.dataset.theme=s;"
+            "addEventListener('DOMContentLoaded',()=>{set(r.dataset.theme);m.addEventListener('change',()=>set(r.dataset.theme))});"
+            "addEventListener('click',e=>{if(!e.target.closest('.theme'))return;"
+            "const t=cur()==='dark'?'light':'dark';try{localStorage.setItem(k,t)}catch(e){}set(t)})})()")
+THEME_ICONS = ('<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/>'
+               '<path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>'
+               '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>')
+
+# The emblem from the posters: rays rising from the rim of a glass.
+EMBLEM = '<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M60 58 L14 20 M60 58 L28 8 M60 58 L46 2 M60 58 L60 0 M60 58 L74 2 M60 58 L92 8 M60 58 L106 20"/><path d="M4 58 H116"/><circle cx="60" cy="58" r="10"/></svg>'
 
 def foot(lang, up, scripts=('site.js',), current=None):
     u, home = UI[lang], up + PREFIX[lang]
     cur = lambda k: ' aria-current="page"' if k == current else ''
     js = ''.join(f'<script src="{up}assets/{s}" defer></script>\n' for s in scripts)
-    return f'''<footer class="surface">
-  <div class="col pad">
-    <div>
-      <a href="{home or './'}" class="logo poster">Dernier Verre</a>
-      <p class="body muted" style="margin-top:10px">{u['tagline']}</p>
-    </div>
-    <nav aria-label="Footer">
-      <a href="{home}#how">{u['nav_how']}</a>
-      <a href="{home}#bar">{u['nav_bar']}</a>
-      <a href="{home}#features">{u['nav_features']}</a>
-      <a href="{home}cocktails/">{u['all_recipes']}</a>
-      <a href="{home}{GDIR[lang]}/"{cur('guides')}>{u['nav_guides']}</a>
-      <a href="{home}#faq">{u['nav_faq']}</a>
-      <a href="{home}{PAGES['support'][lang]}/"{cur('support')}>{u['nav_support']}</a>
-      <a href="{home}{PAGES['privacy'][lang]}/"{cur('privacy')}>{u['nav_privacy']}</a>
-    </nav>
-    <div class="legal">
-      <span class="legal-left"><span>© <span id="year">{date.today().year}</span> Dernier Verre</span> <span class="credit">{u['credit'].replace('{heart}', HEART)}</span></span>
-      <span>{u['drink_resp']}</span>
-    </div>
+    store = f'<li><a href="{APP_STORE}">App Store</a></li>' if APP_STORE else ''
+    cur_lang = lambda l: ' aria-current="true"' if l == lang else ''
+    col = lambda title, links: f'<div><p class="kicker">{title}</p><ul>{"".join(links)}</ul></div>'
+    langs = [f'<li><a href="{up}{PREFIX[l]}" hreflang="{l}" lang="{l}"{cur_lang(l)}>{UI[l]["lang_name"]}</a></li>' for l in LANGS]
+    return f'''<footer class="site" id="download">
+  <div class="col pad foot-top">
+    {EMBLEM}
+    <a href="{home or './'}" class="foot-word">Dernier Verre</a>
+    <p class="foot-tag">{u['tagline']}</p>
+    {store_button(u['cta_download'], 'pill accent')}
+  </div>
+  <nav class="col pad foot-cols" aria-label="Footer">
+    {col(u['carte'], [f'<li><a href="{home}cocktails/"{cur("list")}>{e(u["all_n_short"].format(n=N))}</a></li>',
+                      f'<li><a href="{home}cocktails/{COLL["mocktails"]["slug"][lang]}/">{e(COLL["mocktails"][lang]["nav"])}</a></li>',
+                      f'<li><a href="{home}#bar">{u["nav_bar"]}</a></li>'])}
+    {col(u['nav_guides'], [f'<li><a href="{home}{GDIR[lang]}/"{cur("guides")}>{u["guides_all"]}</a></li>',
+                           f'<li><a href="{home}{GDIR[lang]}/{GUIDE["home-bar"]["slug"][lang]}/">{e(GUIDE["home-bar"][lang]["nav"])}</a></li>',
+                           f'<li><a href="{home}{GDIR[lang]}/{GUIDE["techniques"]["slug"][lang]}/">{e(GUIDE["techniques"][lang]["nav"])}</a></li>'])}
+    {col(u['foot_app'], [store, f'<li><a href="{home}{PAGES["support"][lang]}/"{cur("support")}>{u["nav_support"]}</a></li>',
+                         f'<li><a href="{home}{PAGES["privacy"][lang]}/"{cur("privacy")}>{u["nav_privacy"]}</a></li>'])}
+    {col(u['foot_langs'], langs)}
+  </nav>
+  <div class="col pad legal">
+    <span>© <span id="year">{date.today().year}</span> Dernier Verre</span>
+    <span class="credit">{u['credit'].replace('{heart}', HEART)}</span>
+    <span>{u['fact1']} · {u['fact4']}</span>
+    <span>{u['drink_resp']}</span>
   </div>
 </footer>
 {js}</body>
 </html>
 '''
 
-def tile(c, lang, home, heading='h3'):
-    ings = ' · '.join(re.sub(r'\s*\(.*\)$', '', DATA[lang]['ingredients'][m['id']]) for m in c['ingredients'] if not m.get('optional'))
-    return (f'<a class="tile" href="{home}cocktails/{c["id"]}/" data-base="{c["base"]}" style="--bg:{c["color"]};--ink:{c["ink"]}">'
-            f'<p class="kicker">N° {c["n"]:02d} · {e(DATA[lang]["labels"]["base"][c["base"]])}</p>'
-            f'<div><{heading} class="poster">{e(c["name"])}</{heading}><p class="ing">{e(ings)}</p></div></a>')
+def assets_up(home, lang):
+    """The way back to the site root from a page whose home link is `home`."""
+    return home[:len(home) - len(PREFIX[lang])] if PREFIX[lang] and home.endswith(PREFIX[lang]) else home
+
+def poster_img(c, lang, up, cls='', lazy=True, alt=''):
+    klass = f' class="{cls}"' if cls else ''
+    lazy = ' loading="lazy" decoding="async"' if lazy else ''
+    return f'<img{klass} src="{up}assets/posters/{c["id"]}.svg" width="300" height="400" alt="{e(alt)}"{lazy}>'
+
+def tile(c, lang, home, heading='h3', up=None):
+    """A poster in the gallery: the illustration, its name and number, its tagline.
+    `home` leads to the language's home page, `up` to the site root (worked out from `home` if omitted)."""
+    return (f'<a class="tile" href="{home}cocktails/{c["id"]}/" data-base="{c["base"]}">'
+            + poster_img(c, lang, assets_up(home, lang) if up is None else up)
+            + f'<span class="tile-meta"><{heading} class="tile-name">{e(c["name"])}</{heading}><span class="tile-n">N° {c["n"]:02d}</span></span>'
+            f'<span class="tile-tag">{e(c["tagline"])}</span></a>')
 
 def crumbs(items):
     return {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -376,10 +475,12 @@ def write(rel, text):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text)
 
+def faq_items(items, indent=''):
+    """Questions and answers, always visible (no accordion): readers and search engines see every answer."""
+    return '\n'.join(f'{indent}<div class="qa"><h3 class="poster">{q}</h3><p class="body">{a}</p></div>' for q, a in items)
+
 def faq_html(items):
-    return '<div class="faq">\n' + '\n'.join(
-        f'<details><summary><h3 class="poster">{q}</h3><span class="plus" aria-hidden="true">+</span></summary><p class="body">{a}</p></details>'
-        for q, a in items) + '\n</div>'
+    return '<div class="faq">\n' + faq_items(items) + '\n</div>'
 
 def faq_ld(items, path, lang):
     strip = lambda s: re.sub(r'<[^>]+>', '', s)
@@ -480,7 +581,7 @@ def explore(lang, home, skip=None):
 def app_box(lang):
     u = UI[lang]
     return f'''  <section class="col pad" aria-labelledby="app-h">
-    <div class="r-app">
+    <div class="app-box">
       <div>
         <h2 class="poster" id="app-h">{u["app_h2"]}</h2>
         <p class="body">{u["app_body"]}</p>
@@ -491,6 +592,7 @@ def app_box(lang):
 '''
 
 BY_BASE = {lang: {} for lang in LANGS}
+HERO_TRIO = ('manhattan', 'negroni', 'french-75')  # the posters fanned out in the home hero
 for lang in LANGS:
     for c in C[lang]: BY_BASE[lang].setdefault(c['base'], []).append(c)
 N = len(recipes)
@@ -511,21 +613,28 @@ for lang in LANGS:
                        'ing': [[m['id'], m.get('ml'), bool(m.get('optional'))] for m in c['ingredients']]} for c in C[lang]],
         'ingredients': d['ingredients'], 'base': L['base'], 'ui': u['js'],
     }
+    if lang == 'en':  # the posters are the same in every language
+        for i, r in enumerate(recipes):
+            write(f'assets/posters/{r["id"]}.svg', posters.render(r, i) + '\n')
     write(f'assets/data.{lang}.js', '/* Generated by tools/build.py — do not edit. */\nwindow.DV = '
           + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
     # ---------- home ----------
     path, alt = f'/{P}', {l: f'/{PREFIX[l]}' for l in LANGS}
     up = up_for(path)
-    faq = '\n'.join(f'    <details><summary><h3 class="poster">{q}</h3><span class="plus" aria-hidden="true">+</span></summary><p class="body">{a}</p></details>'
-                    for q, a in u['faq'])
-    library = '\n'.join(tile(c, lang, '') for c in C[lang]) + (
+    faq = faq_items(u['faq'], '    ')
+    library = '\n'.join(tile(c, lang, '', up=up) for c in C[lang]) + (
         f'\n<div class="tile end"><p class="poster">{u["thats_all"]}</p><p class="body">{u["cant_choose"]}</p>'
         f'<button type="button" class="pill" id="surprise">{u["surprise_me"]}</button></div>')
+    trio = [BYID[lang][i] for i in HERO_TRIO]  # left, centre, right
+    trio_html = ''.join(f'      {poster_img(c, lang, up, cls, lazy=False, alt=u["poster_alt"].format(name=c["name"]))}\n'
+                        for c, cls in zip(trio, ('l', 'c', 'r')))
+    trio_html += f'      <figcaption class="kicker muted">{" · ".join(e(c["name"]) for c in trio)}</figcaption>'
     values = {**{k: v for k, v in u.items() if isinstance(v, str)},
-              'lib_count': u['lib_count'].format(n=N), 'lib_h2': u['lib_h2'].format(n=N),
+              'lib_count': u['lib_count'].format(n=N), 'hero_browse': u['hero_browse'].format(n=N),
+              'n': str(N), 'n_free': str(sum(c['base'] == 'sansAlcool' for c in C[lang])),
               'store_button': store_button(u['cta_download']), 'library': library, 'faq': faq, 'ads': ads(lang, up),
-              'swatches': ''.join(f'<i style="background:{c["color"]}"></i>' for c in C[lang][::4])}
+              'trio': trio_html}
     body = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], HOME)
     app = {'@type': 'MobileApplication', '@id': f'{SITE}/#app', 'name': 'Dernier Verre', 'operatingSystem': 'iOS',
            'applicationCategory': 'LifestyleApplication', 'description': u['home_desc'], 'image': f'{SITE}/assets/icons/icon-1024.png',
@@ -575,81 +684,84 @@ for lang in LANGS:
                 + e(u['twin_free' if twin['base'] == 'sansAlcool' else 'twin_original'].format(name=twin['name'])) + ' →</a></p>') if twin else ''
         more_link = (f'{home}cocktails/{bcoll["slug"][lang]}/', u['coll_all'].format(name=bcoll[lang]['nav'])) if bcoll else (f'{home}cocktails/', u['all_n'].format(n=N))
 
-        facts = ''.join(f'<div class="fact"><p class="kicker">{k}</p><p class="poster">{e(v)}</p></div>' for k, v in [
+        facts = ''.join(f'<div class="fact"><dt>{k}</dt><dd>{e(v)}</dd></div>' for k, v in [
             (u['strength'], L['strength'][c['strength']]), (u['difficulty'], L['difficulty'][c['difficulty']]), (u['method'], L['method'][c['method']])])
         tags = ''.join(f'<span class="tagpill">{o[0]} {e(o[1])}</span>' for o in (L['occasions'][x] for x in c['occasions']))
         tags += ''.join(f'<span class="tagpill">{e(L["flavors"][x])}</span>' for x in c['flavors'])
         ings = ''.join(
             f'<li class="ing-row"><span><span class="ing-name">{e(d["ingredients"][m["id"]])}</span>'
             + (f'<span class="opt">{u["optional"]}</span>' if m.get('optional') else '')
-            + f'</span><span class="poster q"{qty_attrs(m, lang)}>{e(qty(m, lang))}</span></li>' for m in c['ingredients'])
-        steps = ''.join(f'<li><span class="poster sn" aria-hidden="true">{j:02d}</span><span>{e(s)}</span></li>' for j, s in enumerate(c['steps'], 1))
+            + f'</span><span class="dots" aria-hidden="true"></span><span class="q"{qty_attrs(m, lang)}>{e(qty(m, lang))}</span></li>' for m in c['ingredients'])
+        steps = ''.join(f'<li><span class="sn" aria-hidden="true">{j:02d}</span><span>{e(s)}</span></li>' for j, s in enumerate(c['steps'], 1))
         garnish = f'<p class="garnish"><b>{u["garnish"]}</b> {e(c["garnish"])}</p>' if c['garnish'] else ''
         same = [x for x in BY_BASE[lang][c['base']] if x is not c]
         if len(same) < 4:
             same += [x for x in C[lang][i + 1:] + C[lang][:i] if x not in same and x is not c][:4 - len(same)]
         more_title = u['more_with'].format(base=base.lower() if lang == 'en' else base) if len(BY_BASE[lang][c['base']]) > 1 else u['also_like']
         gw = u['glass']
+        story, story_faq = story_html(c, lang, u)
+        page_ld = [recipe_ld, bc] + ([faq_ld(story_faq, path, lang)] if story_faq else [])
 
-        page = head(lang, title, meta_desc(c, lang), path, alt, [recipe_ld, bc], c['color'], img_w) + f'''
+        story_h2 = STORIES.get(c['id'], {}).get(lang, {}).get('h2', '')
+        caption = u['poster_n'].format(n=f'{c["n"]:02d}') + (f' · {e(story_h2)}' if story_h2 and len(story_h2) <= 36 else '')
+        crumb_coll = f'<span aria-hidden="true">/</span><a href="{home}cocktails/{bcoll["slug"][lang]}/">{e(bcoll[lang]["nav"])}</a>' if bcoll else ''
+        app_inner = f'<p><em>{u["app_in"]}</em> {u["app_teaser"]}</p><span class="go">{APPLE} App Store →</span>'
+        app_link = f'<a class="r-app" href="{APP_STORE}" data-appstore>{app_inner}</a>' if APP_STORE else f'<div class="r-app">{app_inner}</div>'
+
+        page = head(lang, title, meta_desc(c, lang), path, alt, page_ld, None, img_w) + f'''
 <main class="recipe" id="top">
-  <nav class="col pad r-nav" aria-label="Breadcrumb">
-    <a class="chip" href="{home}cocktails/">{u["back"]}</a>
-    <span class="kicker">N° {c["n"]:02d} / {N}</span>
+  <nav class="col pad crumbs" aria-label="{u["crumbs_label"]}">
+    <a href="{home or './'}">{u["home"]}</a><span aria-hidden="true">/</span><a href="{home}cocktails/">{u["carte"]}</a>{crumb_coll}<span aria-hidden="true">/</span><span aria-current="page">{e(c["name"])}</span>
   </nav>
 
   <article>
-  <div class="col pad">
-    <header class="r-poster">
-      <p class="kicker">{e(base)} · {e(glass)}</p>
+  <div class="col pad r-top">
+    <figure class="r-fig">
+      {poster_img(c, lang, up, lazy=False, alt=u["poster_alt"].format(name=c["name"]))}
+      <figcaption class="kicker muted">{caption}</figcaption>
+    </figure>
+    <div class="r-main">
+      <p class="kicker lined">{e(base)} · {e(glass)}</p>
       <h1 class="poster r-title">{e(c["name"])}</h1>
-      <p class="lead">{e(c["tagline"])}</p>
-      <div class="facts-row">{facts}</div>
+      <p class="r-tagline">{e(c["tagline"])}</p>
+      <p class="r-answer">{e(s1)} {e(s2)}</p>
+      <p class="r-desc">{e(c["description"])}</p>
+      <dl class="facts-row">{facts}</dl>
       <div class="tags">{tags}</div>
-    </header>
-    <p class="r-answer">{e(s1)} {e(s2)}</p>
-    <p class="r-desc">{e(c["description"])}</p>
-    {twin}
-    {links}
-  </div>
+      {twin}
 
-  <div class="col pad r-grid">
-    <section class="r-ing" aria-labelledby="ing-h">
-      <div class="r-ing-head">
-        <h2 class="poster" id="ing-h">{u["ingredients"]}</h2>
-        <div class="seg" role="group" aria-label="{u["units"]}">
-          <button type="button" data-unit="ml" aria-pressed="true">ml</button><button type="button" data-unit="oz" aria-pressed="false">oz</button>
+      <section class="r-ing" aria-labelledby="ing-h">
+        <div class="r-ing-head">
+          <h2 class="r-h2" id="ing-h">{u["ingredients"]}</h2>
+          <div class="r-ctl">
+            <div class="servings">
+              <button type="button" class="circle" data-step="-1" aria-label="{u["fewer"]}">−</button>
+              <span id="servings" aria-live="polite" data-one="{gw[0]}" data-many="{gw[1]}">1 {gw[0]}</span>
+              <button type="button" class="circle" data-step="1" aria-label="{u["more_glasses"]}">+</button>
+            </div>
+            <div class="seg" role="group" aria-label="{u["units"]}">
+              <button type="button" data-unit="ml" aria-pressed="true">ml</button><button type="button" data-unit="oz" aria-pressed="false">oz</button>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="servings">
-        <span class="poster" id="servings" aria-live="polite" data-one="{gw[0]}" data-many="{gw[1]}">1 {gw[0]}</span>
-        <button type="button" class="circle" data-step="-1" aria-label="{u["fewer"]}">−</button>
-        <button type="button" class="circle" data-step="1" aria-label="{u["more_glasses"]}">+</button>
-      </div>
-      <ul class="ing-list">{ings}</ul>
-      {garnish}
-    </section>
+        <ul class="ing-list">{ings}</ul>
+        {garnish}
+      </section>
 
-    <section class="r-steps" aria-labelledby="steps-h">
-      <h2 class="poster" id="steps-h">{u["preparation"]}</h2>
-      <ol class="step-list">{steps}</ol>
-    </section>
+      <section class="r-steps" aria-labelledby="steps-h">
+        <h2 class="r-h2" id="steps-h">{u["preparation"]}</h2>
+        <ol class="step-list">{steps}</ol>
+      </section>
+      {app_link}
+      {links}
+    </div>
   </div>
+{story}
   </article>
 
-  <section class="col pad" aria-labelledby="app-h">
-    <div class="r-app">
-      <div>
-        <h2 class="poster" id="app-h">{u["app_h2"]}</h2>
-        <p class="body">{u["app_body"]}</p>
-      </div>
-      {store_button(u["download_short"])}
-    </div>
-  </section>
-
-  <section class="col r-more" aria-labelledby="more-h">
-    <div class="pad r-more-head"><h2 class="kicker" id="more-h">{e(more_title)}</h2><a class="kicker" href="{more_link[0]}">{e(more_link[1])}</a></div>
-    <div class="lib">{"".join(tile(x, lang, home) for x in same[:6])}</div>
+  <section class="col pad r-more" aria-labelledby="more-h">
+    <div class="r-more-head"><h2 class="poster" id="more-h">{e(more_title)}</h2><a class="kicker" href="{more_link[0]}">{e(more_link[1])}</a></div>
+    <div class="lib">{"".join(tile(x, lang, home) for x in same[:4])}</div>
   </section>
 
   <nav class="col pad r-pn" aria-label="{u["prev"]} / {u["next"]}">
@@ -668,8 +780,8 @@ for lang in LANGS:
     order = [k for k in L['base'] if k in BY_BASE[lang]]
     groups = ''.join(f'''
   <section class="col r-group" id="{k}" aria-labelledby="g-{k}">
-    <div class="pad r-more-head"><h2 class="kicker" id="g-{k}">{e(L["base"][k])}</h2>{f'<a class="kicker" href="{home}cocktails/{BASE_COLL[k]["slug"][lang]}/">{e(u["coll_all"].format(name=BASE_COLL[k][lang]["nav"]))}</a>' if k in BASE_COLL else f'<span class="kicker">{len(BY_BASE[lang][k])}</span>'}</div>
-    <div class="lib">{"".join(tile(c, lang, home) for c in BY_BASE[lang][k])}</div>
+    <div class="pad r-more-head"><h2 class="poster" id="g-{k}">{e(L["base"][k])}</h2>{f'<a class="kicker" href="{home}cocktails/{BASE_COLL[k]["slug"][lang]}/">{e(u["coll_all"].format(name=BASE_COLL[k][lang]["nav"]))}</a>' if k in BASE_COLL else f'<span class="kicker">{len(BY_BASE[lang][k])}</span>'}</div>
+    <div class="pad"><div class="lib">{"".join(tile(c, lang, home) for c in BY_BASE[lang][k])}</div></div>
   </section>''' for k in order)
     jump = ''.join(f'<a class="chip" href="#{k}">{e(L["base"][k])}</a>' for k in order)
     item_list = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': u['list_title'].format(n=N), 'url': SITE + path,
@@ -683,7 +795,7 @@ for lang in LANGS:
     <p class="kicker">{u["list_kicker"].format(n=N)}</p>
     <h1 class="poster r-title list-title">{u["list_h1"]}</h1>
     <p class="lead">{u["list_lead"]}</p>
-    <nav class="lib-filters jump" aria-label="{u["jump_label"]}">{jump}</nav>
+    <nav class="jump" aria-label="{u["jump_label"]}">{jump}</nav>
   </section>
   {groups}
   <section class="col pad c-explore" aria-labelledby="explore-h">
@@ -691,7 +803,7 @@ for lang in LANGS:
     {explore(lang, home)}
   </section>
 </main>
-''' + foot(lang, up, ('site.js', 'recipe.js')))
+''' + foot(lang, up, ('site.js', 'recipe.js'), current='list'))
     if lang == 'en': sitemap.insert(1, alt)
 
     # ---------- collections: /cocktails/<slug>/ ----------
@@ -716,7 +828,7 @@ for lang in LANGS:
     <h1 class="poster r-title c-title">{e(t["h1"])}</h1>
     <p class="lead c-lead">{t["lead"]}</p>
   </section>
-  <section class="col" aria-label="{e(t["nav"])}">
+  <section class="col pad" aria-label="{e(t["nav"])}">
     <div class="lib">{"".join(tile(c, lang, home, 'h2') for c in cs)}</div>
   </section>
   <article class="col pad doc c-doc">
@@ -798,8 +910,7 @@ for lang in LANGS:
         path = alt[lang]
         up = up_for(path)
         home = up + P
-        faq = '\n'.join(f'<details><summary><h3 class="poster">{q}</h3><span class="plus" aria-hidden="true">+</span></summary><p class="body">{a}</p></details>'
-                        for q, a in u['support_faq'])
+        faq = faq_items(u['support_faq'])
         values = {'faq': f'<div class="faq">\n{faq}\n</div>', 'privacy': f'{home}{PAGES["privacy"][lang]}/'}
         body = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], (ROOT / f'src/{page}.{lang}.html').read_text())
         updated = f'<p class="kicker doc-updated">{u["updated"].format(date=u["updated_date"])}</p>' if page == 'privacy' else ''
@@ -851,13 +962,13 @@ lines = ['# Dernier Verre', '', f'> {en["home_desc"]}', '',
          '## FAQ'] + [f'- **{q}** {a}' for q, a in en['faq']] + ['', '## Collections'] + [
          f'- [{x["en"]["nav"]}]({SITE}{coll_path(x, "en")}): {x["en"]["desc"]}' for x in COLLS] + ['', '## Guides'] + [
          f'- [{x["en"]["nav"]}]({SITE}{guide_path(x, "en")}): {x["en"]["desc"]}' for x in GUIDES] + ['', '## Recipes'] + [
-         f'- [{c["name"]}]({SITE}/cocktails/{c["id"]}/): {" ".join(summary(c, "en"))}' for c in C['en']] + ['']
+         f'- [{c["name"]}]({SITE}/cocktails/{c["id"]}/): {" ".join(summary(c, "en"))}' + (f' Origin: {STORIES[c["id"]]["en"]["origin"]}' if c['id'] in STORIES else '') for c in C['en']] + ['']
 write('llms.txt', '\n'.join(lines))
 
 # ---------- misc ----------
 write('site.webmanifest', json.dumps({
     'name': 'Dernier Verre', 'short_name': 'Dernier Verre', 'start_url': '/', 'scope': '/', 'display': 'standalone',
-    'theme_color': '#F4F2EC', 'background_color': '#F4F2EC',
+    'theme_color': '#F6F2EA', 'background_color': '#F6F2EA',
     'icons': [{'src': '/android-chrome-192x192.png', 'sizes': '192x192', 'type': 'image/png'},
               {'src': '/android-chrome-512x512.png', 'sizes': '512x512', 'type': 'image/png'},
               {'src': '/assets/icons/icon-maskable-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'maskable'},

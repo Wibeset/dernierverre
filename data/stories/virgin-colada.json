@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin colada",
+  "origin": "An alcohol-free version of the Piña colada, Puerto Rico’s official drink, keeping its pineapple and coconut and leaving out the rum.",
+  "history": [
+   "The Virgin colada comes straight from the Piña colada, the blend of rum, coconut and pineapple usually credited to San Juan’s Caribe Hilton in 1954. The Piña colada was declared Puerto Rico’s official drink in 1978. Because its flavour comes mostly from fruit and coconut, it was always easy to make without rum, and resort bars have long served it that way to children and non-drinkers.",
+   "The Virgin colada uses a little more coconut cream and pineapple juice to make up for the missing rum, so it stays rich and creamy. An optional splash of lime adds the brightness that the spirit would otherwise bring."
+  ],
+  "quote": null,
+  "trivia": [
+   "In many beach bars, “virgin” is the standard word for an alcohol-free version of a cocktail, and the Virgin colada is one of the most requested.",
+   "The cream of coconut that made the Piña colada possible, Coco López, was developed in Puerto Rico in the early 1950s."
+  ],
+  "faq": [
+   [
+    "Does a Virgin colada taste like a Piña colada?",
+    "A Virgin colada tastes very close to a Piña colada, since pineapple and coconut carry the flavour. It is a little sweeter and fruitier, without the warmth of the rum."
+   ],
+   [
+    "Why add lime to a Virgin colada?",
+    "Lime is optional in a Virgin colada, but a splash balances the sweetness of the coconut and pineapple. It brings back some of the bite the rum would give."
+   ],
+   [
+    "Is a Virgin colada good for kids?",
+    "A Virgin colada contains no alcohol, so it is a favourite with kids at parties and by the pool. Serve it with a straw and a piece of pineapple."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire de la Piña colada sans alcool",
+  "origin": "Une version sans alcool de la Piña colada, boisson officielle de Porto Rico, qui garde l’ananas et la coco mais laisse de côté le rhum.",
+  "history": [
+   "La Piña colada sans alcool vient tout droit de la Piña colada, ce mélange de rhum, de coco et d’ananas qu’on attribue généralement au Caribe Hilton de San Juan, en 1954. La Piña colada a été proclamée boisson officielle de Porto Rico en 1978. Comme son goût vient surtout du fruit et de la coco, elle a toujours été facile à faire sans rhum. Les bars d’hôtel la servent ainsi depuis longtemps aux enfants et à ceux qui ne boivent pas.",
+   "La Piña colada sans alcool prend un peu plus de crème de coco et de jus d’ananas pour compenser l’absence de rhum : elle reste riche et onctueuse. Un trait de lime, facultatif, apporte la vivacité que l’alcool donnerait autrement."
+  ],
+  "quote": null,
+  "trivia": [
+   "Dans bien des bars de plage, « virgin » est le mot consacré pour la version sans alcool d’un cocktail, et la Virgin colada est l’une des plus demandées.",
+   "La crème de coco qui a rendu la Piña colada possible, le Coco López, a été mise au point à Porto Rico au début des années 1950."
+  ],
+  "faq": [
+   [
+    "La Piña colada sans alcool goûte-t-elle comme l’originale?",
+    "La Piña colada sans alcool goûte presque comme l’originale, puisque l’ananas et la coco portent les saveurs. Elle est un peu plus sucrée et fruitée, sans la chaleur du rhum."
+   ],
+   [
+    "Pourquoi ajouter de la lime à une Piña colada sans alcool?",
+    "La lime est facultative dans une Piña colada sans alcool, mais un trait équilibre le sucre de la coco et de l’ananas. Il redonne un peu du mordant qu’apporterait le rhum."
+   ],
+   [
+    "La Piña colada sans alcool convient-elle aux enfants?",
+    "La Piña colada sans alcool ne contient pas d’alcool : c’est une favorite des enfants dans les fêtes et au bord de la piscine. Servez-la avec une paille et un morceau d’ananas."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia de la Piña colada sin alcohol",
+  "origin": "Una versión sin alcohol de la Piña colada, la bebida oficial de Puerto Rico, que conserva la piña y el coco y deja fuera el ron.",
+  "history": [
+   "La Piña colada sin alcohol viene directamente de la Piña colada, la mezcla de ron, coco y piña que se suele atribuir al Caribe Hilton de San Juan, en 1954. La Piña colada fue declarada bebida oficial de Puerto Rico en 1978. Como su sabor viene sobre todo de la fruta y el coco, siempre fue fácil hacerla sin ron. Los bares de hotel la sirven así desde hace mucho a niños y a quienes no beben.",
+   "La Piña colada sin alcohol lleva algo más de crema de coco y zumo de piña para compensar la falta de ron, así que sigue siendo rica y cremosa. Un chorrito opcional de lima aporta la viveza que de otro modo daría el alcohol."
+  ],
+  "quote": null,
+  "trivia": [
+   "En muchos bares de playa, «virgin» es la palabra habitual para la versión sin alcohol de un cóctel, y la Virgin colada es de las más pedidas.",
+   "La crema de coco que hizo posible la Piña colada, Coco López, se desarrolló en Puerto Rico a principios de los años cincuenta."
+  ],
+  "faq": [
+   [
+    "¿La Piña colada sin alcohol sabe como la original?",
+    "La Piña colada sin alcohol sabe muy parecida a la original, porque la piña y el coco llevan el sabor. Es algo más dulce y afrutada, sin el calor del ron."
+   ],
+   [
+    "¿Por qué añadir lima a la Piña colada sin alcohol?",
+    "La lima es opcional en la Piña colada sin alcohol, pero un chorrito equilibra el dulzor del coco y la piña. Devuelve parte del carácter que daría el ron."
+   ],
+   [
+    "¿La Piña colada sin alcohol es apta para niños?",
+    "La Piña colada sin alcohol no lleva alcohol, así que es una favorita de los niños en fiestas y junto a la piscina. Sírvela con pajita y un trozo de piña."
+   ]
+  ]
+ }
+}

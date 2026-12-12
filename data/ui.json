@@ -17,7 +17,7 @@
   "home_title": "Dernier Verre — Free cocktail app with 67 recipes for iPhone",
   "home_desc": "Dernier Verre is a free iPhone cocktail app: 67 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.",
   "hero_tag": "Free · iPhone · 67 recipes",
-  "hero_h1": "<span>One more,</span><span>perfectly</span><span>mixed.</span>",
+  "hero_h1": "One more,<em>perfectly mixed.</em>",
   "hero_lead": "Dernier Verre turns what’s already in your cabinet into tonight’s cocktail. Swipe through full-screen posters, tick what’s in your bar, and mix with exact measures.",
   "cta_download": "Download on the App Store",
   "now_on_screen": "Now on screen",
@@ -55,7 +55,7 @@
   "f5_d": "Reached the end of the feed? Let chance pick. Not feeling it? One more idea.",
   "f6_t": "Favorites &amp; sharing",
   "f6_d": "Heart the keepers. Send a full recipe — ingredients, steps, garnish — to whoever’s pouring.",
-  "lib_count": "{n} posters",
+  "lib_count": "{n} cocktails",
   "lib_h2": "{n} classics. <em>Zero filler.</em>",
   "lib_lead": "From the Negroni to the Caesar, with 21 alcohol-free drinks so nobody holds an empty glass.",
   "lib_filter_label": "Filter by spirit",
@@ -121,8 +121,8 @@
    "nothing": "Nothing yet. Tick a few more bottles.",
    "more": "+ {n} more in the app",
    "posters": [
-    "{n} poster",
-    "{n} posters"
+    "{n} cocktail",
+    "{n} cocktails"
    ],
    "all": "All",
    "decimal": "."
@@ -267,7 +267,27 @@
   "th_bottle": "Add this bottle",
   "th_total": "Drinks you can make",
   "th_new": "New drinks",
-  "bar_start": "With no bottle at all (juices, syrups, soda only)"
+  "bar_start": "With no bottle at all (juices, syrups, soda only)",
+  "story_kicker": "The story",
+  "story_trivia": "Did you know?",
+  "story_sources": "Sources",
+  "hero_browse": "Browse all {n} cocktails →",
+  "stat_recipes": "recipes",
+  "stat_free": "alcohol-free",
+  "stat_offline_n": "100%",
+  "stat_offline": "offline",
+  "carte": "The menu",
+  "poster_alt": "Illustrated poster: {name}",
+  "poster_n": "Poster No. {n}",
+  "crumbs_label": "Breadcrumb",
+  "app_in": "In the app:",
+  "app_teaser": "tick your bar and see right away whether you can make it tonight.",
+  "faq_about": "{name}: your questions",
+  "all_n_short": "All {n} cocktails",
+  "guides_all": "All guides",
+  "foot_app": "The app",
+  "foot_langs": "Languages",
+  "theme_dark": "Dark mode"
  },
  "fr": {
   "locale": "fr_CA",
@@ -287,7 +307,7 @@
   "home_title": "Dernier Verre — App de cocktails gratuite, 67 recettes pour iPhone",
   "home_desc": "Dernier Verre, app de cocktails gratuite pour iPhone : 67 recettes classiques en affiches plein écran. Cochez votre bar, voyez quoi servir.",
   "hero_tag": "Gratuit · iPhone · 67 recettes",
-  "hero_h1": "<span>Un dernier,</span><span>parfaitement</span><span>dosé.</span>",
+  "hero_h1": "Un dernier,<em>parfaitement dosé.</em>",
   "hero_lead": "Dernier Verre transforme ce qu’il y a déjà dans votre armoire en cocktail de ce soir. Faites défiler des affiches plein écran, cochez votre bar et dosez au millilitre près.",
   "cta_download": "Télécharger sur l’App Store",
   "now_on_screen": "À l’écran",
@@ -325,7 +345,7 @@
   "f5_d": "Arrivé au bout du fil? Laissez le hasard choisir. Pas convaincu? Une autre idée.",
   "f6_t": "Favoris &amp; partage",
   "f6_d": "Gardez vos coups de cœur. Envoyez la recette complète — ingrédients, étapes, garniture — à qui fait le service.",
-  "lib_count": "{n} affiches",
+  "lib_count": "{n} cocktails",
   "lib_h2": "{n} classiques. <em>Zéro remplissage.</em>",
   "lib_lead": "Du Negroni au Caesar, avec 21 boissons sans alcool pour que personne n’ait le verre vide.",
   "lib_filter_label": "Filtrer par alcool",
@@ -391,8 +411,8 @@
    "nothing": "Rien pour l’instant. Cochez quelques bouteilles de plus.",
    "more": "+ {n} autres dans l’app",
    "posters": [
-    "{n} affiche",
-    "{n} affiches"
+    "{n} cocktail",
+    "{n} cocktails"
    ],
    "all": "Tous",
    "decimal": ","
@@ -537,7 +557,27 @@
   "th_bottle": "Ajoutez cette bouteille",
   "th_total": "Cocktails possibles",
   "th_new": "Nouveaux cocktails",
-  "bar_start": "Sans aucune bouteille (jus, sirops et eau gazeuse seulement)"
+  "bar_start": "Sans aucune bouteille (jus, sirops et eau gazeuse seulement)",
+  "story_kicker": "L’histoire",
+  "story_trivia": "Le saviez-vous?",
+  "story_sources": "Sources",
+  "hero_browse": "Parcourir les {n} cocktails →",
+  "stat_recipes": "recettes",
+  "stat_free": "sans alcool",
+  "stat_offline_n": "100 %",
+  "stat_offline": "hors ligne",
+  "carte": "La carte",
+  "poster_alt": "Affiche illustrée : {name}",
+  "poster_n": "Affiche N° {n}",
+  "crumbs_label": "Fil d’Ariane",
+  "app_in": "Dans l’app :",
+  "app_teaser": "cochez votre bar et voyez tout de suite si vous pouvez le faire ce soir.",
+  "faq_about": "{name} : vos questions",
+  "all_n_short": "Les {n} cocktails",
+  "guides_all": "Tous les guides",
+  "foot_app": "L’app",
+  "foot_langs": "Langues",
+  "theme_dark": "Mode sombre"
  },
  "es": {
   "locale": "es_ES",
@@ -557,7 +597,7 @@
   "home_title": "Dernier Verre — App de cócteles gratis con 67 recetas para iPhone",
   "home_desc": "Dernier Verre, la app de cócteles gratis para iPhone: 67 recetas clásicas en pósteres a pantalla completa. Marca tu bar y mira qué preparar.",
   "hero_tag": "Gratis · iPhone · 67 recetas",
-  "hero_h1": "<span>Una más,</span><span>en su punto</span><span>justo.</span>",
+  "hero_h1": "Una más,<em>en su punto justo.</em>",
   "hero_lead": "Dernier Verre convierte lo que ya tienes en el mueble bar en el cóctel de esta noche. Desliza pósteres a pantalla completa, marca lo que hay en tu bar y prepara con medidas exactas.",
   "cta_download": "Descárgala en el App Store",
   "now_on_screen": "En pantalla",
@@ -595,7 +635,7 @@
   "f5_d": "¿Llegaste al final del feed? Deja que decida el azar. ¿No te convence? Otra idea.",
   "f6_t": "Favoritos y compartir",
   "f6_d": "Guarda tus preferidos con un corazón. Envía la receta completa —ingredientes, pasos, decoración— a quien esté sirviendo.",
-  "lib_count": "{n} pósteres",
+  "lib_count": "{n} cócteles",
   "lib_h2": "{n} clásicos. <em>Cero relleno.</em>",
   "lib_lead": "Del Negroni al Caesar, con 21 bebidas sin alcohol para que nadie se quede con el vaso vacío.",
   "lib_filter_label": "Filtrar por alcohol",
@@ -661,8 +701,8 @@
    "nothing": "Nada por ahora. Marca algunas botellas más.",
    "more": "+ {n} más en la app",
    "posters": [
-    "{n} póster",
-    "{n} pósteres"
+    "{n} cóctel",
+    "{n} cócteles"
    ],
    "all": "Todos",
    "decimal": ","
@@ -807,6 +847,26 @@
   "th_bottle": "Añade esta botella",
   "th_total": "Cócteles posibles",
   "th_new": "Cócteles nuevos",
-  "bar_start": "Sin ninguna botella (solo zumos, jarabes y soda)"
+  "bar_start": "Sin ninguna botella (solo zumos, jarabes y soda)",
+  "story_kicker": "La historia",
+  "story_trivia": "¿Sabías que…?",
+  "story_sources": "Fuentes",
+  "hero_browse": "Ver los {n} cócteles →",
+  "stat_recipes": "recetas",
+  "stat_free": "sin alcohol",
+  "stat_offline_n": "100 %",
+  "stat_offline": "sin conexión",
+  "carte": "La carta",
+  "poster_alt": "Cartel ilustrado: {name}",
+  "poster_n": "Cartel n.º {n}",
+  "crumbs_label": "Ruta de navegación",
+  "app_in": "En la app:",
+  "app_teaser": "marca tu bar y mira al instante si puedes prepararlo esta noche.",
+  "faq_about": "{name}: tus preguntas",
+  "all_n_short": "Los {n} cócteles",
+  "guides_all": "Todas las guías",
+  "foot_app": "La app",
+  "foot_langs": "Idiomas",
+  "theme_dark": "Modo oscuro"
  }
 }

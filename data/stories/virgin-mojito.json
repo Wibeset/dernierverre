@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin mojito",
+  "origin": "An alcohol-free version of the classic Cuban Mojito, keeping its mint, lime, sugar and soda and leaving out the white rum.",
+  "history": [
+   "The Virgin mojito follows the Mojito, Havana’s highball of white rum, lime, sugar, mint and soda water, which went global in the 2000s. Most of a Mojito’s character comes from fresh mint and lime rather than from the rum. That made it one of the first classics bars could serve without alcohol and still keep its identity.",
+   "The Virgin mojito rode the rise of zero-proof drinking. More people wanted something better than a soft drink when driving, pregnant or simply not drinking. Without rum, the balance shifts toward lime and sugar, so the mint has to be fresh and gently pressed to carry the drink."
+  ],
+  "quote": null,
+  "trivia": [
+   "In Cuba the Mojito is traditionally made with hierbabuena, a mint milder than common spearmint; any fresh garden mint works for the virgin version.",
+   "Ginger ale or lemon-lime soda are popular substitutes for soda water when you want a sweeter Virgin mojito."
+  ],
+  "faq": [
+   [
+    "Does a Virgin mojito taste like a real Mojito?",
+    "A Virgin mojito tastes very close to the original, since mint and lime carry most of the flavour. It is lighter and a little more tart, without the warmth of the rum."
+   ],
+   [
+    "Why does my Virgin mojito taste flat?",
+    "A Virgin mojito tastes flat when the mint is torn or the soda has lost its fizz. Press the mint gently, use very cold soda water and add it last."
+   ],
+   [
+    "Is a Virgin mojito suitable for kids?",
+    "A Virgin mojito contains no alcohol, so it suits kids and anyone not drinking. It is fairly tart, so add a little more syrup for younger palates."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Mojito sans alcool",
+  "origin": "Une version sans alcool du Mojito cubain classique, qui garde la menthe, la lime, le sucre et l’eau gazeuse, mais laisse de côté le rhum blanc.",
+  "history": [
+   "Le Mojito sans alcool suit les traces du Mojito, le highball de La Havane au rhum blanc, à la lime, au sucre, à la menthe et à l’eau gazeuse, devenu mondial dans les années 2000. L’essentiel du caractère d’un Mojito vient de la menthe fraîche et de la lime plutôt que du rhum. C’est donc l’un des premiers classiques que les bars ont pu servir sans alcool sans qu’il perde son identité.",
+   "Le Mojito sans alcool a profité de l’essor des boissons sans alcool. De plus en plus de gens voulaient mieux qu’une boisson gazeuse au volant, pendant une grossesse ou simplement en soirée sans alcool. Sans rhum, l’équilibre penche vers la lime et le sucre : la menthe doit donc être fraîche et pressée doucement."
+  ],
+  "quote": null,
+  "trivia": [
+   "À Cuba, le Mojito se fait traditionnellement avec de la hierbabuena, une menthe plus douce que la menthe verte; n’importe quelle menthe fraîche du jardin convient à la version sans alcool.",
+   "Le ginger ale ou une boisson gazeuse citron-lime remplacent souvent l’eau gazeuse quand on veut un Mojito sans alcool plus sucré."
+  ],
+  "faq": [
+   [
+    "Le Mojito sans alcool goûte-t-il comme le vrai?",
+    "Le Mojito sans alcool goûte presque comme l’original, puisque la menthe et la lime portent l’essentiel des saveurs. Il est plus léger et un peu plus acidulé, sans la chaleur du rhum."
+   ],
+   [
+    "Pourquoi mon Mojito sans alcool goûte-t-il fade?",
+    "Un Mojito sans alcool goûte fade quand la menthe est déchiquetée ou que l’eau gazeuse a perdu ses bulles. Pressez la menthe doucement, utilisez de l’eau gazeuse bien froide et versez-la en dernier."
+   ],
+   [
+    "Le Mojito sans alcool convient-il aux enfants?",
+    "Le Mojito sans alcool ne contient pas d’alcool : il convient aux enfants comme à tous ceux qui ne boivent pas. Il est assez acidulé, alors ajoutez un peu de sirop pour les plus jeunes."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Mojito sin alcohol",
+  "origin": "Una versión sin alcohol del clásico Mojito cubano, que conserva la menta, la lima, el azúcar y el agua con gas y deja fuera el ron blanco.",
+  "history": [
+   "El Mojito sin alcohol sigue los pasos del Mojito, el highball de La Habana con ron blanco, lima, azúcar, menta y agua con gas que se hizo global en los años 2000. Casi todo el carácter de un Mojito viene de la menta fresca y la lima, no del ron. Por eso fue uno de los primeros clásicos que los bares pudieron servir sin alcohol sin perder su identidad.",
+   "El Mojito sin alcohol se benefició del auge de las bebidas sin alcohol. Cada vez más gente buscaba algo mejor que un refresco al volante, durante el embarazo o simplemente sin ganas de beber. Sin ron, el equilibrio se inclina hacia la lima y el azúcar, así que la menta debe ser fresca y presionarse con suavidad."
+  ],
+  "quote": null,
+  "trivia": [
+   "En Cuba el Mojito se hace tradicionalmente con hierbabuena, una menta más suave que la menta verde; para la versión sin alcohol sirve cualquier menta fresca.",
+   "El ginger ale o un refresco de lima-limón sustituyen a menudo al agua con gas cuando se quiere un Mojito sin alcohol más dulce."
+  ],
+  "faq": [
+   [
+    "¿El Mojito sin alcohol sabe como el original?",
+    "El Mojito sin alcohol sabe muy parecido al original, porque la menta y la lima llevan casi todo el sabor. Es más ligero y algo más ácido, sin el calor del ron."
+   ],
+   [
+    "¿Por qué mi Mojito sin alcohol sabe soso?",
+    "Un Mojito sin alcohol sabe soso cuando la menta está destrozada o el agua con gas ha perdido el gas. Presiona la menta con suavidad, usa agua con gas muy fría y añádela al final."
+   ],
+   [
+    "¿Pueden tomar Mojito sin alcohol los niños?",
+    "El Mojito sin alcohol no lleva alcohol, así que es apto para niños y para quien no bebe. Es bastante ácido: añade un poco más de almíbar para los más pequeños."
+   ]
+  ]
+ }
+}

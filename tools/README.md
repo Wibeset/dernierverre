@@ -15,10 +15,13 @@ Static HTML in English (`/`), French (`/fr/`) and Spanish (`/es/`), hosted on Gi
 | `data/es.json` | Spanish recipe copy, ingredients and labels. Names, taglines, steps, garnishes, ingredients and labels come from the app's `Recipes.xcstrings` / `Localizable.xcstrings`; descriptions are web-only |
 | `data/collections/<key>.json` | Collection pages (`/cocktails/<slug>/`): which recipes (`match`), slug and copy per language, FAQ. `{n}` is the recipe count |
 | `data/guides/<key>.json` | Guides (`/guides/<slug>/`, Spanish `/es/guias/`): practical articles and "X vs Y" comparisons. `recipes` lists the cocktails whose pages link to it |
+| `data/stories/<id>.json` | The story under each recipe, `en`, `fr` and `es`: `h2`, `origin` (one sentence, also in `llms.txt`), `history` (paragraphs), `quote` (`text`, `by`, `source`, or `null`), `trivia`, `faq` (also `FAQPage` JSON-LD). Plain text |
 | `src/privacy.<lang>.html`, `src/support.<lang>.html` | Privacy policy and support page bodies |
-| `assets/site.css` | All styles. Colours and type follow the app's `Theme` (Components.swift) |
+| `assets/site.css` | All styles (« A2 » look). Cream paper, ink, terracotta accent, as in the app's `Theme` (Components.swift) |
+| `assets/fonts/` | Jost and Cormorant Garamond (roman and italic), variable woff2, latin and latin-ext, SIL OFL (licences alongside) |
+| `tools/posters.py` | The illustrated poster of each cocktail. `build.py` writes them to `assets/posters/<id>.svg`; `python3 tools/posters.py ios ../dernierverre-ios` writes the app's copies |
 | `assets/home.js`, `recipe.js`, `site.js` | Hero preview and "My bar" demo; ml/oz and glasses; FAQ and reveal |
-| favicons at the root, `assets/icons/` | From the app's icon set (`~/Desktop/dernierverre-icons`) |
+| favicons at the root, `assets/icons/` | Drawn by `tools/icon.py` (`python3 tools/icon.py ../dernierverre-ios` also writes the app's AppIcon set: light, dark, tinted) |
 
 ## Build
 
@@ -53,7 +56,7 @@ python3 tools/build.py && python3 tools/images.py <new-ids>
 - Each page has a canonical URL, `hreflang` links to its other languages (+ `x-default` → English),
   Open Graph and Twitter tags with a generated image.
 - Structured data: `WebSite`, `Organization`, `MobileApplication` and `FAQPage` on the home pages;
-  `CollectionPage` + `ItemList` on the recipe lists; `Recipe` (with images) + `BreadcrumbList` on each cocktail.
+  `CollectionPage` + `ItemList` on the recipe lists; `Recipe` (with images) + `BreadcrumbList` + `FAQPage` (from its story) on each cocktail.
 - Each recipe opens with a one-sentence answer ("A Negroni is made with…"), also used as the meta description.
 - `llms.txt` summarizes the app, the FAQ and every recipe for answer engines.
 - `sitemap.xml` lists every language with alternates.

@@ -1,0 +1,95 @@
+{
+ "en": {
+  "h2": "The story of the Virgin Bellini",
+  "origin": "An alcohol-free version of the classic Bellini from Harry’s Bar in Venice, with alcohol-free sparkling wine in place of prosecco.",
+  "history": [
+   "The virgin Bellini borrows everything from Giuseppe Cipriani’s Venetian original except the alcohol. The white peach purée, which gives the Bellini its colour and most of its flavour, stays. Alcohol-free sparkling wine replaces the prosecco.",
+   "The Bellini is one of the easiest classics to make without alcohol. It is mostly fruit, so losing the alcohol changes it less than it would a spirit-forward drink. Alcohol-free sparkling wines have improved as demand for zero-proof drinks has grown. A dry one keeps the virgin Bellini from tasting like juice."
+  ],
+  "quote": null,
+  "trivia": [
+   "A brut alcohol-free sparkling wine works best in a virgin Bellini: the peach already brings plenty of sweetness.",
+   "Ripe white peaches matter even more here than in the original, since there is no wine character to lean on."
+  ],
+  "faq": [
+   [
+    "Does a virgin Bellini taste like the original?",
+    "A virgin Bellini tastes very close to the original. The peach purée carries most of the flavour, so the main difference is a slightly lighter body."
+   ],
+   [
+    "Can you use peach juice instead of purée?",
+    "You can, but a virgin Bellini made with juice is thinner and less fragrant. Purée gives the drink its texture and soft colour."
+   ],
+   [
+    "Can you make a virgin Bellini with sparkling water?",
+    "Yes. Sparkling water makes a lighter, less winey virgin Bellini. A squeeze of lemon helps replace the wine’s acidity."
+   ],
+   [
+    "Is there alcohol in alcohol-free sparkling wine?",
+    "Alcohol-free sparkling wine can contain a trace of alcohol. Dealcoholized wines are usually labelled up to 0.5% and some are 0.0%. Check the label if you need to avoid alcohol completely."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Bellini sans alcool",
+  "origin": "Une version sans alcool du classique Bellini du Harry’s Bar de Venise, avec du mousseux sans alcool à la place du prosecco.",
+  "history": [
+   "Le Bellini sans alcool emprunte tout à l’original vénitien de Giuseppe Cipriani, sauf l’alcool. La purée de pêche blanche, qui donne au Bellini sa couleur et l’essentiel de son goût, reste. Le mousseux sans alcool remplace le prosecco.",
+   "Le Bellini est l’un des classiques les plus faciles à faire sans alcool. Comme il est surtout composé de fruit, retirer l’alcool le change moins qu’un cocktail à base de spiritueux. Les mousseux sans alcool se sont beaucoup améliorés avec la demande croissante. Un mousseux sec évite que le Bellini sans alcool goûte le jus."
+  ],
+  "quote": null,
+  "trivia": [
+   "Un mousseux sans alcool brut convient le mieux au Bellini sans alcool : la pêche apporte déjà bien assez de sucre.",
+   "Des pêches blanches bien mûres comptent encore plus ici que dans l’original, puisqu’il n’y a pas de vin pour les soutenir."
+  ],
+  "faq": [
+   [
+    "Le Bellini sans alcool goûte-t-il comme l’original?",
+    "Le Bellini sans alcool est très proche de l’original. La purée de pêche porte l’essentiel du goût : la principale différence est un corps un peu plus léger."
+   ],
+   [
+    "Peut-on utiliser du jus de pêche au lieu de la purée?",
+    "Oui, mais un Bellini sans alcool au jus est plus liquide et moins parfumé. La purée donne au cocktail sa texture et sa couleur douce."
+   ],
+   [
+    "Peut-on faire un Bellini sans alcool avec de l’eau gazeuse?",
+    "Oui. L’eau gazeuse donne un Bellini sans alcool plus léger, moins vineux. Un trait de citron aide à remplacer l’acidité du vin."
+   ],
+   [
+    "Y a-t-il de l’alcool dans le mousseux sans alcool?",
+    "Le mousseux sans alcool peut contenir des traces d’alcool. Les vins désalcoolisés affichent généralement jusqu’à 0,5 %, et certains 0,0 %. Vérifiez l’étiquette si vous devez éviter tout alcool."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Bellini sin alcohol",
+  "origin": "Una versión sin alcohol del clásico Bellini del Harry’s Bar de Venecia, con espumoso sin alcohol en lugar de prosecco.",
+  "history": [
+   "El Bellini sin alcohol toma todo del original veneciano de Giuseppe Cipriani, salvo el alcohol. El puré de melocotón blanco, que da al Bellini su color y casi todo su sabor, se mantiene. El espumoso sin alcohol sustituye al prosecco.",
+   "El Bellini es uno de los clásicos más fáciles de hacer sin alcohol. Como es sobre todo fruta, quitarle el alcohol lo cambia menos que a un cóctel a base de destilados. Los espumosos sin alcohol han mejorado mucho con la creciente demanda. Uno seco evita que el Bellini sin alcohol sepa a zumo."
+  ],
+  "quote": null,
+  "trivia": [
+   "Un espumoso sin alcohol brut es el que mejor va en un Bellini sin alcohol: el melocotón ya aporta dulzor de sobra.",
+   "Los melocotones blancos bien maduros importan aún más aquí que en el original, porque no hay vino que los respalde."
+  ],
+  "faq": [
+   [
+    "¿El Bellini sin alcohol sabe como el original?",
+    "El Bellini sin alcohol se parece mucho al original. El puré de melocotón aporta casi todo el sabor, así que la diferencia principal es un cuerpo algo más ligero."
+   ],
+   [
+    "¿Se puede usar zumo de melocotón en vez de puré?",
+    "Se puede, pero un Bellini sin alcohol con zumo queda más aguado y menos aromático. El puré le da textura y su color suave."
+   ],
+   [
+    "¿Se puede hacer un Bellini sin alcohol con agua con gas?",
+    "Sí. El agua con gas da un Bellini sin alcohol más ligero y menos vinoso. Unas gotas de limón ayudan a sustituir la acidez del vino."
+   ],
+   [
+    "¿El espumoso sin alcohol lleva algo de alcohol?",
+    "El espumoso sin alcohol puede llevar trazas de alcohol. Los vinos desalcoholizados suelen indicar hasta un 0,5 % y algunos un 0,0 %. Revisa la etiqueta si necesitas evitarlo por completo."
+   ]
+  ]
+ }
+}

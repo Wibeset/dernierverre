@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin Hugo",
+  "origin": "An alcohol-free version of the Hugo, the elderflower spritz created in South Tyrol in 2005, made with elderflower syrup and alcohol-free sparkling wine.",
+  "history": [
+   "The Hugo was created in 2005 by bartender Roland Gruber in Naturns, South Tyrol. His recipe soon settled on elderflower syrup rather than liqueur. That makes the Hugo one of the easiest spritzes to make alcohol-free: only the prosecco needs replacing.",
+   "In a virgin Hugo, alcohol-free sparkling wine brings the dryness and fine bubbles of prosecco. Elderflower and mint carry the aroma, as in the original. The result stays light and floral, made for the patio."
+  ],
+  "quote": null,
+  "trivia": [
+   "Gruber’s first Hugo used lemon balm syrup, not elderflower; a lemon balm version also works without alcohol.",
+   "Press the mint gently: crushing it too hard releases bitter notes."
+  ],
+  "faq": [
+   [
+    "Does a virgin Hugo taste like the original?",
+    "A virgin Hugo tastes very close to the original, because elderflower and mint carry most of the flavour. It is slightly softer, without the bite of the prosecco."
+   ],
+   [
+    "Is there alcohol in non-alcoholic sparkling wine?",
+    "Non-alcoholic sparkling wine can still contain up to 0.5% alcohol, and some are labelled 0.0%. Check the label if you need a drink with no alcohol at all."
+   ],
+   [
+    "Can I make a virgin Hugo with sparkling water only?",
+    "Yes. A virgin Hugo made with sparkling water only is lighter and less winey. Add a squeeze of lime to balance the elderflower syrup."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Hugo sans alcool",
+  "origin": "Une version sans alcool du Hugo, le spritz au sureau créé dans le Haut-Adige en 2005, préparée avec du sirop de fleur de sureau et du mousseux sans alcool.",
+  "history": [
+   "Le Hugo a été créé en 2005 par le barman Roland Gruber à Naturns, dans le Haut-Adige. Sa recette s’est vite fixée sur le sirop de fleur de sureau plutôt que sur la liqueur. Le Hugo est donc l’un des spritz les plus faciles à faire sans alcool : il suffit de remplacer le prosecco.",
+   "Dans un Hugo sans alcool, le mousseux sans alcool apporte la sécheresse et les fines bulles du prosecco. Le sureau et la menthe portent le parfum, comme dans l’original. Le résultat reste léger et floral, fait pour la terrasse."
+  ],
+  "quote": null,
+  "trivia": [
+   "Le premier Hugo de Gruber utilisait du sirop de mélisse, pas de sureau; une version à la mélisse fonctionne aussi sans alcool.",
+   "Pressez la menthe doucement : trop l’écraser libère des notes amères."
+  ],
+  "faq": [
+   [
+    "Le Hugo sans alcool a-t-il le goût de l’original?",
+    "Le Hugo sans alcool est très proche de l’original, puisque le sureau et la menthe portent l’essentiel du goût. Il est simplement un peu plus doux, sans le mordant du prosecco."
+   ],
+   [
+    "Le mousseux sans alcool contient-il de l’alcool?",
+    "Le mousseux sans alcool peut encore contenir jusqu’à 0,5 % d’alcool, et certains sont étiquetés 0,0 %. Vérifiez l’étiquette si vous devez éviter tout alcool."
+   ],
+   [
+    "Peut-on faire un Hugo sans alcool avec seulement de l’eau gazeuse?",
+    "Oui. Un Hugo sans alcool fait seulement avec de l’eau gazeuse est plus léger et moins vineux. Ajoutez un trait de lime pour équilibrer le sirop de sureau."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Hugo sin alcohol",
+  "origin": "Una versión sin alcohol del Hugo, el spritz de saúco creado en el Tirol del Sur en 2005, preparada con sirope de flor de saúco y espumoso sin alcohol.",
+  "history": [
+   "El Hugo lo creó en 2005 el barman Roland Gruber en Naturns, en el Tirol del Sur. Su receta pronto se decantó por el sirope de flor de saúco en lugar del licor. Por eso el Hugo es uno de los spritz más fáciles de hacer sin alcohol: basta con sustituir el prosecco.",
+   "En un Hugo sin alcohol, el espumoso sin alcohol aporta la sequedad y la burbuja fina del prosecco. El saúco y la menta llevan el aroma, como en el original. El resultado sigue siendo ligero y floral, hecho para la terraza."
+  ],
+  "quote": null,
+  "trivia": [
+   "El primer Hugo de Gruber llevaba sirope de melisa, no de saúco; una versión con melisa también funciona sin alcohol.",
+   "Presiona la menta con suavidad: machacarla demasiado libera notas amargas."
+  ],
+  "faq": [
+   [
+    "¿El Hugo sin alcohol sabe como el original?",
+    "El Hugo sin alcohol se parece mucho al original, porque el saúco y la menta llevan casi todo el sabor. Es algo más suave, sin el mordiente del prosecco."
+   ],
+   [
+    "¿El espumoso sin alcohol lleva alcohol?",
+    "El espumoso sin alcohol puede contener todavía hasta un 0,5 % de alcohol, y algunos se etiquetan como 0,0 %. Revisa la etiqueta si necesitas evitar el alcohol por completo."
+   ],
+   [
+    "¿Se puede hacer un Hugo sin alcohol solo con agua con gas?",
+    "Sí. Un Hugo sin alcohol hecho solo con agua con gas es más ligero y menos vinoso. Añade un chorrito de lima para equilibrar el sirope de saúco."
+   ]
+  ]
+ }
+}

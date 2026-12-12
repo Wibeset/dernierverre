@@ -1,0 +1,59 @@
+{
+ "en": {
+  "h2": "The story of the Virgin Caesar",
+  "origin": "An alcohol-free version of the classic Caesar, the Clamato cocktail Walter Chell created at the Calgary Inn in 1969.",
+  "history": [
+   "The Virgin Caesar keeps everything that made Walter Chell’s 1969 Calgary creation famous except the vodka. The Clamato, lime, Worcestershire sauce, hot sauce and celery salt rim all stay. Since the vodka mostly adds warmth, the drink loses very little of its savoury, briny character.",
+   "The Virgin Caesar is a familiar request in Canada, where the Caesar is poured at brunch, on patios and at the cottage. It suits designated drivers and anyone taking a break. Among zero-proof drinks, it is one of the few that tastes almost exactly like the cocktail it comes from."
+  ],
+  "quote": null,
+  "trivia": [
+   "Clamato was launched by Mott’s in 1969, the same year Walter Chell created the Caesar in Calgary.",
+   "National Caesar Day, on the Thursday before the Victoria Day long weekend, is a good occasion to try the Virgin Caesar too."
+  ],
+  "faq": [
+   ["Does a Virgin Caesar taste like a regular Caesar?", "A Virgin Caesar tastes very much like a regular Caesar. The flavour comes from the Clamato, lime, spices and celery salt. In the original, the vodka adds warmth more than taste."],
+   ["What is Clamato?", "Clamato is a tomato juice seasoned with clam broth and spices, sold by Mott’s since 1969. It is what sets the Caesar apart from the Bloody Mary."],
+   ["Is a Virgin Caesar vegetarian?", "A Virgin Caesar is not vegetarian. Clamato contains clam broth and Worcestershire sauce usually contains anchovies. It is also unsuitable for people with a shellfish allergy."],
+   ["How do you make a Virgin Caesar more interesting?", "A Virgin Caesar takes well to a few extras. Try a splash of pickle brine, a little horseradish or black pepper. A pickled bean or olive garnish adds crunch."]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Caesar sans alcool",
+  "origin": "Une version sans alcool du grand classique Caesar, le cocktail au Clamato créé par Walter Chell au Calgary Inn en 1969.",
+  "history": [
+   "Le Caesar sans alcool garde tout ce qui a fait le succès de la création de Walter Chell à Calgary en 1969, sauf la vodka. Le Clamato, la lime, la sauce Worcestershire, la sauce piquante et le givrage au sel de céleri restent. Comme la vodka apporte surtout de la chaleur, le cocktail ne perd presque rien de son goût salé et iodé.",
+   "Le Caesar sans alcool est une demande courante au Canada, où le Caesar se boit au brunch, sur une terrasse ou au chalet. Il convient aux conducteurs désignés comme à ceux qui prennent une pause. Parmi les boissons sans alcool, c’est l’une des rares qui goûtent presque exactement comme le cocktail d’origine."
+  ],
+  "quote": null,
+  "trivia": [
+   "Mott’s a lancé le Clamato en 1969, l’année même où Walter Chell a créé le Caesar à Calgary.",
+   "La Journée nationale du Caesar, le jeudi qui précède la longue fin de semaine de mai, est aussi une belle occasion de goûter le Caesar sans alcool."
+  ],
+  "faq": [
+   ["Le Caesar sans alcool goûte-t-il comme le vrai?", "Le Caesar sans alcool goûte en grande partie comme le vrai. Le goût vient du Clamato, de la lime, des épices et du sel de céleri. Dans l’original, la vodka apporte plus de chaleur que de saveur."],
+   ["Qu’est-ce que le Clamato?", "Le Clamato est un jus de tomate assaisonné au bouillon de palourde et aux épices, vendu par Mott’s depuis 1969. C’est lui qui distingue le Caesar du Bloody Mary."],
+   ["Le Caesar sans alcool est-il végétarien?", "Le Caesar sans alcool n’est pas végétarien. Le Clamato contient du bouillon de palourde et la sauce Worcestershire, habituellement des anchois. Il ne convient pas non plus aux personnes allergiques aux fruits de mer."],
+   ["Comment relever un Caesar sans alcool?", "Le Caesar sans alcool se prête bien à quelques extras. Essayez un trait de saumure de cornichons, un peu de raifort ou du poivre noir. Un haricot mariné ou une olive en garniture ajoute du croquant."]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Caesar sin alcohol",
+  "origin": "Una versión sin alcohol del clásico Caesar, el cóctel de Clamato que Walter Chell creó en el Calgary Inn en 1969.",
+  "history": [
+   "El Caesar sin alcohol conserva todo lo que hizo famosa la creación de Walter Chell en Calgary en 1969, salvo el vodka. Se quedan el Clamato, la lima, la salsa Worcestershire, la salsa picante y el borde de sal de apio. Como el vodka aporta sobre todo calor, la bebida apenas pierde su carácter salado y marino.",
+   "El Caesar sin alcohol es un pedido habitual en Canadá, donde el Caesar se bebe en el brunch, en la terraza o en la casa de campo. Le sirve a quien conduce y a quien se toma un respiro. Entre las bebidas sin alcohol, es de las pocas que saben casi igual que el cóctel original."
+  ],
+  "quote": null,
+  "trivia": [
+   "Mott’s lanzó el Clamato en 1969, el mismo año en que Walter Chell creó el Caesar en Calgary.",
+   "El Día Nacional del Caesar, el jueves anterior al puente de Victoria Day en mayo, también es buena ocasión para probar el Caesar sin alcohol."
+  ],
+  "faq": [
+   ["¿El Caesar sin alcohol sabe como el original?", "El Caesar sin alcohol sabe mucho al original. El sabor viene del Clamato, la lima, las especias y la sal de apio. En el original, el vodka aporta más calor que sabor."],
+   ["¿Qué es el Clamato?", "El Clamato es un zumo de tomate sazonado con caldo de almeja y especias, que Mott’s vende desde 1969. Es lo que distingue el Caesar del Bloody Mary."],
+   ["¿El Caesar sin alcohol es vegetariano?", "El Caesar sin alcohol no es vegetariano. El Clamato lleva caldo de almeja y la salsa Worcestershire suele llevar anchoas. Tampoco es apto para personas alérgicas al marisco."],
+   ["¿Cómo se le da más gracia a un Caesar sin alcohol?", "El Caesar sin alcohol admite bien algunos extras. Prueba un chorrito de salmuera de pepinillos, un poco de rábano picante o pimienta negra. Una judía encurtida o una aceituna aportan un toque crujiente."]
+  ]
+ }
+}

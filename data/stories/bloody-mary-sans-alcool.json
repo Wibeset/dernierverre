@@ -1,0 +1,59 @@
+{
+ "en": {
+  "h2": "The story of the Virgin Mary",
+  "origin": "An alcohol-free version of the classic Bloody Mary, the vodka-and-tomato drink that took shape in Paris and New York in the 1920s and 1930s.",
+  "history": [
+   "The Virgin Mary is the Bloody Mary without the vodka, and it may be the easiest classic to convert. Vodka suited the original because it adds little flavour. The character comes from the tomato juice, lemon, Worcestershire sauce and hot sauce, and all of them stay in the glass.",
+   "The Virgin Mary has always felt at home at brunch. Tomato juice was already a popular appetizer in North America in the 1920s and 1930s, before the Bloody Mary became famous. As zero-proof drinks spread, the Virgin Mary remains one of the few mocktails that is savoury rather than sweet."
+  ],
+  "quote": null,
+  "trivia": [
+   "The Virgin Mary is sometimes jokingly called a Bloody Shame.",
+   "Serving tomato juice as a drink is often traced to 1917, when chef Louis Perrin offered it at the French Lick Springs Hotel in Indiana."
+  ],
+  "faq": [
+   ["Does a Virgin Mary taste like a Bloody Mary?", "A Virgin Mary tastes very close to a Bloody Mary. Vodka adds warmth and a little bite but almost no flavour. The tomato, lemon and spices carry the drink either way."],
+   ["Is a Virgin Mary completely alcohol-free?", "Yes, a Virgin Mary is alcohol-free. Without the vodka, it is tomato juice, lemon juice, Worcestershire sauce, hot sauce and salt, none of which is an alcoholic drink."],
+   ["How do you give a Virgin Mary more depth?", "A Virgin Mary gains depth from cracked black pepper, a little horseradish or a pinch of celery salt. A splash of pickle brine adds the sharpness the vodka would have brought."],
+   ["What is the difference between a Virgin Mary and a Virgin Caesar?", "A Virgin Mary uses plain tomato juice. A Virgin Caesar uses Clamato, a tomato juice seasoned with clam broth, and a celery salt rim, so it is saltier and more briny."]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Bloody Mary sans alcool",
+  "origin": "Une version sans alcool du grand classique Bloody Mary, le mélange vodka-tomate qui a pris forme entre Paris et New York dans les années 1920 et 1930.",
+  "history": [
+   "Le Bloody Mary sans alcool, qu’on appelle Virgin Mary en anglais, est le Bloody Mary sans la vodka. C’est peut-être le classique le plus facile à adapter. La vodka convenait à l’original justement parce qu’elle goûte peu. Le caractère vient du jus de tomate, du citron, de la sauce Worcestershire et de la sauce piquante.",
+   "Le Bloody Mary sans alcool a toujours eu sa place au brunch. Le jus de tomate était déjà une entrée populaire en Amérique du Nord dans les années 1920 et 1930, avant la gloire du Bloody Mary. Avec l’essor des boissons sans alcool, il reste l’un des rares mocktails salés plutôt que sucrés."
+  ],
+  "quote": null,
+  "trivia": [
+   "En anglais, on le surnomme parfois, pour rire, le Bloody Shame.",
+   "On fait souvent remonter le jus de tomate servi comme boisson à 1917, quand le chef Louis Perrin l’a proposé au French Lick Springs Hotel, en Indiana."
+  ],
+  "faq": [
+   ["Le Bloody Mary sans alcool goûte-t-il comme l’original?", "Le Bloody Mary sans alcool goûte presque comme l’original. La vodka apporte de la chaleur et un peu de mordant, mais très peu de saveur. La tomate, le citron et les épices font le travail dans les deux cas."],
+   ["Le Virgin Mary contient-il de l’alcool?", "Non, le Virgin Mary ne contient pas d’alcool. Sans la vodka, il ne reste que du jus de tomate, du jus de citron, de la sauce Worcestershire, de la sauce piquante et du sel."],
+   ["Comment donner plus de profondeur à un Bloody Mary sans alcool?", "Un Bloody Mary sans alcool gagne en profondeur avec du poivre noir concassé, un peu de raifort ou une pincée de sel de céleri. Un trait de saumure de cornichons remplace le mordant de la vodka."],
+   ["Quelle est la différence entre un Bloody Mary sans alcool et un Caesar sans alcool?", "Le Bloody Mary sans alcool se fait avec du jus de tomate. Le Caesar sans alcool se fait avec du Clamato, assaisonné au bouillon de palourde, dans un verre givré au sel de céleri. Il est plus salé et plus iodé."]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Bloody Mary sin alcohol",
+  "origin": "Una versión sin alcohol del clásico Bloody Mary, la mezcla de vodka y tomate que tomó forma entre París y Nueva York en los años veinte y treinta.",
+  "history": [
+   "El Bloody Mary sin alcohol, llamado Virgin Mary en inglés, es el Bloody Mary sin vodka. Quizá sea el clásico más fácil de adaptar. El vodka encajaba en el original precisamente porque aporta poco sabor: el carácter viene del zumo de tomate, el limón, la salsa Worcestershire y la salsa picante.",
+   "El Bloody Mary sin alcohol siempre ha tenido su sitio en el brunch. El zumo de tomate ya era un aperitivo popular en Norteamérica en los años veinte y treinta, antes de la fama del Bloody Mary. Con el auge de las bebidas sin alcohol, sigue siendo uno de los pocos mocktails salados en lugar de dulces."
+  ],
+  "quote": null,
+  "trivia": [
+   "En inglés a veces se le llama en broma Bloody Shame.",
+   "El zumo de tomate como bebida se suele remontar a 1917, cuando el chef Louis Perrin lo sirvió en el French Lick Springs Hotel de Indiana."
+  ],
+  "faq": [
+   ["¿El Bloody Mary sin alcohol sabe como el original?", "El Bloody Mary sin alcohol sabe casi igual que el original. El vodka aporta calor y algo de mordiente, pero muy poco sabor. El tomate, el limón y las especias sostienen la bebida en ambos casos."],
+   ["¿El Virgin Mary lleva alcohol?", "No, el Virgin Mary no lleva alcohol. Sin el vodka solo quedan zumo de tomate, zumo de limón, salsa Worcestershire, salsa picante y sal."],
+   ["¿Cómo se le da más profundidad a un Bloody Mary sin alcohol?", "Un Bloody Mary sin alcohol gana profundidad con pimienta negra recién molida, un poco de rábano picante o una pizca de sal de apio. Un chorrito de salmuera de pepinillos aporta el mordiente del vodka."],
+   ["¿Qué diferencia hay entre un Bloody Mary sin alcohol y un Caesar sin alcohol?", "El Bloody Mary sin alcohol lleva zumo de tomate. El Caesar sin alcohol lleva Clamato, sazonado con caldo de almeja, en un vaso escarchado con sal de apio. Es más salado y sabe más a mar."]
+  ]
+ }
+}

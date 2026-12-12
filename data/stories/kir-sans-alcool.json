@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin kir",
+  "origin": "An alcohol-free version of the classic Kir royal, the Burgundy aperitif named after Dijon mayor Félix Kir, made with blackcurrant syrup and alcohol-free sparkling wine.",
+  "history": [
+   "The Virgin kir borrows everything from the Kir royal except the alcohol. The original is crème de cassis topped with champagne. It is the festive version of the blanc-cassis that Canon Félix Kir served as mayor of Dijon after 1945.",
+   "In the Virgin kir, blackcurrant syrup replaces the liqueur and alcohol-free sparkling wine replaces the champagne. French families have long mixed blackcurrant syrup with water for children, so the flavour is familiar. What changed is the bubbles. As zero-proof drinks grew in the 2010s, dealcoholized sparkling wines became easy to find."
+  ],
+  "quote": null,
+  "trivia": [
+   "Blackcurrants are one of the richest fruit sources of vitamin C, although a syrup is mostly about flavour.",
+   "Because the syrup is denser than the wine, pouring it first lets the bubbles do the mixing."
+  ],
+  "faq": [
+   [
+    "Does a virgin kir taste like a Kir royal?",
+    "A virgin kir is close to a Kir royal in colour and fruit. Blackcurrant syrup is sweeter and less intense than crème de cassis, and alcohol-free sparkling wine is softer than champagne."
+   ],
+   [
+    "Which alcohol-free sparkling wine works best for a virgin kir?",
+    "A dry, brut-style alcohol-free sparkling wine works best in a virgin kir. Its acidity balances the sweet syrup; a sweet sparkling makes the drink taste like soda."
+   ],
+   [
+    "Is there alcohol in non-alcoholic sparkling wine?",
+    "Non-alcoholic sparkling wine can contain a trace of alcohol, usually up to 0.5%, while some brands are labelled 0.0%. Check the label if you need no alcohol at all."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Kir sans alcool",
+  "origin": "Une version sans alcool du classique Kir royal, l’apéritif bourguignon nommé d’après le maire de Dijon Félix Kir, faite de sirop de cassis et de mousseux sans alcool.",
+  "history": [
+   "Le Kir sans alcool emprunte tout au Kir royal, sauf l’alcool. L’original, c’est de la crème de cassis complétée de champagne. C’est la version festive du blanc-cassis que le chanoine Félix Kir servait comme maire de Dijon après 1945.",
+   "Dans le Kir sans alcool, le sirop de cassis remplace la liqueur et le mousseux sans alcool remplace le champagne. En France, on allonge depuis longtemps le sirop de cassis d’eau pour les enfants : le goût est familier. Ce qui a changé, ce sont les bulles. Avec l’essor du sans alcool dans les années 2010, les mousseux désalcoolisés sont devenus faciles à trouver."
+  ],
+  "quote": null,
+  "trivia": [
+   "Le cassis est l’un des fruits les plus riches en vitamine C, même si un sirop est surtout une affaire de goût.",
+   "Comme le sirop est plus dense que le vin, le verser en premier laisse les bulles faire le mélange."
+  ],
+  "faq": [
+   [
+    "Le kir sans alcool goûte-t-il comme un Kir royal?",
+    "Le kir sans alcool se rapproche du Kir royal par la couleur et le fruit. Le sirop de cassis est plus sucré et moins intense que la crème de cassis, et le mousseux sans alcool est plus doux que le champagne."
+   ],
+   [
+    "Quel mousseux sans alcool choisir pour un kir?",
+    "Pour un kir sans alcool, un mousseux sans alcool sec, de style brut, est le meilleur choix. Son acidité équilibre le sirop; un mousseux doux donne un goût de boisson gazeuse."
+   ],
+   [
+    "Y a-t-il de l’alcool dans le mousseux sans alcool?",
+    "Le mousseux sans alcool peut contenir une trace d’alcool, généralement jusqu’à 0,5 %, alors que certaines marques affichent 0,0 %. Vérifiez l’étiquette si vous ne voulez aucun alcool."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Kir sin alcohol",
+  "origin": "Una versión sin alcohol del clásico Kir royal, el aperitivo borgoñón que lleva el nombre del alcalde de Dijon Félix Kir, hecha con sirope de casis y espumoso sin alcohol.",
+  "history": [
+   "El Kir sin alcohol toma todo del Kir royal menos el alcohol. El original es crema de casis completada con champán. Es la versión festiva del blanc-cassis que el canónigo Félix Kir servía como alcalde de Dijon a partir de 1945.",
+   "En el Kir sin alcohol, el sirope de casis sustituye al licor y el espumoso sin alcohol ocupa el lugar del champán. En Francia el sirope de casis con agua es desde hace mucho una bebida infantil, así que el sabor resulta familiar. Lo que cambió fueron las burbujas. Con el auge de las bebidas sin alcohol en la década de 2010, los espumosos desalcoholizados se volvieron fáciles de encontrar."
+  ],
+  "quote": null,
+  "trivia": [
+   "La grosella negra es una de las frutas más ricas en vitamina C, aunque un sirope es sobre todo cuestión de sabor.",
+   "Como el sirope es más denso que el vino, verterlo primero deja que las burbujas hagan la mezcla."
+  ],
+  "faq": [
+   [
+    "¿Un kir sin alcohol sabe como un Kir royal?",
+    "El kir sin alcohol se parece al Kir royal en color y en fruta. El sirope de casis es más dulce y menos intenso que la crema de casis, y el espumoso sin alcohol es más suave que el champán."
+   ],
+   [
+    "¿Qué espumoso sin alcohol va mejor en un kir?",
+    "Para un kir sin alcohol, lo mejor es un espumoso sin alcohol seco, de estilo brut. Su acidez equilibra el sirope; uno dulce hace que sepa a refresco."
+   ],
+   [
+    "¿El espumoso sin alcohol lleva alcohol?",
+    "El espumoso sin alcohol puede contener una traza, normalmente hasta un 0,5 %, mientras que algunas marcas indican 0,0 %. Revisa la etiqueta si no quieres nada de alcohol."
+   ]
+  ]
+ }
+}

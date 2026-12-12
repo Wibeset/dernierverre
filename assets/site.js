@@ -1,8 +1,6 @@
-/* Shared by every page: FAQ opens one answer at a time, sections fade in on scroll. */
+/* Shared by every page: sections fade in on scroll. */
 (() => {
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const faq = document.querySelectorAll('.faq details');
-faq.forEach(d => d.addEventListener('toggle', () => { if (d.open) faq.forEach(o => o !== d && (o.open = false)); }));
 const year = document.getElementById('year'); if (year) year.textContent = new Date().getFullYear();
 const items = document.querySelectorAll('.rv');
 if ('IntersectionObserver' in window && !reduced) {

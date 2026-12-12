@@ -28,11 +28,8 @@ function fit(jobs) {
   };
   later(measure);
 }
-const fitAll = () => fit([
-  ...[...document.querySelectorAll('.r-title')].map(h => [h, null, 40]),
-  ...[...document.querySelectorAll('.tile h3')].map(h => [h, 36, 16]),
-  ...[...document.querySelectorAll('.fact .poster')].map(h => [h, null, 12]),
-]);
+/* Only the recipe title: a long single word (PAMPLEMOUSSE-ROMARIN) must not overflow the column. */
+const fitAll = () => fit([...document.querySelectorAll('.r-title')].map(h => [h, null, 34]));
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(fitAll);
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(fitAll, 120); });
 

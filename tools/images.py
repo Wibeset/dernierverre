@@ -13,7 +13,7 @@ Writes, for each language (en, fr, es):
     assets/og/<lang>/c-<key>.jpg, g-<key>.jpg      1200×630, collection and guide link previews
 
 Run after a cocktail's name, tagline, colour or ingredients change. Commit the output.
-Icons and favicons are not generated: they come from the app's icon set (see README).
+Icons and favicons come from tools/icon.py (see README).
 """
 import json, shutil, subprocess, sys, tempfile
 from html import escape as e

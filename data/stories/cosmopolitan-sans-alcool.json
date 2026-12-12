@@ -1,0 +1,59 @@
+{
+ "en": {
+  "h2": "The story of the Virgin Cosmopolitan",
+  "origin": "An alcohol-free version of the classic Cosmopolitan, the pink cranberry-and-lime cocktail of 1980s Miami and New York.",
+  "history": [
+   "The Virgin Cosmopolitan borrows the look and balance of the 1980s classic made famous by Sex and the City. The original is a sour of vodka, orange liqueur, lime and cranberry. Here, extra cranberry juice gives body, orange juice stands in for the Cointreau and a little syrup rounds off the lime.",
+   "The Virgin Cosmopolitan keeps what made the original a party drink: the pink colour, the tart finish and the chilled martini glass. As more people skip alcohol for an evening, it lets them hold the same glass as everyone else."
+  ],
+  "quote": null,
+  "trivia": [
+   "Cranberries are one of the few fruits native to North America that are grown commercially on a large scale, from Massachusetts to Québec.",
+   "Cranberry fields are flooded at harvest so the berries, which contain air pockets, float to the surface."
+  ],
+  "faq": [
+   ["Does a Virgin Cosmopolitan taste like the original?", "A Virgin Cosmopolitan has the same tart, fruity balance as the original, but it is lighter. Without vodka and orange liqueur, there is less warmth and a softer orange note."],
+   ["What replaces the Cointreau in a Virgin Cosmopolitan?", "In a Virgin Cosmopolitan, orange juice replaces the Cointreau’s orange flavour. A little simple syrup brings back the sweetness the liqueur would have added."],
+   ["Which cranberry juice should I use for a Virgin Cosmopolitan?", "A Virgin Cosmopolitan works with ordinary cranberry cocktail juice. With pure, unsweetened cranberry juice, add a little more syrup, since it is very tart."],
+   ["Should a Virgin Cosmopolitan be shaken?", "A Virgin Cosmopolitan should be shaken hard with ice. Shaking chills the juices quickly and adds a light froth before you strain it into a cold glass."]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Cosmopolitan sans alcool",
+  "origin": "Une version sans alcool du grand classique Cosmopolitan, le cocktail rose à la canneberge et à la lime né à Miami et à New York dans les années 1980.",
+  "history": [
+   "Le Cosmopolitan sans alcool emprunte l’allure et l’équilibre du classique des années 1980 rendu célèbre par Sex and the City. L’original est un sour de vodka, de liqueur d’orange, de lime et de canneberge. Ici, plus de jus de canneberge donne du corps, le jus d’orange remplace le Cointreau et un peu de sirop adoucit la lime.",
+   "Le Cosmopolitan sans alcool garde ce qui faisait de l’original un cocktail de fête. On retrouve la couleur rose, la finale acidulée et le verre à martini bien froid. Pour qui ne boit pas d’alcool ce soir-là, il permet de tenir le même verre que tout le monde."
+  ],
+  "quote": null,
+  "trivia": [
+   "La canneberge est l’un des rares fruits indigènes d’Amérique du Nord cultivés à grande échelle, du Massachusetts au Québec.",
+   "À la récolte, on inonde les champs de canneberges : grâce aux poches d’air qu’ils contiennent, les fruits flottent à la surface."
+  ],
+  "faq": [
+   ["Le Cosmopolitan sans alcool goûte-t-il comme l’original?", "Le Cosmopolitan sans alcool a le même équilibre acidulé et fruité que l’original, en plus léger. Sans vodka ni liqueur d’orange, il a moins de chaleur et une note d’orange plus douce."],
+   ["Qu’est-ce qui remplace le Cointreau dans un Cosmopolitan sans alcool?", "Dans le Cosmopolitan sans alcool, le jus d’orange remplace la saveur d’orange du Cointreau. Un peu de sirop simple redonne le sucre qu’apportait la liqueur."],
+   ["Quel jus de canneberge utiliser pour un Cosmopolitan sans alcool?", "Le Cosmopolitan sans alcool se fait très bien avec un cocktail de canneberge ordinaire. Avec du pur jus de canneberge non sucré, ajoutez un peu de sirop, car il est très acide."],
+   ["Faut-il secouer un Cosmopolitan sans alcool?", "Le Cosmopolitan sans alcool se secoue vigoureusement avec de la glace. Le shaker refroidit vite les jus et ajoute une légère mousse avant de filtrer dans un verre froid."]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Cosmopolitan sin alcohol",
+  "origin": "Una versión sin alcohol del clásico Cosmopolitan, el cóctel rosa de arándano rojo y lima nacido en Miami y Nueva York en los años ochenta.",
+  "history": [
+   "El Cosmopolitan sin alcohol toma el aspecto y el equilibrio del clásico de los ochenta que hizo famoso Sexo en Nueva York. El original es un sour de vodka, licor de naranja, lima y arándano rojo. Aquí, más zumo de arándano da cuerpo, el zumo de naranja sustituye al Cointreau y un poco de almíbar suaviza la lima.",
+   "El Cosmopolitan sin alcohol conserva lo que hacía del original un cóctel de fiesta: el color rosa, el final ácido y la copa de martini bien fría. Para quien no bebe alcohol esa noche, permite brindar con la misma copa que los demás."
+  ],
+  "quote": null,
+  "trivia": [
+   "El arándano rojo es una de las pocas frutas nativas de Norteamérica que se cultivan a gran escala, de Massachusetts a Quebec.",
+   "En la cosecha se inundan los campos de arándano rojo: gracias a sus bolsas de aire, las bayas flotan en la superficie."
+  ],
+  "faq": [
+   ["¿El Cosmopolitan sin alcohol sabe como el original?", "El Cosmopolitan sin alcohol tiene el mismo equilibrio ácido y afrutado que el original, pero es más ligero. Sin vodka ni licor de naranja, tiene menos calor y una nota de naranja más suave."],
+   ["¿Qué sustituye al Cointreau en un Cosmopolitan sin alcohol?", "En el Cosmopolitan sin alcohol, el zumo de naranja sustituye el sabor a naranja del Cointreau. Un poco de almíbar simple devuelve el dulzor que aportaba el licor."],
+   ["¿Qué zumo de arándano rojo usar para un Cosmopolitan sin alcohol?", "El Cosmopolitan sin alcohol funciona con un zumo de arándano rojo normal, ya endulzado. Si usas zumo puro sin azúcar, añade algo más de almíbar, porque es muy ácido."],
+   ["¿El Cosmopolitan sin alcohol se agita?", "El Cosmopolitan sin alcohol se agita con fuerza y con hielo. Así los zumos se enfrían rápido y ganan una ligera espuma antes de colarlos en una copa fría."]
+  ]
+ }
+}

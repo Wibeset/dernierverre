@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the Virgin Gin and Tonic",
+  "origin": "An alcohol-free version of the classic Gin and Tonic, made with non-alcoholic gin and tonic water.",
+  "history": [
+   "The Gin and Tonic was born in 19th-century British India, when gin was added to the quinine tonic taken against malaria. Tonic water itself never contained alcohol. To make the drink alcohol-free, only the gin needs replacing.",
+   "That became possible in the mid-2010s, when producers began making non-alcoholic spirits from juniper and other botanicals. A virgin Gin and Tonic keeps the bitterness, the bubbles and the aromatic garnish of the apéritif ritual, without the alcohol."
+  ],
+  "quote": null,
+  "trivia": [
+   "Tonic water is alcohol-free; its bitterness comes from quinine, the same compound once taken against malaria.",
+   "The tonic in a virgin Gin and Tonic glows blue under ultraviolet light, just like in the original."
+  ],
+  "faq": [
+   [
+    "Does a virgin Gin and Tonic taste like the real thing?",
+    "A virgin Gin and Tonic keeps the bitterness of tonic and the juniper of the botanicals, so it is close. It is lighter in body and lacks the warmth of the gin."
+   ],
+   [
+    "Is tonic water alcohol-free?",
+    "Yes, tonic water contains no alcohol. It is carbonated water flavoured with quinine, sugar and citrus."
+   ],
+   [
+    "Can I make a Gin and Tonic without non-alcoholic gin?",
+    "Yes. A simpler alcohol-free version is tonic over ice with lime, cucumber or a few juniper berries. It lacks the botanical depth that a non-alcoholic gin brings."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire du Gin tonic sans alcool",
+  "origin": "Une version sans alcool du Gin tonic classique, préparée avec un gin sans alcool et du tonic.",
+  "history": [
+   "Le Gin tonic est né dans l’Inde britannique du XIXe siècle, quand on ajoutait du gin au tonic à la quinine pris contre le paludisme. Le tonic, lui, n’a jamais contenu d’alcool. Pour rendre le cocktail sans alcool, il suffit de remplacer le gin.",
+   "C’est devenu possible au milieu des années 2010, quand des producteurs ont commencé à faire des spiritueux sans alcool à base de genièvre et d’autres aromates. Le Gin tonic sans alcool garde l’amertume, les bulles et la garniture aromatique du rituel de l’apéro, sans l’alcool."
+  ],
+  "quote": null,
+  "trivia": [
+   "Le tonic est sans alcool; son amertume vient de la quinine, la molécule qu’on prenait autrefois contre le paludisme.",
+   "Comme l’original, le tonic d’un Gin tonic sans alcool devient bleu fluo sous la lumière ultraviolette."
+  ],
+  "faq": [
+   [
+    "Le Gin tonic sans alcool a-t-il le goût du vrai?",
+    "Le Gin tonic sans alcool garde l’amertume du tonic et le genièvre des aromates, donc il s’en approche. Il est plus léger en bouche et n’a pas la chaleur du gin."
+   ],
+   [
+    "Le tonic contient-il de l’alcool?",
+    "Non, le tonic ne contient pas d’alcool. C’est une eau gazeuse aromatisée à la quinine, au sucre et aux agrumes."
+   ],
+   [
+    "Peut-on faire un Gin tonic sans alcool sans gin sans alcool?",
+    "Oui. Une version plus simple consiste à verser du tonic sur glace avec de la lime, du concombre ou quelques baies de genièvre. Il lui manque toutefois la profondeur aromatique d’un gin sans alcool."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia del Gin tonic sin alcohol",
+  "origin": "Una versión sin alcohol del Gin tonic clásico, preparada con ginebra sin alcohol y tónica.",
+  "history": [
+   "El Gin tonic nació en la India británica del siglo XIX, cuando se añadía ginebra a la tónica con quinina que se tomaba contra la malaria. La tónica nunca llevó alcohol. Para hacer el cóctel sin alcohol, basta con sustituir la ginebra.",
+   "Eso fue posible a mediados de la década de 2010, cuando algunos productores empezaron a elaborar destilados sin alcohol con enebro y otros botánicos. El Gin tonic sin alcohol conserva el amargor, las burbujas y el aderezo aromático del ritual del aperitivo, sin el alcohol."
+  ],
+  "quote": null,
+  "trivia": [
+   "La tónica no lleva alcohol; su amargor viene de la quinina, el compuesto que antes se tomaba contra la malaria.",
+   "Igual que en el original, la tónica de un Gin tonic sin alcohol brilla en azul bajo la luz ultravioleta."
+  ],
+  "faq": [
+   [
+    "¿El Gin tonic sin alcohol sabe como el de verdad?",
+    "El Gin tonic sin alcohol conserva el amargor de la tónica y el enebro de los botánicos, así que se parece mucho. Es más ligero en boca y no tiene el calor de la ginebra."
+   ],
+   [
+    "¿La tónica lleva alcohol?",
+    "No, la tónica no lleva alcohol. Es agua con gas aromatizada con quinina, azúcar y cítricos."
+   ],
+   [
+    "¿Se puede hacer un Gin tonic sin alcohol sin ginebra sin alcohol?",
+    "Sí. Una versión más sencilla es tónica con hielo y lima, pepino o unas bayas de enebro. Le falta la profundidad botánica que aporta una ginebra sin alcohol."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "en": {
+  "h2": "The story of the cucumber-basil lemonade",
+  "origin": "A modern house lemonade with no single inventor, built on two old traditions: fresh lemonade and the cool pairing of cucumber and herbs.",
+  "history": [
+   "Cucumber-basil lemonade has no famous inventor. It belongs to a family of drinks that home cooks and cafés have long made from what the garden offers. Lemonade itself is old: lemon juice, sugar and water have been mixed for centuries. Cucumber drinks are just as familiar, from Mexico’s agua fresca de pepino to the cucumber water of spas.",
+   "Cucumber-basil lemonade combines those ideas. Cucumber brings a green, watery freshness that softens the lemon’s bite. Basil adds a peppery, slightly sweet perfume, in the same way mint does in a Mojito. Muddling releases both flavours. The soda water stretches the drink into something long and light, made for a terrace."
+  ],
+  "quote": null,
+  "trivia": [
+   "Cucumber is about 95% water, which is why it tastes so cooling.",
+   "Basil belongs to the mint family, which explains why it muddles so well in drinks."
+  ],
+  "faq": [
+   [
+    "Can I make cucumber-basil lemonade in advance?",
+    "Yes, cucumber-basil lemonade can be batched. Muddle and strain the cucumber, basil, lemon and syrup ahead, keep it cold, and add the soda water just before serving."
+   ],
+   [
+    "Can I use mint instead of basil?",
+    "Yes, mint works well in cucumber lemonade. It gives a cooler, more familiar flavour, while basil is more peppery and aromatic."
+   ],
+   [
+    "How do you make a cucumber ribbon?",
+    "Run a vegetable peeler down the length of a cucumber to cut a long, thin strip. Curl it inside the glass before adding ice."
+   ]
+  ]
+ },
+ "fr": {
+  "h2": "L’histoire de la limonade concombre-basilic",
+  "origin": "Une limonade maison moderne sans inventeur connu, qui s’appuie sur deux vieilles traditions : la limonade fraîche et l’alliance du concombre et des herbes.",
+  "history": [
+   "La limonade concombre-basilic n’a pas d’inventeur célèbre. Elle appartient à une famille de boissons que les cuisiniers et les cafés préparent depuis longtemps avec ce qu’offre le jardin. La limonade elle-même est ancienne : on mélange jus de citron, sucre et eau depuis des siècles. Les boissons au concombre sont tout aussi familières, de l’agua fresca de pepino mexicaine à l’eau au concombre des spas.",
+   "La limonade concombre-basilic réunit ces idées. Le concombre apporte une fraîcheur verte et désaltérante qui adoucit le mordant du citron. Le basilic ajoute un parfum poivré et un peu sucré, comme la menthe dans un Mojito. Piler les deux libère leurs saveurs. L’eau gazeuse allonge le tout en une boisson longue et légère, faite pour la terrasse."
+  ],
+  "quote": null,
+  "trivia": [
+   "Le concombre contient environ 95 % d’eau, d’où sa sensation si rafraîchissante.",
+   "Le basilic appartient à la famille de la menthe, ce qui explique qu’il se pile si bien dans les boissons."
+  ],
+  "faq": [
+   [
+    "Peut-on préparer la limonade concombre-basilic à l’avance?",
+    "Oui, la limonade concombre-basilic se prépare en lot. Pilez et filtrez concombre, basilic, citron et sirop d’avance, gardez au froid et ajoutez l’eau gazeuse au moment de servir."
+   ],
+   [
+    "Peut-on remplacer le basilic par de la menthe?",
+    "Oui, la menthe va très bien dans une limonade au concombre. Elle donne un goût plus frais et plus familier, alors que le basilic est plus poivré et aromatique."
+   ],
+   [
+    "Comment faire un ruban de concombre?",
+    "Passez un économe sur toute la longueur d’un concombre pour tailler une longue lanière fine. Enroulez-la dans le verre avant d’ajouter les glaçons."
+   ]
+  ]
+ },
+ "es": {
+  "h2": "La historia de la limonada de pepino y albahaca",
+  "origin": "Una limonada casera moderna sin inventor conocido, basada en dos viejas tradiciones: la limonada fresca y la combinación de pepino y hierbas.",
+  "history": [
+   "La limonada de pepino y albahaca no tiene un inventor famoso. Pertenece a una familia de bebidas que cocineros y cafeterías preparan desde hace mucho con lo que da el huerto. La limonada en sí es antigua: el zumo de limón, el azúcar y el agua se mezclan desde hace siglos. Las bebidas de pepino son igual de familiares, del agua fresca de pepino mexicana al agua con pepino de los spas.",
+   "La limonada de pepino y albahaca une esas ideas. El pepino aporta un frescor verde que suaviza el golpe del limón. La albahaca añade un perfume especiado y algo dulce, como la hierbabuena en un Mojito. Machacarlos libera sus sabores. El agua con gas alarga la mezcla hasta convertirla en una bebida larga y ligera, hecha para la terraza."
+  ],
+  "quote": null,
+  "trivia": [
+   "El pepino tiene alrededor de un 95 % de agua, de ahí que resulte tan refrescante.",
+   "La albahaca pertenece a la familia de la menta, por eso se machaca tan bien en las bebidas."
+  ],
+  "faq": [
+   [
+    "¿Se puede preparar la limonada de pepino y albahaca con antelación?",
+    "Sí, la limonada de pepino y albahaca se puede preparar en cantidad. Machaca y cuela el pepino, la albahaca, el limón y el almíbar con antelación, guárdalo frío y añade el agua con gas al servir."
+   ],
+   [
+    "¿Se puede usar hierbabuena en lugar de albahaca?",
+    "Sí, la hierbabuena va muy bien en una limonada de pepino. Da un sabor más fresco y familiar, mientras que la albahaca es más especiada y aromática."
+   ],
+   [
+    "¿Cómo se hace una cinta de pepino?",
+    "Pasa un pelador a lo largo de un pepino para cortar una tira larga y fina. Enróllala dentro del vaso antes de añadir el hielo."
+   ]
+  ]
+ }
+}
