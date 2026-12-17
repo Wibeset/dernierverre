@@ -14,10 +14,10 @@
   "tagline": "One more, perfectly mixed.",
   "credit": "Made with <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">love</span> by <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> in Quebec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "Please drink responsibly. Never drink and drive.",
-  "home_title": "Dernier Verre — Free cocktail app with 67 recipes for iPhone",
-  "home_desc": "Dernier Verre is a free iPhone cocktail app: 67 classic recipes as full-screen posters. Tick what’s in your bar and see what you can mix.",
-  "hero_tag": "Free · iPhone · 67 recipes",
-  "hero_h1": "One more,<em>perfectly mixed.</em>",
+  "home_title": "Free cocktail recipe app for iPhone — Dernier Verre",
+  "home_desc": "A free iPhone cocktail app with {N} classic recipes. Tick the bottles you own and it shows what you can make tonight, with exact measures.",
+  "hero_tag": "Free · iPhone · {N} recipes",
+  "hero_h1": "Cocktail recipes<em>with what you have at home.</em>",
   "hero_lead": "Dernier Verre turns what’s already in your cabinet into tonight’s cocktail. Swipe through full-screen posters, tick what’s in your bar, and mix with exact measures.",
   "cta_download": "Download on the App Store",
   "now_on_screen": "Now on screen",
@@ -29,7 +29,7 @@
   "tab_bar": "MY BAR",
   "tab_favorites": "FAVORITES",
   "how_aside": "1, 2, shake",
-  "how_h2": "From bottle to glass <em>in three moves.</em>",
+  "how_h2": "How the app works, <em>in three steps.</em>",
   "how_lead": "No sign-up, no setup. Open the app and the first poster is already waiting.",
   "step1_t": "Pick a spirit",
   "step1_d": "Start from gin, rum, tequila — or nothing at all. The whole feed repaints itself in the colour of each drink.",
@@ -38,10 +38,10 @@
   "step3_t": "Mix it",
   "step3_d": "Exact measures in ml or oz, scaled from one glass to twelve, and numbered steps you can follow with sticky fingers.",
   "bar_aside": "Try it here",
-  "bar_h2": "What’s in your bar? <em>Tick it.</em>",
+  "bar_h2": "What cocktail can I make <em>with what I have?</em>",
   "bar_lead": "This is the real recipe library from the app. Tap what you have and see what you can serve right now.",
   "feat_aside": "Nothing you won’t use",
-  "feat_h2": "Built like a poster. <em>Pours like a pro.</em>",
+  "feat_h2": "What you can do <em>with Dernier Verre.</em>",
   "feat_lead": "Big type you can read across the kitchen counter, and only the controls you actually reach for.",
   "f1_t": "The poster feed",
   "f1_d": "One drink per screen, full-bleed in its own colour. Swipe up for the next idea.",
@@ -56,19 +56,19 @@
   "f6_t": "Favorites &amp; sharing",
   "f6_d": "Heart the keepers. Send a full recipe — ingredients, steps, garnish — to whoever’s pouring.",
   "lib_count": "{n} cocktails",
-  "lib_h2": "{n} classics. <em>Zero filler.</em>",
-  "lib_lead": "From the Negroni to the Caesar, with 21 alcohol-free drinks so nobody holds an empty glass.",
+  "lib_h2": "Cocktail recipes",
+  "lib_lead": "From the Negroni to the Caesar, with {N_free} alcohol-free drinks so nobody holds an empty glass.",
   "lib_filter_label": "Filter by spirit",
   "facts_label": "Privacy",
   "fact1": "No account",
   "fact2": "Works offline",
   "fact3": "Your bar stays on your phone",
   "fact4": "No ads",
-  "faq_band": "Frequently asked",
+  "faq_band": "Questions about the app",
   "faq": [
    [
     "Is Dernier Verre free?",
-    "Yes. Dernier Verre is free to download on the App Store for iPhone, with all 67 recipes included."
+    "Yes. Dernier Verre is free to download on the App Store for iPhone, with all {N} recipes included."
    ],
    [
     "When is Dernier Verre available?",
@@ -80,7 +80,7 @@
    ],
    [
     "Does it work offline?",
-    "Yes. All 67 recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal."
+    "Yes. All {N} recipes are built into the app, so it works at the cottage, on the boat, or in a basement bar with no signal."
    ],
    [
     "What if I’m missing one ingredient?",
@@ -92,7 +92,7 @@
    ],
    [
     "Any alcohol-free drinks?",
-    "21 of them: alcohol-free versions of the classics, from the virgin Caesar to the virgin spritz, plus originals like a cucumber-basil lemonade. Set “I drink” to “Alcohol-free” and the whole app shows only those; each recipe links to its other version."
+    "{N_free} of them: alcohol-free versions of the classics, from the virgin Caesar to the virgin spritz, plus originals like a cucumber-basil lemonade. Set “I drink” to “Alcohol-free” and the whole app shows only those; each recipe links to its other version."
    ],
    [
     "Why “Dernier Verre”?",
@@ -100,7 +100,7 @@
    ]
   ],
   "final_h2": "Your next favorite cocktail.",
-  "final_lead": "Now on the App Store for iPhone — free, with all 67 recipes.",
+  "final_lead": "Now on the App Store for iPhone — free, with all {N} recipes.",
   "thats_all": "That’s all.",
   "cant_choose": "Can’t choose? Let chance pick.",
   "surprise_me": "Surprise me →",
@@ -125,7 +125,18 @@
     "{n} cocktails"
    ],
    "all": "All",
-   "decimal": "."
+   "decimal": ".",
+   "one_away": "{n} missing one ingredient",
+   "missing": "Missing: {x}",
+   "clear": "Clear my bar",
+   "show_all": "Show all {n}",
+   "cats": {
+    "spirits": "Spirits",
+    "liqueurs": "Liqueurs & bitters",
+    "wine": "Vermouth & wine",
+    "zero": "Alcohol-free bottles",
+    "kitchen": "Kitchen, fruit & mixers"
+   }
   },
   "recipe_title": "{name} cocktail recipe — Dernier Verre",
   "recipe_title_free": "{name} recipe (alcohol-free) — Dernier Verre",
@@ -158,7 +169,7 @@
   "list_title": "All {n} cocktail recipes — Dernier Verre",
   "list_desc": "{n} classic cocktail recipes with exact measures in ml and oz: from the Negroni to the Caesar, including alcohol-free drinks.",
   "list_kicker": "The library · {n} recipes",
-  "list_h1": "Every recipe.",
+  "list_h1": "All cocktail recipes",
   "list_lead": "Classics, modern classics and alcohol-free drinks, each with exact measures and step-by-step preparation.",
   "jump_label": "Jump to a spirit",
   "nf_title": "Last call — Dernier Verre",
@@ -175,7 +186,8 @@
    "verreMelange": "Stirred",
    "construit": "Built in the glass",
    "pile": "Muddled",
-   "melangeur": "Blended"
+   "melangeur": "Blended",
+   "casserole": "Heated on the stove"
   },
   "glass_article": {
    "coupe": "a coupe",
@@ -185,7 +197,8 @@
    "flute": "a flute",
    "vin": "a wine glass",
    "tiki": "a tiki glass",
-   "cuivre": "a copper mug"
+   "cuivre": "a copper mug",
+   "tasse": "a mug"
   },
   "nav_support": "Support",
   "nav_privacy": "Privacy",
@@ -208,11 +221,11 @@
    ],
    [
     "How do I add or remove ingredients in my bar?",
-    "In the <strong>Mon bar</strong> tab, tick the bottles and fresh ingredients you have. You can also tap any ingredient in a recipe to add it to your bar or take it out. To start over, tap <strong>Tout décocher</strong> (untick all)."
+    "In the <strong>My bar</strong> tab, tick the bottles and fresh ingredients you have. You can also tap any ingredient in a recipe to add it to your bar or take it out. To start over, tap <strong>Uncheck all</strong>."
    ],
    [
     "Why don’t I see a cocktail I’m looking for?",
-    "Check which drinks the feed shows: <strong>Tous</strong> (all), <strong>Il manque ≤ 1</strong> (missing one at most) or <strong>Prêts à faire</strong> (ready to make). Then check the spirit you started from and the filters; <strong>Réinitialiser</strong> (reset) clears occasion, flavour, strength and difficulty."
+    "Check which drinks the feed shows: <strong>All</strong>, <strong>Missing ≤ 1</strong> (missing one ingredient at most) or <strong>Ready to make</strong>. Then check the spirit you started from and the filters; <strong>Reset</strong> clears occasion, flavour, strength and difficulty."
    ],
    [
     "How do I switch between millilitres and ounces?",
@@ -224,11 +237,11 @@
    ],
    [
     "How do I delete my data?",
-    "Tap <strong>Tout décocher</strong> in <strong>Mon bar</strong> to clear your bar, and tap the heart again to remove a favourite. Deleting the app erases all its data from your iPhone."
+    "Tap <strong>Uncheck all</strong> in <strong>My bar</strong> to clear your bar, and tap the heart again to remove a favourite. Deleting the app erases all its data from your iPhone."
    ],
    [
     "Is Dernier Verre free?",
-    "Yes, with all 67 recipes, no ads and no account."
+    "Yes, with all {N} recipes, no ads and no account."
    ]
   ],
   "ads_label": "From the same makers",
@@ -255,8 +268,8 @@
   "related": "Keep exploring",
   "in_recipe": "Explore",
   "guides_title": "Cocktail guides: measures, glasses, techniques — Dernier Verre",
-  "guides_desc": "Practical cocktail guides: oz to ml conversion, simple syrup, glassware, shaking vs stirring, the bottles to buy first, and the differences between classic cocktails.",
-  "guides_h1": "Guides.",
+  "guides_desc": "Practical cocktail guides: oz to ml, simple syrup, glassware, shaking vs stirring, the first bottles to buy, and how similar classics differ.",
+  "guides_h1": "Cocktail guides for the home bar",
   "guides_lead": "Everything around the recipe: measures, syrups, glasses, techniques, and the small differences between classics that look alike.",
   "th_drink": "",
   "th_glass": "Glass",
@@ -282,12 +295,47 @@
   "crumbs_label": "Breadcrumb",
   "app_in": "In the app:",
   "app_teaser": "tick your bar and see right away whether you can make it tonight.",
-  "faq_about": "{name}: your questions",
+  "faq_about": "{name}: common questions",
   "all_n_short": "All {n} cocktails",
   "guides_all": "All guides",
   "foot_app": "The app",
   "foot_langs": "Languages",
-  "theme_dark": "Dark mode"
+  "theme_dark": "Dark mode",
+  "recipe_title_named": "{name} recipe — Dernier Verre",
+  "recipe_h1": "recipe",
+  "ing_h2": "{name} ingredients",
+  "steps_h2": "How to make {a} {name}",
+  "variations_h2": "{name} variations",
+  "tips_h2": "Tips for a better {name}",
+  "more_coll": "More {nav}",
+  "bar_link": "What else can you make with your bar?",
+  "nav_about": "About",
+  "site_alt": "Dernier Verre cocktail app",
+  "about_title": "About Dernier Verre and Wibeset — Dernier Verre",
+  "about_desc": "Who makes Dernier Verre, the free iPhone cocktail app, where its recipes come from, and how to reach us.",
+  "about_h1": "About Dernier Verre",
+  "mybar_title": "What cocktail can I make with what I have? — Dernier Verre",
+  "mybar_desc": "Tick the bottles and mixers you have at home and see which of {N} classic cocktails you can make right now, and which are one ingredient away.",
+  "mybar_kicker": "My bar · {n} recipes",
+  "mybar_h1": "What cocktail can I make with what I have?",
+  "mybar_lead": "Tick what’s in your cabinet and your fridge. The list fills in as you go: first the drinks you can make right now, then the ones missing a single ingredient. Your bar stays saved in this browser.",
+  "mybar_noscript": "This tool needs JavaScript. The table below still shows which bottles open up the most cocktails.",
+  "mybar_body": "<h2>The bottles that open up the most cocktails</h2>\n<p>Starting from an empty cabinet, each row adds the one bottle that makes the most new drinks possible. Fresh citrus, simple syrup, soda and the like are assumed to be in the kitchen.</p>\n{{bar_ranking}}\n<p>For the reasoning behind this order and what to look for in each bottle, see {{guide:home-bar}}.</p>\n<h2>How the matching works</h2>\n<p>A drink counts as ready when you have every ingredient it needs. Garnishes and extras marked optional, like the egg white in a {{recipe:whisky-sour}}, don’t hold it back. Prosecco and Champagne count as the same bottle, since any dry sparkling wine works in both.</p>\n<p>If simple syrup is the only thing missing, it takes two minutes: {{guide:simple-syrup}}.</p>",
+  "mybar_faq": [
+   [
+    "Is my bar saved?",
+    "Yes, in this browser only. Nothing is sent anywhere, and clearing your browser data clears it. The iPhone app keeps its own bar on your phone, which works offline."
+   ],
+   [
+    "Why does a drink I can make not show up?",
+    "Check the small ingredients: bitters, simple syrup and fresh citrus count. A drink that needs one more thing shows up in the second list, with the missing ingredient named."
+   ],
+   [
+    "What can I make with just gin?",
+    "With gin, lime juice and simple syrup you can make a {{recipe:gimlet}}; add tonic and you have a {{recipe:gin-tonic}}. Tick gin, lime and syrup above to see the rest."
+   ]
+  ],
+  "bar_full": "Open the full bar tool →"
  },
  "fr": {
   "locale": "fr_CA",
@@ -304,10 +352,10 @@
   "tagline": "Un dernier, parfaitement dosé.",
   "credit": "Fait avec <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">amour</span> par <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> au Québec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "La modération a bien meilleur goût. Ne conduisez jamais après avoir bu.",
-  "home_title": "Dernier Verre — App de cocktails gratuite, 67 recettes pour iPhone",
-  "home_desc": "Dernier Verre, app de cocktails gratuite pour iPhone : 67 recettes classiques en affiches plein écran. Cochez votre bar, voyez quoi servir.",
-  "hero_tag": "Gratuit · iPhone · 67 recettes",
-  "hero_h1": "Un dernier,<em>parfaitement dosé.</em>",
+  "home_title": "App de recettes de cocktails pour iPhone — Dernier Verre",
+  "home_desc": "Une app de cocktails gratuite pour iPhone, avec {N} recettes classiques. Cochez les bouteilles que vous avez : elle vous dit quoi préparer ce soir.",
+  "hero_tag": "Gratuit · iPhone · {N} recettes",
+  "hero_h1": "Des recettes de cocktails<em>avec ce que vous avez.</em>",
   "hero_lead": "Dernier Verre transforme ce qu’il y a déjà dans votre armoire en cocktail de ce soir. Faites défiler des affiches plein écran, cochez votre bar et dosez au millilitre près.",
   "cta_download": "Télécharger sur l’App Store",
   "now_on_screen": "À l’écran",
@@ -319,7 +367,7 @@
   "tab_bar": "MON BAR",
   "tab_favorites": "FAVORIS",
   "how_aside": "1, 2, on brasse",
-  "how_h2": "De la bouteille au verre <em>en trois gestes.</em>",
+  "how_h2": "Comment marche l’app, <em>en trois étapes.</em>",
   "how_lead": "Pas d’inscription, pas de configuration. Ouvrez l’app : la première affiche vous attend déjà.",
   "step1_t": "Choisissez un alcool",
   "step1_d": "Partez du gin, du rhum, de la tequila — ou de rien du tout. Tout le fil prend la couleur de chaque cocktail.",
@@ -328,10 +376,10 @@
   "step3_t": "Préparez",
   "step3_d": "Des doses exactes en ml ou en oz, de un à douze verres, et des étapes numérotées à suivre même les doigts collants.",
   "bar_aside": "Essayez ici",
-  "bar_h2": "Qu’y a-t-il dans votre bar? <em>Cochez.</em>",
+  "bar_h2": "Quel cocktail faire <em>avec ce que j’ai?</em>",
   "bar_lead": "C’est la vraie bibliothèque de recettes de l’app. Touchez ce que vous avez et voyez ce que vous pouvez servir maintenant.",
   "feat_aside": "Rien de superflu",
-  "feat_h2": "Conçue comme une affiche. <em>Verse comme une pro.</em>",
+  "feat_h2": "Ce que vous pouvez faire <em>avec Dernier Verre.</em>",
   "feat_lead": "De gros caractères lisibles de l’autre bout du comptoir, et seulement les commandes dont vous vous servez vraiment.",
   "f1_t": "Le fil d’affiches",
   "f1_d": "Un cocktail par écran, plein cadre dans sa propre couleur. Glissez vers le haut pour l’idée suivante.",
@@ -346,19 +394,19 @@
   "f6_t": "Favoris &amp; partage",
   "f6_d": "Gardez vos coups de cœur. Envoyez la recette complète — ingrédients, étapes, garniture — à qui fait le service.",
   "lib_count": "{n} cocktails",
-  "lib_h2": "{n} classiques. <em>Zéro remplissage.</em>",
-  "lib_lead": "Du Negroni au Caesar, avec 21 boissons sans alcool pour que personne n’ait le verre vide.",
+  "lib_h2": "Recettes de cocktails",
+  "lib_lead": "Du Negroni au Caesar, avec {N_free} boissons sans alcool pour que personne n’ait le verre vide.",
   "lib_filter_label": "Filtrer par alcool",
   "facts_label": "Confidentialité",
   "fact1": "Sans compte",
   "fact2": "Fonctionne hors ligne",
   "fact3": "Votre bar reste sur votre téléphone",
   "fact4": "Sans pub",
-  "faq_band": "Questions fréquentes",
+  "faq_band": "Questions sur l’app",
   "faq": [
    [
     "Dernier Verre est-il gratuit?",
-    "Oui. Dernier Verre est offert gratuitement sur l’App Store pour iPhone, avec les 67 recettes incluses."
+    "Oui. Dernier Verre est offert gratuitement sur l’App Store pour iPhone, avec les {N} recettes incluses."
    ],
    [
     "Quand Dernier Verre sera-t-il disponible?",
@@ -370,7 +418,7 @@
    ],
    [
     "L’app fonctionne-t-elle hors ligne?",
-    "Oui. Les 67 recettes sont intégrées à l’app : elle fonctionne au chalet, sur le bateau ou dans un bar au sous-sol sans réseau."
+    "Oui. Les {N} recettes sont intégrées à l’app : elle fonctionne au chalet, sur le bateau ou dans un bar au sous-sol sans réseau."
    ],
    [
     "Et s’il me manque un ingrédient?",
@@ -382,7 +430,7 @@
    ],
    [
     "Y a-t-il des boissons sans alcool?",
-    "21 : des versions sans alcool des classiques, du Caesar au Spritz, et des créations comme la limonade concombre-basilic. Réglez « Je bois » sur « Sans alcool » et toute l’app n’affiche que celles-là; chaque recette mène à son autre version."
+    "{N_free} : des versions sans alcool des classiques, du Caesar au Spritz, et des créations comme la limonade concombre-basilic. Réglez « Je bois » sur « Sans alcool » et toute l’app n’affiche que celles-là; chaque recette mène à son autre version."
    ],
    [
     "Pourquoi « Dernier Verre »?",
@@ -390,7 +438,7 @@
    ]
   ],
   "final_h2": "Votre prochain cocktail préféré.",
-  "final_lead": "Maintenant sur l’App Store pour iPhone — gratuite, avec les 67 recettes.",
+  "final_lead": "Maintenant sur l’App Store pour iPhone — gratuite, avec les {N} recettes.",
   "thats_all": "C’est tout.",
   "cant_choose": "Vous hésitez? Laissez le hasard choisir.",
   "surprise_me": "Surprends-moi →",
@@ -415,7 +463,18 @@
     "{n} cocktails"
    ],
    "all": "Tous",
-   "decimal": ","
+   "decimal": ",",
+   "one_away": "{n} à un ingrédient près",
+   "missing": "Il manque : {x}",
+   "clear": "Vider mon bar",
+   "show_all": "Voir les {n}",
+   "cats": {
+    "spirits": "Spiritueux",
+    "liqueurs": "Liqueurs & amers",
+    "wine": "Vermouths & vins",
+    "zero": "Bouteilles sans alcool",
+    "kitchen": "Cuisine, fruits & mélanges"
+   }
   },
   "recipe_title": "Recette du cocktail {name} — Dernier Verre",
   "recipe_title_free": "Recette {name} (sans alcool) — Dernier Verre",
@@ -448,7 +507,7 @@
   "list_title": "Les {n} recettes de cocktails — Dernier Verre",
   "list_desc": "{n} recettes de cocktails classiques avec doses exactes en ml et en oz : du Negroni au Caesar, avec des boissons sans alcool.",
   "list_kicker": "La bibliothèque · {n} recettes",
-  "list_h1": "Toutes les recettes.",
+  "list_h1": "Toutes les recettes de cocktails",
   "list_lead": "Classiques, classiques modernes et boissons sans alcool, chacun avec ses doses exactes et sa préparation pas à pas.",
   "jump_label": "Aller à un alcool",
   "nf_title": "Dernier appel — Dernier Verre",
@@ -465,7 +524,8 @@
    "verreMelange": "Remué au verre à mélange",
    "construit": "Monté directement",
    "pile": "Pilé dans le verre",
-   "melangeur": "Passé au mélangeur"
+   "melangeur": "Passé au mélangeur",
+   "casserole": "Chauffé à la casserole"
   },
   "glass_article": {
    "coupe": "une coupe",
@@ -475,7 +535,8 @@
    "flute": "une flûte",
    "vin": "un verre à vin",
    "tiki": "un verre tiki",
-   "cuivre": "une tasse en cuivre"
+   "cuivre": "une tasse en cuivre",
+   "tasse": "une tasse"
   },
   "nav_support": "Assistance",
   "nav_privacy": "Confidentialité",
@@ -483,7 +544,7 @@
   "privacy_desc": "Comment Dernier Verre traite vos renseignements. Aucun compte, aucune inscription, aucune connexion : votre bar et vos favoris restent sur votre iPhone.",
   "privacy_h1": "Confidentialité",
   "support_title": "Assistance — Dernier Verre",
-  "support_desc": "De l’aide pour Dernier Verre, l’app de cocktails pour iPhone : nous joindre, et des réponses sur votre bar, vos favoris, les filtres, les mesures et vos données.",
+  "support_desc": "De l’aide pour Dernier Verre, l’app de cocktails pour iPhone : nous joindre, et des réponses sur votre bar, les favoris, les filtres et vos données.",
   "support_h1": "Assistance",
   "updated": "Dernière mise à jour : {date}",
   "updated_date": "7 novembre 2026",
@@ -518,7 +579,7 @@
    ],
    [
     "Dernier Verre est-il gratuit?",
-    "Oui, avec les 67 recettes, sans publicité et sans compte."
+    "Oui, avec les {N} recettes, sans publicité et sans compte."
    ]
   ],
   "ads_label": "Des mêmes créateurs",
@@ -545,8 +606,8 @@
   "related": "Continuer à explorer",
   "in_recipe": "Explorer",
   "guides_title": "Guides cocktails : doses, verres, techniques — Dernier Verre",
-  "guides_desc": "Guides pratiques pour les cocktails : conversion oz en ml, sirop simple, verres, shaker ou verre à mélange, les bouteilles à acheter en premier et les différences entre classiques.",
-  "guides_h1": "Guides.",
+  "guides_desc": "Guides pratiques : oz en ml, sirop simple, verres, shaker ou verre à mélange, les premières bouteilles à acheter et ce qui distingue des classiques.",
+  "guides_h1": "Guides pour faire ses cocktails à la maison",
   "guides_lead": "Tout ce qui entoure la recette : doses, sirops, verres, techniques, et les petites différences entre des classiques qui se ressemblent.",
   "th_drink": "",
   "th_glass": "Verre",
@@ -572,12 +633,47 @@
   "crumbs_label": "Fil d’Ariane",
   "app_in": "Dans l’app :",
   "app_teaser": "cochez votre bar et voyez tout de suite si vous pouvez le faire ce soir.",
-  "faq_about": "{name} : vos questions",
+  "faq_about": "{name} : questions fréquentes",
   "all_n_short": "Les {n} cocktails",
   "guides_all": "Tous les guides",
   "foot_app": "L’app",
   "foot_langs": "Langues",
-  "theme_dark": "Mode sombre"
+  "theme_dark": "Mode sombre",
+  "recipe_title_named": "{name} : la recette — Dernier Verre",
+  "recipe_h1": ": la recette",
+  "ing_h2": "Ingrédients et doses",
+  "steps_h2": "Comment faire ce cocktail",
+  "variations_h2": "Variantes à essayer",
+  "tips_h2": "Trucs pour le réussir",
+  "more_coll": "Autres {nav}",
+  "bar_link": "Quoi d’autre faire avec votre bar?",
+  "nav_about": "À propos",
+  "site_alt": "Dernier Verre, l’app de cocktails",
+  "about_title": "À propos de Dernier Verre et de Wibeset — Dernier Verre",
+  "about_desc": "Qui fait Dernier Verre, l’app de cocktails gratuite pour iPhone, d’où viennent ses recettes et comment nous joindre.",
+  "about_h1": "À propos de Dernier Verre",
+  "mybar_title": "Quel cocktail faire avec ce que j’ai? — Dernier Verre",
+  "mybar_desc": "Cochez les bouteilles et les ingrédients que vous avez à la maison : voyez lesquels des {N} cocktails classiques vous pouvez faire tout de suite.",
+  "mybar_kicker": "Mon bar · {n} recettes",
+  "mybar_h1": "Quel cocktail faire avec ce que j’ai?",
+  "mybar_lead": "Cochez ce qu’il y a dans votre armoire et votre frigo. La liste se remplit à mesure : d’abord les cocktails que vous pouvez faire maintenant, ensuite ceux à qui il manque un seul ingrédient. Votre bar reste enregistré dans ce navigateur.",
+  "mybar_noscript": "Cet outil a besoin de JavaScript. Le tableau plus bas montre quand même les bouteilles qui ouvrent le plus de cocktails.",
+  "mybar_body": "<h2>Les bouteilles qui ouvrent le plus de cocktails</h2>\n<p>En partant d’une armoire vide, chaque ligne ajoute la bouteille qui rend possibles le plus de nouveaux cocktails. On suppose que les agrumes, le sirop simple, l’eau gazeuse et compagnie sont déjà dans la cuisine.</p>\n{{bar_ranking}}\n<p>Pour comprendre cet ordre et savoir quoi choisir pour chaque bouteille, voyez {{guide:home-bar}}.</p>\n<h2>Comment on fait le calcul</h2>\n<p>Un cocktail est prêt quand vous avez tous les ingrédients dont il a besoin. Les garnitures et les extras facultatifs, comme le blanc d’œuf du {{recipe:whisky-sour}}, ne le bloquent pas. Le prosecco et le champagne comptent pour la même bouteille : n’importe quel mousseux sec fait l’affaire dans les deux cas.</p>\n<p>S’il ne vous manque que du sirop simple, ça se fait en deux minutes : {{guide:simple-syrup}}.</p>",
+  "mybar_faq": [
+   [
+    "Mon bar est-il enregistré?",
+    "Oui, dans ce navigateur seulement. Rien n’est envoyé nulle part, et vider les données du navigateur l’efface. L’app iPhone garde son propre bar sur votre téléphone, même hors ligne."
+   ],
+   [
+    "Pourquoi un cocktail que je peux faire n’apparaît pas?",
+    "Vérifiez les petits ingrédients : les amers, le sirop simple et les agrumes frais comptent. Un cocktail à qui il manque une chose apparaît dans la deuxième liste, avec l’ingrédient manquant."
+   ],
+   [
+    "Quoi faire avec juste du gin?",
+    "Avec du gin, du jus de lime et du sirop simple, vous faites un {{recipe:gimlet}}; ajoutez du tonic et vous avez un {{recipe:gin-tonic}}. Cochez gin, lime et sirop plus haut pour voir le reste."
+   ]
+  ],
+  "bar_full": "Ouvrir l’outil complet →"
  },
  "es": {
   "locale": "es_ES",
@@ -594,10 +690,10 @@
   "tagline": "Una más, en su punto justo.",
   "credit": "Hecho con <span class=\"heartbeat\" aria-hidden=\"true\">{heart}</span><span class=\"sr\">amor</span> por <a href=\"https://wibeset.ca\" rel=\"noopener\">Wibeset</a> en Quebec <span aria-hidden=\"true\">🇨🇦</span>",
   "drink_resp": "Bebe con moderación. Si bebes, no conduzcas.",
-  "home_title": "Dernier Verre — App de cócteles gratis con 67 recetas para iPhone",
-  "home_desc": "Dernier Verre, la app de cócteles gratis para iPhone: 67 recetas clásicas en pósteres a pantalla completa. Marca tu bar y mira qué preparar.",
-  "hero_tag": "Gratis · iPhone · 67 recetas",
-  "hero_h1": "Una más,<em>en su punto justo.</em>",
+  "home_title": "App de recetas de cócteles para iPhone — Dernier Verre",
+  "home_desc": "Una app de cócteles gratis para iPhone con {N} recetas clásicas. Marca las botellas que tienes y te dice qué puedes preparar esta noche.",
+  "hero_tag": "Gratis · iPhone · {N} recetas",
+  "hero_h1": "Recetas de cócteles<em>con lo que tienes en casa.</em>",
   "hero_lead": "Dernier Verre convierte lo que ya tienes en el mueble bar en el cóctel de esta noche. Desliza pósteres a pantalla completa, marca lo que hay en tu bar y prepara con medidas exactas.",
   "cta_download": "Descárgala en el App Store",
   "now_on_screen": "En pantalla",
@@ -609,7 +705,7 @@
   "tab_bar": "MI BAR",
   "tab_favorites": "FAVORITOS",
   "how_aside": "1, 2, a agitar",
-  "how_h2": "De la botella al vaso <em>en tres pasos.</em>",
+  "how_h2": "Cómo funciona la app, <em>en tres pasos.</em>",
   "how_lead": "Sin registro ni configuración. Abre la app y el primer póster ya te está esperando.",
   "step1_t": "Elige un alcohol",
   "step1_d": "Empieza por ginebra, ron, tequila… o por nada. Todo el feed se tiñe del color de cada cóctel.",
@@ -618,10 +714,10 @@
   "step3_t": "Prepáralo",
   "step3_d": "Medidas exactas en ml u oz, de un vaso a doce, y pasos numerados que puedes seguir aunque tengas los dedos pegajosos.",
   "bar_aside": "Pruébalo aquí",
-  "bar_h2": "¿Qué hay en tu bar? <em>Márcalo.</em>",
+  "bar_h2": "¿Qué cóctel puedo hacer <em>con lo que tengo?</em>",
   "bar_lead": "Esta es la biblioteca de recetas real de la app. Toca lo que tienes y mira qué puedes servir ahora mismo.",
   "feat_aside": "Nada que sobre",
-  "feat_h2": "Diseñada como un póster. <em>Sirve como una pro.</em>",
+  "feat_h2": "Lo que puedes hacer <em>con Dernier Verre.</em>",
   "feat_lead": "Letras grandes que se leen desde la otra punta de la encimera, y solo los controles que de verdad usas.",
   "f1_t": "El feed de pósteres",
   "f1_d": "Un cóctel por pantalla, a sangre en su propio color. Desliza hacia arriba para la siguiente idea.",
@@ -636,19 +732,19 @@
   "f6_t": "Favoritos y compartir",
   "f6_d": "Guarda tus preferidos con un corazón. Envía la receta completa —ingredientes, pasos, decoración— a quien esté sirviendo.",
   "lib_count": "{n} cócteles",
-  "lib_h2": "{n} clásicos. <em>Cero relleno.</em>",
-  "lib_lead": "Del Negroni al Caesar, con 21 bebidas sin alcohol para que nadie se quede con el vaso vacío.",
+  "lib_h2": "Recetas de cócteles",
+  "lib_lead": "Del Negroni al Caesar, con {N_free} bebidas sin alcohol para que nadie se quede con el vaso vacío.",
   "lib_filter_label": "Filtrar por alcohol",
   "facts_label": "Privacidad",
   "fact1": "Sin cuenta",
   "fact2": "Funciona sin conexión",
   "fact3": "Tu bar se queda en tu teléfono",
   "fact4": "Sin anuncios",
-  "faq_band": "Preguntas frecuentes",
+  "faq_band": "Preguntas sobre la app",
   "faq": [
    [
     "¿Dernier Verre es gratis?",
-    "Sí. Dernier Verre se descarga gratis en el App Store para iPhone, con las 67 recetas incluidas."
+    "Sí. Dernier Verre se descarga gratis en el App Store para iPhone, con las {N} recetas incluidas."
    ],
    [
     "¿Cuándo estará disponible Dernier Verre?",
@@ -660,7 +756,7 @@
    ],
    [
     "¿Funciona sin conexión?",
-    "Sí. Las 67 recetas están integradas en la app, así que funciona en la casa de campo, en el barco o en un bar de sótano sin cobertura."
+    "Sí. Las {N} recetas están integradas en la app, así que funciona en la casa de campo, en el barco o en un bar de sótano sin cobertura."
    ],
    [
     "¿Y si me falta un ingrediente?",
@@ -672,7 +768,7 @@
    ],
    [
     "¿Hay bebidas sin alcohol?",
-    "21: versiones sin alcohol de los clásicos, del Caesar al Spritz, y creaciones como la limonada de pepino y albahaca. Pon «Bebo» en «Sin alcohol» y toda la app mostrará solo esas; cada receta enlaza con su otra versión."
+    "{N_free}: versiones sin alcohol de los clásicos, del Caesar al Spritz, y creaciones como la limonada de pepino y albahaca. Pon «Bebo» en «Sin alcohol» y toda la app mostrará solo esas; cada receta enlaza con su otra versión."
    ],
    [
     "¿Por qué «Dernier Verre»?",
@@ -680,7 +776,7 @@
    ]
   ],
   "final_h2": "Tu próximo cóctel favorito.",
-  "final_lead": "Ya en el App Store para iPhone: gratis, con las 67 recetas.",
+  "final_lead": "Ya en el App Store para iPhone: gratis, con las {N} recetas.",
   "thats_all": "Eso es todo.",
   "cant_choose": "¿No sabes cuál elegir? Deja que decida el azar.",
   "surprise_me": "Sorpréndeme →",
@@ -705,7 +801,18 @@
     "{n} cócteles"
    ],
    "all": "Todos",
-   "decimal": ","
+   "decimal": ",",
+   "one_away": "{n} a falta de un ingrediente",
+   "missing": "Falta: {x}",
+   "clear": "Vaciar mi bar",
+   "show_all": "Ver los {n}",
+   "cats": {
+    "spirits": "Destilados",
+    "liqueurs": "Licores y bitters",
+    "wine": "Vermuts y vinos",
+    "zero": "Botellas sin alcohol",
+    "kitchen": "Cocina, fruta y refrescos"
+   }
   },
   "recipe_title": "Receta del cóctel {name} — Dernier Verre",
   "recipe_title_free": "Receta de {name} (sin alcohol) — Dernier Verre",
@@ -738,7 +845,7 @@
   "list_title": "Las {n} recetas de cócteles — Dernier Verre",
   "list_desc": "{n} recetas de cócteles clásicos con medidas exactas en ml y oz: del Negroni al Caesar, con bebidas sin alcohol incluidas.",
   "list_kicker": "La biblioteca · {n} recetas",
-  "list_h1": "Todas las recetas.",
+  "list_h1": "Todas las recetas de cócteles",
   "list_lead": "Clásicos, clásicos modernos y bebidas sin alcohol, cada uno con sus medidas exactas y su preparación paso a paso.",
   "jump_label": "Ir a un alcohol",
   "nf_title": "Última ronda — Dernier Verre",
@@ -755,7 +862,8 @@
    "verreMelange": "Se remueve en vaso mezclador",
    "construit": "Se monta directamente en el vaso",
    "pile": "Se machaca en el vaso",
-   "melangeur": "Se tritura en batidora"
+   "melangeur": "Se tritura en batidora",
+   "casserole": "Se calienta en un cazo"
   },
   "glass_article": {
    "coupe": "una copa coupé",
@@ -765,7 +873,8 @@
    "flute": "una copa flauta",
    "vin": "una copa de vino",
    "tiki": "un vaso tiki",
-   "cuivre": "una taza de cobre"
+   "cuivre": "una taza de cobre",
+   "tasse": "una taza"
   },
   "nav_support": "Ayuda",
   "nav_privacy": "Privacidad",
@@ -808,7 +917,7 @@
    ],
    [
     "¿Dernier Verre es gratis?",
-    "Sí, con las 67 recetas, sin anuncios y sin cuenta."
+    "Sí, con las {N} recetas, sin anuncios y sin cuenta."
    ]
   ],
   "ads_label": "De los mismos creadores",
@@ -835,8 +944,8 @@
   "related": "Sigue explorando",
   "in_recipe": "Explorar",
   "guides_title": "Guías de coctelería: medidas, copas, técnicas — Dernier Verre",
-  "guides_desc": "Guías prácticas de coctelería: conversión de oz a ml, jarabe simple, cristalería, agitar o remover, las botellas que conviene comprar primero y las diferencias entre clásicos.",
-  "guides_h1": "Guías.",
+  "guides_desc": "Guías prácticas: oz a ml, almíbar simple, cristalería, agitar o remover, las primeras botellas que comprar y en qué se diferencian los clásicos.",
+  "guides_h1": "Guías de coctelería para hacer en casa",
   "guides_lead": "Todo lo que rodea a la receta: medidas, jarabes, copas, técnicas y las pequeñas diferencias entre clásicos que se parecen.",
   "th_drink": "",
   "th_glass": "Copa",
@@ -862,11 +971,46 @@
   "crumbs_label": "Ruta de navegación",
   "app_in": "En la app:",
   "app_teaser": "marca tu bar y mira al instante si puedes prepararlo esta noche.",
-  "faq_about": "{name}: tus preguntas",
+  "faq_about": "{name}: preguntas frecuentes",
   "all_n_short": "Los {n} cócteles",
   "guides_all": "Todas las guías",
   "foot_app": "La app",
   "foot_langs": "Idiomas",
-  "theme_dark": "Modo oscuro"
+  "theme_dark": "Modo oscuro",
+  "recipe_title_named": "{name}: la receta — Dernier Verre",
+  "recipe_h1": ": la receta",
+  "ing_h2": "Ingredientes y medidas",
+  "steps_h2": "Cómo se prepara",
+  "variations_h2": "Variaciones para probar",
+  "tips_h2": "Trucos para que salga bien",
+  "more_coll": "Más {nav}",
+  "bar_link": "¿Qué más puedes preparar con tu bar?",
+  "nav_about": "Acerca de",
+  "site_alt": "Dernier Verre, la app de cócteles",
+  "about_title": "Acerca de Dernier Verre y Wibeset — Dernier Verre",
+  "about_desc": "Quién hace Dernier Verre, la app de cócteles gratis para iPhone, de dónde salen sus recetas y cómo contactarnos.",
+  "about_h1": "Acerca de Dernier Verre",
+  "mybar_title": "¿Qué cóctel puedo hacer con lo que tengo? — Dernier Verre",
+  "mybar_desc": "Marca las botellas y los ingredientes que tienes en casa y mira cuáles de los {N} cócteles clásicos puedes preparar ahora mismo.",
+  "mybar_kicker": "Mi bar · {n} recetas",
+  "mybar_h1": "¿Qué cóctel puedo hacer con lo que tengo?",
+  "mybar_lead": "Marca lo que tienes en el mueble bar y en la nevera. La lista se va llenando: primero los cócteles que puedes hacer ya, luego los que solo necesitan un ingrediente más. Tu bar se queda guardado en este navegador.",
+  "mybar_noscript": "Esta herramienta necesita JavaScript. La tabla de abajo muestra igualmente qué botellas abren más cócteles.",
+  "mybar_body": "<h2>Las botellas que abren más cócteles</h2>\n<p>Empezando con el mueble vacío, cada fila añade la botella que permite más cócteles nuevos. Damos por hecho que los cítricos, el almíbar, la soda y similares ya están en la cocina.</p>\n{{bar_ranking}}\n<p>Para entender este orden y saber qué buscar en cada botella, mira {{guide:home-bar}}.</p>\n<h2>Cómo se calcula</h2>\n<p>Un cóctel está listo cuando tienes todos los ingredientes que necesita. Las guarniciones y los extras opcionales, como la clara de huevo del {{recipe:whisky-sour}}, no cuentan. El prosecco y el champán valen como la misma botella: cualquier espumoso seco sirve en los dos casos.</p>\n<p>Si solo te falta almíbar simple, se hace en dos minutos: {{guide:simple-syrup}}.</p>",
+  "mybar_faq": [
+   [
+    "¿Se guarda mi bar?",
+    "Sí, solo en este navegador. No se envía a ningún sitio, y si borras los datos del navegador se borra. La app de iPhone guarda su propio bar en el teléfono, también sin conexión."
+   ],
+   [
+    "¿Por qué no aparece un cóctel que sí puedo hacer?",
+    "Revisa los ingredientes pequeños: el bitter, el almíbar y los cítricos frescos cuentan. Un cóctel al que le falta una sola cosa aparece en la segunda lista, con el ingrediente que falta."
+   ],
+   [
+    "¿Qué puedo hacer solo con ginebra?",
+    "Con ginebra, zumo de lima y almíbar simple haces un {{recipe:gimlet}}; añade tónica y tienes un {{recipe:gin-tonic}}. Marca ginebra, lima y almíbar arriba para ver el resto."
+   ]
+  ],
+  "bar_full": "Abrir la herramienta completa →"
  }
 }

@@ -10,7 +10,8 @@
    "aperitif": "Apéritifs",
    "bulles": "Bubbles",
    "liqueur": "Liqueurs",
-   "sansAlcool": "Alcohol-free"
+   "sansAlcool": "Alcohol-free",
+   "vin": "Wine"
   },
   "flavors": {
    "agrumes": "Citrus",
@@ -66,7 +67,8 @@
    "verreMelange": "Stirred",
    "construit": "Built",
    "pile": "Muddled",
-   "melangeur": "Blended"
+   "melangeur": "Blended",
+   "casserole": "Heated"
   },
   "glass": {
    "coupe": "Coupe",
@@ -76,7 +78,8 @@
    "flute": "Flute",
    "vin": "Wine glass",
    "tiki": "Tiki glass",
-   "cuivre": "Copper mug"
+   "cuivre": "Copper mug",
+   "tasse": "Mug"
   }
  },
  "units": {
@@ -119,7 +122,19 @@
   ],
   "Pour givrer le verre": "To rim the glass",
   "Pour rincer le verre": "To rinse the glass",
-  "top": "Top up"
+  "top": "Top up",
+  "bâton": [
+   "stick",
+   "sticks"
+  ],
+  "clou": [
+   "clove",
+   "cloves"
+  ],
+  "œuf": [
+   "egg",
+   "eggs"
+  ]
  },
  "ingredients": {
   "gin": "Gin",
@@ -195,7 +210,20 @@
   "mousseuxSansAlcool": "Alcohol-free sparkling wine",
   "siropSureau": "Elderflower syrup",
   "siropCassis": "Blackcurrant syrup",
-  "theNoir": "Brewed black tea"
+  "theNoir": "Brewed black tea",
+  "whiskeyIrlandais": "Irish whiskey",
+  "vinRouge": "Red wine",
+  "jusPomme": "Apple juice",
+  "cremeCocoSucree": "Cream of coconut (Coco López)",
+  "creme35": "Heavy cream",
+  "lait": "Milk",
+  "oeuf": "Egg",
+  "cafe": "Hot brewed coffee",
+  "eauChaude": "Hot water",
+  "orange": "Orange",
+  "jalapeno": "Jalapeño",
+  "cannelle": "Cinnamon",
+  "girofle": "Cloves"
  },
  "cocktails": {
   "amaretto-sour": {
@@ -591,10 +619,10 @@
   },
   "pina-colada": {
    "tagline": "Pineapple and coconut, instant holiday",
-   "description": "Rum, coconut cream and pineapple blended until smooth. Puerto Rico's national drink, and the fastest way to the beach from your kitchen.",
+   "description": "Rum, sweetened cream of coconut and pineapple blended until smooth. Puerto Rico's national drink, and the fastest way to the beach from your kitchen.",
    "steps": [
     "Blend with a cup of ice until smooth.",
-    "Pour into a tall glass."
+    "Pour into a tiki glass."
    ],
    "garnish": "Pineapple chunk and cherry"
   },
@@ -660,7 +688,7 @@
    "description": "All the creamy pineapple-coconut of a piña colada, without the rum. Blend it smooth and serve it with a straw.",
    "steps": [
     "Blend with a cup of ice.",
-    "Pour into a tall glass."
+    "Pour into a tiki glass."
    ],
    "garnish": "Pineapple chunk",
    "name": "Virgin colada"
@@ -851,6 +879,140 @@
     "Serve the sparkling on the side, in a small glass."
    ],
    "garnish": "Half a passion fruit"
+  },
+  "hot-toddy": {
+   "name": "Hot toddy",
+   "tagline": "Whisky, honey and lemon, served steaming",
+   "description": "Scotch, honey syrup and lemon juice topped up with hot water, plus a cinnamon stick and a few cloves if you have them. The standby for bitterly cold nights, and about as simple as a hot drink gets.",
+   "steps": [
+    "Warm the mug with boiling water, then empty it.",
+    "Pour in the whisky, honey syrup and lemon juice.",
+    "Top up with hot water, add the spices and stir."
+   ],
+   "garnish": "Lemon wheel and cinnamon stick"
+  },
+  "irish-coffee": {
+   "name": "Irish coffee",
+   "tagline": "Hot coffee, Irish whiskey and cold cream on top",
+   "description": "Sweetened hot coffee and Irish whiskey under a layer of lightly whipped cream. You drink the hot coffee through the cold cream, so leave it unstirred.",
+   "steps": [
+    "Warm the glass with boiling water, then empty it.",
+    "Dissolve the sugar in the hot coffee, then add the whiskey.",
+    "Whip the cream just until it thickens, before it holds peaks.",
+    "Pour it over the back of a spoon so it floats. Don’t stir."
+   ],
+   "garnish": null
+  },
+  "vin-chaud": {
+   "name": "Mulled wine",
+   "tagline": "Red wine, orange and spices, warmed gently",
+   "description": "Red wine heated slowly with sugar, orange slices, cinnamon and cloves, with a splash of cognac at the end if you like. Make a full pot and keep it on the lowest heat so people can help themselves.",
+   "steps": [
+    "Put the wine, sugar, orange and spices in a saucepan.",
+    "Warm over low heat for about ten minutes. Never let it boil.",
+    "Take it off the heat, add the cognac and pour into a mug."
+   ],
+   "garnish": "Orange slice and cinnamon stick"
+  },
+  "lait-de-poule": {
+   "name": "Eggnog",
+   "tagline": "Egg, milk, rum and cognac, with nutmeg",
+   "description": "A whole egg shaken with cognac, dark rum, syrup, milk and cream until light and frothy, then finished with freshly grated nutmeg. This is the single-glass version, served cold, close to the one Jerry Thomas printed.",
+   "steps": [
+    "Shake everything without ice for 15 seconds to beat the egg.",
+    "Add ice and shake for another 15 seconds.",
+    "Strain into a mug or small glass, without ice."
+   ],
+   "garnish": "Freshly grated nutmeg"
+  },
+  "cidre-chaud-sans-alcool": {
+   "name": "Hot spiced cider",
+   "tagline": "Apple juice, cinnamon and orange, warmed gently",
+   "description": "Cloudy apple juice warmed with cinnamon, cloves and a slice of orange, then sweetened with a little maple syrup if it needs it. No alcohol, so the kids and the drivers get a mug too.",
+   "steps": [
+    "Put the apple juice, spices and orange in a saucepan.",
+    "Warm over low heat for about ten minutes, without boiling.",
+    "Strain into a mug and sweeten with maple syrup to taste."
+   ],
+   "garnish": "Cinnamon stick and orange slice"
+  },
+  "long-island-iced-tea": {
+   "name": "Long Island iced tea",
+   "tagline": "Five spirits, a splash of cola and not a drop of tea",
+   "description": "Vodka, gin, white rum, tequila and triple sec in small equal measures, with lemon, syrup and just enough cola to make it look like iced tea. It goes down easily, so count it as two drinks.",
+   "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the five spirits, the lemon juice and the syrup, then stir.",
+    "Top with a little cola, just enough for colour."
+   ],
+   "garnish": "Lemon wedge"
+  },
+  "mint-julep": {
+   "name": "Mint julep",
+   "tagline": "Bourbon, mint and crushed ice, the Kentucky Derby drink",
+   "description": "Bourbon poured over mint and a little syrup, packed with crushed ice and stirred until the glass frosts. Strong, cold and very simple, so use a bourbon you like.",
+   "steps": [
+    "Gently press the mint with the syrup in the bottom of the glass.",
+    "Add the bourbon and fill with crushed ice.",
+    "Stir until the outside of the glass frosts, then heap more crushed ice on top."
+   ],
+   "garnish": "Big bunch of mint"
+  },
+  "tom-collins": {
+   "name": "Tom Collins",
+   "tagline": "Gin, lemon and soda, served tall",
+   "description": "Gin, lemon juice and sugar over ice, topped with soda water. A dry, tall lemonade for grown-ups, and the drink the Collins glass is named after.",
+   "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the gin, lemon juice and syrup, then stir.",
+    "Top up with soda water and stir once."
+   ],
+   "garnish": "Lemon slice and cherry"
+  },
+  "negroni-sbagliato": {
+   "name": "Negroni sbagliato",
+   "tagline": "The “mistaken” Negroni, with prosecco instead of gin",
+   "description": "Campari and sweet vermouth over ice, topped with prosecco where the gin would go. Lighter and less bitter than a Negroni, and a good way to start the evening.",
+   "steps": [
+    "Fill the glass with ice.",
+    "Pour in the Campari and vermouth, then stir.",
+    "Top up with prosecco and stir once, gently."
+   ],
+   "garnish": "Orange slice"
+  },
+  "margarita-epicee": {
+   "name": "Spicy margarita",
+   "tagline": "Tequila, lime and jalapeño, with some heat",
+   "description": "A Tommy’s-style margarita, with tequila, lime and agave, plus two slices of jalapeño muddled in the shaker. Taste the pepper first: some are mild, some are not.",
+   "steps": [
+    "Salt half the rim of the glass (optional).",
+    "Gently muddle the jalapeño with the agave syrup in the shaker.",
+    "Add the tequila, lime juice and ice, then shake.",
+    "Double strain over fresh ice."
+   ],
+   "garnish": "Jalapeño slice and lime wheel"
+  },
+  "sangria": {
+   "name": "Sangria",
+   "tagline": "Red wine, orange and a little brandy, made by the pitcher",
+   "description": "Red wine, brandy, triple sec, orange juice and sugar left to sit with sliced orange, then poured over ice with a splash of soda. The measures are for one glass: set the number of glasses and make the whole pitcher at once, two hours ahead.",
+   "steps": [
+    "In a pitcher, mix the wine, cognac, triple sec, orange juice and syrup.",
+    "Add the orange slices, cut in half, and refrigerate for at least 2 hours.",
+    "Serve in glasses full of ice and top with a splash of soda water."
+   ],
+   "garnish": "Orange slice"
+  },
+  "lemon-drop": {
+   "name": "Lemon drop",
+   "tagline": "Vodka, lemon and a sugared rim, like the candy",
+   "description": "Vodka, triple sec, lemon juice and syrup shaken hard and served in a sugar-rimmed glass. Sweet and sour, a lot like the hard candy it’s named after.",
+   "steps": [
+    "Rim the glass with sugar.",
+    "Shake with ice.",
+    "Strain into the well-chilled glass."
+   ],
+   "garnish": "Lemon twist"
   }
  }
 }

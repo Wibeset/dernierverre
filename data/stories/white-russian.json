@@ -17,14 +17,47 @@
    "Add a splash of cola to a White Russian and it becomes a Colorado Bulldog.",
    "Fans of the film gather at Lebowski Fest, where White Russians are the drink of the day."
   ],
-  "faq": [
-   ["What is the difference between a White Russian and a Black Russian?", "A White Russian is a Black Russian topped with cream. The Black Russian is vodka and coffee liqueur alone, darker, drier and stronger."],
-   ["Is the White Russian from Russia?", "The White Russian has nothing to do with Russia. The name refers to the vodka. Its ancestor, the Black Russian, is usually traced to Brussels in 1949."],
-   ["What does the Dude drink in The Big Lebowski?", "The Dude drinks White Russians throughout The Big Lebowski, which he calls “Caucasians”. The 1998 film revived the cocktail’s popularity."],
-   ["Can I use milk instead of cream in a White Russian?", "You can make a White Russian with milk, but it will be thinner and less rich. Half-and-half or a light cream gives the classic silky texture without being heavy."],
-   ["Should a White Russian be shaken or stirred?", "A White Russian is built over ice and stirred lightly. Some bartenders shake the cream first for a frothier layer on top."]
+  "variations": [
+   [
+    "Mudslide",
+    "Irish cream liqueur added to the vodka and coffee liqueur, often with the cream reduced or left out. Sweeter and thicker, closer to a dessert; frozen versions are common in the United States."
+   ],
+   [
+    "Toasted Almond",
+    "Amaretto and coffee liqueur with cream, no vodka. Lower in alcohol, with a marzipan note."
+   ]
   ],
-  "sources": ["Oxford English Dictionary, “white Russian” (citing the Oakland Tribune, 1965)", "Joel and Ethan Coen, The Big Lebowski (1998)"]
+  "tips": [
+   "Shake the cream for 5 to 10 seconds in a small jar before pouring. Lightly thickened, it floats on top instead of sinking straight into the drink.",
+   "Pour the cream slowly over the back of a spoon for a clean layer, then let each person stir their own.",
+   "If your coffee liqueur is very sweet, as Kahlúa is, keep it at 20 ml or less. A drier, more coffee-forward liqueur lets you go up to 30 ml."
+  ],
+  "faq": [
+   [
+    "What is the difference between a White Russian and a Black Russian?",
+    "A White Russian is a Black Russian topped with cream. The Black Russian is vodka and coffee liqueur alone, darker, drier and stronger."
+   ],
+   [
+    "Is the White Russian from Russia?",
+    "The White Russian has nothing to do with Russia. The name refers to the vodka. Its ancestor, the Black Russian, is usually traced to Brussels in 1949."
+   ],
+   [
+    "What does the Dude drink in The Big Lebowski?",
+    "The Dude drinks White Russians throughout The Big Lebowski, which he calls “Caucasians”. The 1998 film revived the cocktail’s popularity."
+   ],
+   [
+    "Can I use milk instead of cream in a White Russian?",
+    "You can make a White Russian with milk, but it will be thinner and less rich. Half-and-half or a light cream gives the classic silky texture without being heavy."
+   ],
+   [
+    "Should a White Russian be shaken or stirred?",
+    "A White Russian is built over ice and stirred lightly. Some bartenders shake the cream first for a frothier layer on top."
+   ]
+  ],
+  "sources": [
+   "Oxford English Dictionary, “white Russian” (citing the Oakland Tribune, 1965)",
+   "Joel and Ethan Coen, The Big Lebowski (1998)"
+  ]
  },
  "fr": {
   "h2": "L’histoire du White Russian",
@@ -44,14 +77,47 @@
    "Ajoutez un trait de cola à un White Russian et il devient un Colorado Bulldog.",
    "Les fans du film se réunissent au Lebowski Fest, où le White Russian est la boisson de rigueur."
   ],
-  "faq": [
-   ["Quelle est la différence entre un White Russian et un Black Russian?", "Le White Russian est un Black Russian nappé de crème. Le Black Russian, seulement vodka et liqueur de café, est plus foncé, plus sec et plus fort."],
-   ["Le White Russian vient-il de Russie?", "Le White Russian n’a rien de russe. Le nom fait référence à la vodka. Son ancêtre, le Black Russian, remonte généralement à Bruxelles en 1949."],
-   ["Que boit le Dude dans The Big Lebowski?", "Le Dude boit des White Russian tout au long de The Big Lebowski, et il les appelle des « Caucasians ». Le film de 1998 a relancé la popularité du cocktail."],
-   ["Peut-on remplacer la crème par du lait dans un White Russian?", "On peut faire un White Russian avec du lait, mais il sera plus mince et moins riche. Une crème légère, comme la 10 % ou la 15 %, donne la texture soyeuse classique sans alourdir."],
-   ["Le White Russian se fait-il au shaker?", "Le White Russian se monte sur glace et se remue légèrement. Certains barmans fouettent ou secouent la crème d’abord pour une couche plus mousseuse."]
+  "variations": [
+   [
+    "Mudslide",
+    "De la crème irlandaise ajoutée à la vodka et à la liqueur de café, souvent avec moins de crème, voire sans. Plus sucré et plus épais, presque un dessert; les versions glacées sont courantes aux États-Unis."
+   ],
+   [
+    "Toasted Almond",
+    "Amaretto et liqueur de café avec de la crème, sans vodka. Moins alcoolisé, avec une note de massepain."
+   ]
   ],
-  "sources": ["Oxford English Dictionary, « white Russian » (citant l’Oakland Tribune, 1965)", "Joel et Ethan Coen, The Big Lebowski (1998)"]
+  "tips": [
+   "Secouez la crème 5 à 10 secondes dans un petit pot avant de la verser. Légèrement épaissie, elle flotte au lieu de couler directement dans le cocktail.",
+   "Versez la crème lentement sur le dos d’une cuillère pour une couche nette, puis laissez chacun remuer son verre.",
+   "Si votre liqueur de café est très sucrée, comme le Kahlúa, restez à 20 ml ou moins. Une liqueur plus sèche et plus corsée en café permet de monter à 30 ml."
+  ],
+  "faq": [
+   [
+    "Quelle est la différence entre un White Russian et un Black Russian?",
+    "Le White Russian est un Black Russian nappé de crème. Le Black Russian, seulement vodka et liqueur de café, est plus foncé, plus sec et plus fort."
+   ],
+   [
+    "Le White Russian vient-il de Russie?",
+    "Le White Russian n’a rien de russe. Le nom fait référence à la vodka. Son ancêtre, le Black Russian, remonte généralement à Bruxelles en 1949."
+   ],
+   [
+    "Que boit le Dude dans The Big Lebowski?",
+    "Le Dude boit des White Russian tout au long de The Big Lebowski, et il les appelle des « Caucasians ». Le film de 1998 a relancé la popularité du cocktail."
+   ],
+   [
+    "Peut-on remplacer la crème par du lait dans un White Russian?",
+    "On peut faire un White Russian avec du lait, mais il sera plus mince et moins riche. Une crème légère, comme la 10 % ou la 15 %, donne la texture soyeuse classique sans alourdir."
+   ],
+   [
+    "Le White Russian se fait-il au shaker?",
+    "Le White Russian se monte sur glace et se remue légèrement. Certains barmans fouettent ou secouent la crème d’abord pour une couche plus mousseuse."
+   ]
+  ],
+  "sources": [
+   "Oxford English Dictionary, « white Russian » (citant l’Oakland Tribune, 1965)",
+   "Joel et Ethan Coen, The Big Lebowski (1998)"
+  ]
  },
  "es": {
   "h2": "La historia del White Russian",
@@ -71,13 +137,46 @@
    "Añade un chorrito de cola a un White Russian y se convierte en un Colorado Bulldog.",
    "Los fans de la película se reúnen en el Lebowski Fest, donde el White Russian es la bebida obligada."
   ],
-  "faq": [
-   ["¿Qué diferencia hay entre un White Russian y un Black Russian?", "El White Russian es un Black Russian coronado con nata. El Black Russian, solo vodka y licor de café, es más oscuro, más seco y más fuerte."],
-   ["¿El White Russian es de Rusia?", "El White Russian no tiene nada de ruso. El nombre alude al vodka. Su antepasado, el Black Russian, se suele situar en Bruselas en 1949."],
-   ["¿Qué bebe el Nota en El gran Lebowski?", "El Nota bebe White Russians durante toda El gran Lebowski y los llama «Caucasians». La película de 1998 devolvió la popularidad al cóctel."],
-   ["¿Se puede usar leche en lugar de nata en un White Russian?", "Se puede hacer un White Russian con leche, pero queda más aguado y menos rico. Una nata ligera da la textura sedosa clásica sin resultar pesada."],
-   ["¿El White Russian se agita o se remueve?", "El White Russian se monta sobre hielo y se remueve ligeramente. Algunos bármanes agitan antes la nata para lograr una capa más espumosa."]
+  "variations": [
+   [
+    "Mudslide",
+    "Crema de whisky irlandés añadida al vodka y al licor de café, a menudo con menos nata o sin ella. Más dulce y espeso, casi un postre; en Estados Unidos es habitual en versión granizada."
+   ],
+   [
+    "Toasted Almond",
+    "Amaretto y licor de café con nata, sin vodka. Con menos alcohol y una nota de mazapán."
+   ]
   ],
-  "sources": ["Oxford English Dictionary, «white Russian» (citando el Oakland Tribune, 1965)", "Joel y Ethan Coen, El gran Lebowski (1998)"]
+  "tips": [
+   "Agita la nata de 5 a 10 segundos en un tarro pequeño antes de servirla. Ligeramente espesada, flota en lugar de hundirse en el cóctel.",
+   "Vierte la nata despacio sobre el dorso de una cuchara para que quede una capa limpia, y deja que cada uno remueva su vaso.",
+   "Si tu licor de café es muy dulce, como el Kahlúa, quédate en 20 ml o menos. Uno más seco y con más café permite subir a 30 ml."
+  ],
+  "faq": [
+   [
+    "¿Qué diferencia hay entre un White Russian y un Black Russian?",
+    "El White Russian es un Black Russian coronado con nata. El Black Russian, solo vodka y licor de café, es más oscuro, más seco y más fuerte."
+   ],
+   [
+    "¿El White Russian es de Rusia?",
+    "El White Russian no tiene nada de ruso. El nombre alude al vodka. Su antepasado, el Black Russian, se suele situar en Bruselas en 1949."
+   ],
+   [
+    "¿Qué bebe el Nota en El gran Lebowski?",
+    "El Nota bebe White Russians durante toda El gran Lebowski y los llama «Caucasians». La película de 1998 devolvió la popularidad al cóctel."
+   ],
+   [
+    "¿Se puede usar leche en lugar de nata en un White Russian?",
+    "Se puede hacer un White Russian con leche, pero queda más aguado y menos rico. Una nata ligera da la textura sedosa clásica sin resultar pesada."
+   ],
+   [
+    "¿El White Russian se agita o se remueve?",
+    "El White Russian se monta sobre hielo y se remueve ligeramente. Algunos bármanes agitan antes la nata para lograr una capa más espumosa."
+   ]
+  ],
+  "sources": [
+   "Oxford English Dictionary, «white Russian» (citando el Oakland Tribune, 1965)",
+   "Joel y Ethan Coen, El gran Lebowski (1998)"
+  ]
  }
 }

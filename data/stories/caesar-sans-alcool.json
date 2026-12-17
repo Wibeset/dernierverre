@@ -8,14 +8,50 @@
   ],
   "quote": null,
   "trivia": [
-   "Clamato was launched by Mott’s in 1969, the same year Walter Chell created the Caesar in Calgary.",
+   "Mott’s Clamato reached Canadian shelves around 1969, the same year Walter Chell created the Caesar in Calgary.",
    "National Caesar Day, on the Thursday before the Victoria Day long weekend, is a good occasion to try the Virgin Caesar too."
   ],
   "faq": [
-   ["Does a Virgin Caesar taste like a regular Caesar?", "A Virgin Caesar tastes very much like a regular Caesar. The flavour comes from the Clamato, lime, spices and celery salt. In the original, the vodka adds warmth more than taste."],
-   ["What is Clamato?", "Clamato is a tomato juice seasoned with clam broth and spices, sold by Mott’s since 1969. It is what sets the Caesar apart from the Bloody Mary."],
-   ["Is a Virgin Caesar vegetarian?", "A Virgin Caesar is not vegetarian. Clamato contains clam broth and Worcestershire sauce usually contains anchovies. It is also unsuitable for people with a shellfish allergy."],
-   ["How do you make a Virgin Caesar more interesting?", "A Virgin Caesar takes well to a few extras. Try a splash of pickle brine, a little horseradish or black pepper. A pickled bean or olive garnish adds crunch."]
+   [
+    "Does a Virgin Caesar taste like a regular Caesar?",
+    "A Virgin Caesar tastes very much like a regular Caesar. The flavour comes from the Clamato, lime, spices and celery salt. In the original, the vodka adds warmth more than taste."
+   ],
+   [
+    "What is Clamato?",
+    "Clamato is a tomato juice seasoned with clam broth and spices, sold by Mott’s since the late 1960s. It is what sets the Caesar apart from the Bloody Mary."
+   ],
+   [
+    "Is a Virgin Caesar vegetarian?",
+    "A Virgin Caesar is not vegetarian. Clamato contains clam broth and Worcestershire sauce usually contains anchovies. It is also unsuitable for people with a shellfish allergy."
+   ],
+   [
+    "How do you make a Virgin Caesar more interesting?",
+    "A Virgin Caesar takes well to a few extras. Try a splash of pickle brine, a little horseradish or black pepper. A pickled bean or olive garnish adds crunch."
+   ]
+  ],
+  "variations": [
+   [
+    "Virgin Mary",
+    "Plain tomato juice and lemon instead of Clamato and lime. Less salty, without the briny note."
+   ],
+   [
+    "Virgin Caesar with horseradish and pickle brine",
+    "A teaspoon of horseradish and 15 ml of dill pickle brine in the glass. Sharper and more savoury."
+   ],
+   [
+    "Steak-spice rim",
+    "Mix the celery salt half and half with Montreal steak spice for the rim. Same drink, with pepper and garlic on every sip."
+   ]
+  ],
+  "tips": [
+   "Wet the rim with the lime wedge, not water, then dip it in celery salt. Salt only the outside of the rim so it doesn’t fall into the drink.",
+   "Keep the Clamato in the fridge and fill the glass with ice before pouring the 150 ml. A lukewarm Caesar tastes flat and salty.",
+   "Two dashes each of Worcestershire and hot sauce make a medium Caesar. Go to four dashes of hot sauce for a spicy one, and stir with the celery stalk."
+  ],
+  "sources": [
+   "The Canadian Encyclopedia, “Caesar Cocktail”",
+   "The Globe and Mail, “Despite its murky origins, the Caesar is undoubtedly a Canadian cocktail” (2017)",
+   "CTV News, “Birthplace of the Caesar celebrates 50 years of preparing Canada’s unofficial cocktail” (2019)"
   ]
  },
  "fr": {
@@ -27,14 +63,50 @@
   ],
   "quote": null,
   "trivia": [
-   "Mott’s a lancé le Clamato en 1969, l’année même où Walter Chell a créé le Caesar à Calgary.",
+   "Le Clamato de Mott’s est arrivé sur les tablettes canadiennes vers 1969, l’année même où Walter Chell a créé le Caesar à Calgary.",
    "La Journée nationale du Caesar, le jeudi qui précède la longue fin de semaine de mai, est aussi une belle occasion de goûter le Caesar sans alcool."
   ],
   "faq": [
-   ["Le Caesar sans alcool goûte-t-il comme le vrai?", "Le Caesar sans alcool goûte en grande partie comme le vrai. Le goût vient du Clamato, de la lime, des épices et du sel de céleri. Dans l’original, la vodka apporte plus de chaleur que de saveur."],
-   ["Qu’est-ce que le Clamato?", "Le Clamato est un jus de tomate assaisonné au bouillon de palourde et aux épices, vendu par Mott’s depuis 1969. C’est lui qui distingue le Caesar du Bloody Mary."],
-   ["Le Caesar sans alcool est-il végétarien?", "Le Caesar sans alcool n’est pas végétarien. Le Clamato contient du bouillon de palourde et la sauce Worcestershire, habituellement des anchois. Il ne convient pas non plus aux personnes allergiques aux fruits de mer."],
-   ["Comment relever un Caesar sans alcool?", "Le Caesar sans alcool se prête bien à quelques extras. Essayez un trait de saumure de cornichons, un peu de raifort ou du poivre noir. Un haricot mariné ou une olive en garniture ajoute du croquant."]
+   [
+    "Le Caesar sans alcool goûte-t-il comme le vrai?",
+    "Le Caesar sans alcool goûte en grande partie comme le vrai. Le goût vient du Clamato, de la lime, des épices et du sel de céleri. Dans l’original, la vodka apporte plus de chaleur que de saveur."
+   ],
+   [
+    "Qu’est-ce que le Clamato?",
+    "Le Clamato est un jus de tomate assaisonné au bouillon de palourde et aux épices, vendu par Mott’s depuis la fin des années 1960. C’est lui qui distingue le Caesar du Bloody Mary."
+   ],
+   [
+    "Le Caesar sans alcool est-il végétarien?",
+    "Le Caesar sans alcool n’est pas végétarien. Le Clamato contient du bouillon de palourde et la sauce Worcestershire, habituellement des anchois. Il ne convient pas non plus aux personnes allergiques aux fruits de mer."
+   ],
+   [
+    "Comment relever un Caesar sans alcool?",
+    "Le Caesar sans alcool se prête bien à quelques extras. Essayez un trait de saumure de cornichons, un peu de raifort ou du poivre noir. Un haricot mariné ou une olive en garniture ajoute du croquant."
+   ]
+  ],
+  "variations": [
+   [
+    "Bloody Mary sans alcool",
+    "Du jus de tomate et du citron au lieu du Clamato et de la lime. Moins salé, sans la note iodée."
+   ],
+   [
+    "Caesar sans alcool au raifort et au jus de cornichon",
+    "Une cuillère à thé de raifort et 15 ml de saumure de cornichons à l’aneth dans le verre. Plus piquant et plus salé."
+   ],
+   [
+    "Givrage aux épices à steak",
+    "Mélangez moitié-moitié le sel de céleri et des épices à steak de Montréal pour givrer le verre. Le même cocktail, avec du poivre et de l’ail à chaque gorgée."
+   ]
+  ],
+  "tips": [
+   "Mouillez le bord du verre avec le quartier de lime, pas avec de l’eau, puis trempez-le dans le sel de céleri. Givrez seulement l’extérieur du bord pour que le sel ne tombe pas dans le verre.",
+   "Gardez le Clamato au frigo et remplissez le verre de glace avant de verser les 150 ml. Un Caesar tiède goûte plat et trop salé.",
+   "Deux traits de Worcestershire et deux de sauce piquante donnent un Caesar moyen. Montez à quatre traits de sauce piquante pour un Caesar relevé, et remuez avec la branche de céleri."
+  ],
+  "sources": [
+   "L’Encyclopédie canadienne, « Caesar »",
+   "The Globe and Mail, « Despite its murky origins, the Caesar is undoubtedly a Canadian cocktail » (2017)",
+   "CTV News, « Birthplace of the Caesar celebrates 50 years of preparing Canada’s unofficial cocktail » (2019)"
   ]
  },
  "es": {
@@ -46,14 +118,50 @@
   ],
   "quote": null,
   "trivia": [
-   "Mott’s lanzó el Clamato en 1969, el mismo año en que Walter Chell creó el Caesar en Calgary.",
+   "El Clamato de Mott’s llegó a las tiendas canadienses hacia 1969, el mismo año en que Walter Chell creó el Caesar en Calgary.",
    "El Día Nacional del Caesar, el jueves anterior al puente de Victoria Day en mayo, también es buena ocasión para probar el Caesar sin alcohol."
   ],
   "faq": [
-   ["¿El Caesar sin alcohol sabe como el original?", "El Caesar sin alcohol sabe mucho al original. El sabor viene del Clamato, la lima, las especias y la sal de apio. En el original, el vodka aporta más calor que sabor."],
-   ["¿Qué es el Clamato?", "El Clamato es un zumo de tomate sazonado con caldo de almeja y especias, que Mott’s vende desde 1969. Es lo que distingue el Caesar del Bloody Mary."],
-   ["¿El Caesar sin alcohol es vegetariano?", "El Caesar sin alcohol no es vegetariano. El Clamato lleva caldo de almeja y la salsa Worcestershire suele llevar anchoas. Tampoco es apto para personas alérgicas al marisco."],
-   ["¿Cómo se le da más gracia a un Caesar sin alcohol?", "El Caesar sin alcohol admite bien algunos extras. Prueba un chorrito de salmuera de pepinillos, un poco de rábano picante o pimienta negra. Una judía encurtida o una aceituna aportan un toque crujiente."]
+   [
+    "¿El Caesar sin alcohol sabe como el original?",
+    "El Caesar sin alcohol sabe mucho al original. El sabor viene del Clamato, la lima, las especias y la sal de apio. En el original, el vodka aporta más calor que sabor."
+   ],
+   [
+    "¿Qué es el Clamato?",
+    "El Clamato es un zumo de tomate sazonado con caldo de almeja y especias, que Mott’s vende desde finales de los años sesenta. Es lo que distingue el Caesar del Bloody Mary."
+   ],
+   [
+    "¿El Caesar sin alcohol es vegetariano?",
+    "El Caesar sin alcohol no es vegetariano. El Clamato lleva caldo de almeja y la salsa Worcestershire suele llevar anchoas. Tampoco es apto para personas alérgicas al marisco."
+   ],
+   [
+    "¿Cómo se le da más gracia a un Caesar sin alcohol?",
+    "El Caesar sin alcohol admite bien algunos extras. Prueba un chorrito de salmuera de pepinillos, un poco de rábano picante o pimienta negra. Una judía encurtida o una aceituna aportan un toque crujiente."
+   ]
+  ],
+  "variations": [
+   [
+    "Bloody Mary sin alcohol",
+    "Zumo de tomate y limón en lugar de Clamato y lima. Menos salado y sin la nota marina."
+   ],
+   [
+    "Caesar sin alcohol con rábano picante y salmuera",
+    "Una cucharadita de rábano picante y 15 ml de salmuera de pepinillos al eneldo en el vaso. Más intenso y más sabroso."
+   ],
+   [
+    "Borde de especias para carne",
+    "Mezcla la sal de apio a partes iguales con especias para carne de estilo Montreal y escarcha el vaso. La misma bebida, con pimienta y ajo en cada sorbo."
+   ]
+  ],
+  "tips": [
+   "Humedece el borde con la cuña de lima, no con agua, y pásalo por la sal de apio. Escarcha solo la parte de fuera para que la sal no caiga en la bebida.",
+   "Guarda el Clamato en la nevera y llena el vaso de hielo antes de echar los 150 ml. Un Caesar tibio sabe plano y demasiado salado.",
+   "Dos golpes de Worcestershire y dos de salsa picante dan un Caesar intermedio. Sube a cuatro de salsa picante si lo quieres picante, y remueve con el tallo de apio."
+  ],
+  "sources": [
+   "The Canadian Encyclopedia, «Caesar Cocktail»",
+   "The Globe and Mail, «Despite its murky origins, the Caesar is undoubtedly a Canadian cocktail» (2017)",
+   "CTV News, «Birthplace of the Caesar celebrates 50 years of preparing Canada’s unofficial cocktail» (2019)"
   ]
  }
 }

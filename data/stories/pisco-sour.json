@@ -30,6 +30,29 @@
     "What is pisco?",
     "Pisco is a grape brandy from Peru and Chile, the base spirit of the Pisco Sour. Peruvian pisco is unaged and bottled without added water, so it tastes fresh and fruity."
    ]
+  ],
+  "variations": [
+   [
+    "Chilean Pisco Sour",
+    "Chilean pisco shaken with lemon (often small limón de Pica) and sugar, usually without the bitters and sometimes without egg white. Lighter and sharper."
+   ],
+   [
+    "Maracuyá Sour",
+    "Passion fruit juice replaces part of the lime, a favourite in Lima. Fruitier and more perfumed, with the same foam."
+   ],
+   [
+    "Whisky Sour",
+    "The same sour template with bourbon instead of pisco. Rounder and warmer, with vanilla from the barrel."
+   ]
+  ],
+  "tips": [
+   "Dry shake first: shake everything without ice for about 10 seconds to whip the egg white, then add ice and shake hard again before straining.",
+   "For a first bottle, pick a Peruvian quebranta or acholado pisco. Aromatic Italia pisco is lovely neat but can taste perfumed in a sour.",
+   "Let the foam settle for a few seconds, then put the 3 drops of Angostura on top. Don’t stir them in; they are there for the nose."
+  ],
+  "sources": [
+   "Atlas Obscura, “How a Mining Boom Led a Mormon Florist to Invent the Pisco Sour” (2018)",
+   "Peruvian Times, “Beguiling History of the Pisco Sour, With a Twist” (2014)"
   ]
  },
  "fr": {
@@ -63,6 +86,29 @@
     "Qu’est-ce que le pisco?",
     "Le pisco est une eau-de-vie de raisin du Pérou et du Chili, l’alcool de base du Pisco Sour. Le pisco péruvien n’est pas vieilli et ne reçoit pas d’eau, d’où son goût frais et fruité."
    ]
+  ],
+  "variations": [
+   [
+    "Pisco Sour chilien",
+    "Du pisco chilien secoué avec du citron (souvent le petit limón de Pica) et du sucre, d’ordinaire sans amer et parfois sans blanc d’œuf. Plus léger et plus vif."
+   ],
+   [
+    "Maracuyá Sour",
+    "Du jus de fruit de la passion remplace une partie de la lime, un favori de Lima. Plus fruité et plus parfumé, avec la même mousse."
+   ],
+   [
+    "Whisky Sour",
+    "Le même modèle de sour, avec du bourbon au lieu du pisco. Plus rond et plus chaleureux, avec la vanille du fût."
+   ]
+  ],
+  "tips": [
+   "Commencez par un dry shake : secouez tout sans glace une dizaine de secondes pour monter le blanc d’œuf, puis ajoutez la glace et secouez de nouveau fort avant de filtrer.",
+   "Pour une première bouteille, choisissez un pisco péruvien quebranta ou acholado. Le pisco Italia, très aromatique, est superbe nature mais peut paraître parfumé dans un sour.",
+   "Laissez la mousse se poser quelques secondes, puis déposez les 3 gouttes d’Angostura dessus. Ne les mélangez pas : elles sont là pour le nez."
+  ],
+  "sources": [
+   "Atlas Obscura, « How a Mining Boom Led a Mormon Florist to Invent the Pisco Sour » (2018)",
+   "Peruvian Times, « Beguiling History of the Pisco Sour, With a Twist » (2014)"
   ]
  },
  "es": {
@@ -96,6 +142,29 @@
     "¿Qué es el pisco?",
     "El pisco es un aguardiente de uva de Perú y Chile, el destilado base del Pisco Sour. El pisco peruano no se envejece ni se rebaja con agua, por eso sabe fresco y afrutado."
    ]
+  ],
+  "variations": [
+   [
+    "Pisco Sour chileno",
+    "Pisco chileno agitado con limón (a menudo el pequeño limón de Pica) y azúcar, normalmente sin amargo y a veces sin clara. Más ligero y más vivo."
+   ],
+   [
+    "Maracuyá Sour",
+    "El zumo de maracuyá sustituye parte de la lima, un favorito en Lima. Más frutal y perfumado, con la misma espuma."
+   ],
+   [
+    "Whisky Sour",
+    "La misma plantilla de sour con bourbon en lugar de pisco. Más redondo y cálido, con la vainilla de la barrica."
+   ]
+  ],
+  "tips": [
+   "Empieza con un dry shake: agita todo sin hielo unos 10 segundos para montar la clara, luego añade hielo y vuelve a agitar con fuerza antes de colar.",
+   "Para una primera botella, elige un pisco peruano quebranta o acholado. El pisco Italia, muy aromático, está buenísimo solo, pero en un sour puede resultar perfumado.",
+   "Deja que la espuma se asiente unos segundos y pon encima las 3 gotas de Angostura. No las mezcles: están ahí para el olfato."
+  ],
+  "sources": [
+   "Atlas Obscura, «How a Mining Boom Led a Mormon Florist to Invent the Pisco Sour» (2018)",
+   "Peruvian Times, «Beguiling History of the Pisco Sour, With a Twist» (2014)"
   ]
  }
 }

@@ -3,8 +3,8 @@
   "h2": "The story of the Tommy’s Margarita",
   "origin": "Created around 1990 by Julio Bermejo at Tommy’s Mexican Restaurant in San Francisco, the family restaurant his parents opened in 1965.",
   "history": [
-   "Tomás and Elmy Bermejo opened Tommy’s Mexican Restaurant in San Francisco in 1965. Their son Julio grew up behind the bar. Around 1990 he changed the house margarita. He used 100% agave tequila, fresh lime juice and agave syrup, with no orange liqueur at all.",
-   "The idea behind the Tommy’s Margarita was to let the tequila speak. Triple sec adds sweetness and orange, but it also masks the spirit. Agave syrup sweetens with a flavour from the same plant as the tequila. Bermejo has said the family never called it a Tommy’s Margarita; it was simply their margarita. The name came from bartenders who visited.",
+   "Tomás and Elmy Bermejo opened Tommy’s Mexican Restaurant in San Francisco in 1965. Their son Julio grew up in the restaurant and took over the bar in the late 1980s. Around 1990 he settled on the house margarita that now carries the restaurant’s name: 100% agave tequila, fresh lime juice and agave syrup, with no orange liqueur at all.",
+   "The idea behind the Tommy’s Margarita was to let the tequila speak. The orange liqueur had already left the house recipe before Julio took over, probably to save money. His change was to replace plain sugar syrup with agave syrup, which sweetens with a flavour from the same plant as the tequila. At Tommy’s it was simply the margarita. The name Tommy’s Margarita came from visiting bartenders, notably Londoners Henry Besant and Dre Masso, who championed it back home.",
    "Tommy’s built one of the largest tequila collections in the United States, and Bermejo became a well-known tequila advocate. Through the 2000s his recipe spread from bar to bar. Today the Tommy’s Margarita is taught as a modern classic alongside the original."
   ],
   "quote": null,
@@ -29,14 +29,37 @@
     "Can I use simple syrup instead of agave syrup?",
     "You can, but a Tommy’s Margarita made with simple syrup loses its point. Agave syrup is less neutral and echoes the tequila; if you swap, use slightly less sugar syrup."
    ]
+  ],
+  "variations": [
+   [
+    "Mezcal Tommy’s",
+    "Mezcal in place of tequila, same lime and agave. Smoky, and the agave syrup ties it together."
+   ],
+   [
+    "Reposado Tommy’s",
+    "A reposado tequila instead of blanco. Softer, with a little vanilla and oak."
+   ],
+   [
+    "Classic Margarita",
+    "Tequila, lime and orange liqueur, usually served up with a salt rim. Sweeter, with orange where the Tommy’s has agave."
+   ]
+  ],
+  "tips": [
+   "Agave syrup is thick and sticks to the bottom of the tin. Stir the 15 ml into the lime juice before adding the tequila and ice.",
+   "Taste your limes. If they are very sharp, go up to 20 ml of agave; if they are mild, stay at 15 ml so the tequila still leads.",
+   "Shake hard and strain over fresh ice in the rocks glass. The ice from the shaker is already half melted and waters the drink down."
+  ],
+  "sources": [
+   "Punch, “How the Tommy’s Margarita Became a Modern Classic” (2021)",
+   "Richmond District Blog, obituary of Tomás Bermejo, founder of Tommy’s Mexican Restaurant (2011)"
   ]
  },
  "fr": {
   "h2": "L’histoire de la Tommy’s Margarita",
   "origin": "Créée vers 1990 par Julio Bermejo au Tommy’s Mexican Restaurant de San Francisco, le restaurant familial que ses parents avaient ouvert en 1965.",
   "history": [
-   "Tomás et Elmy Bermejo ont ouvert le Tommy’s Mexican Restaurant à San Francisco en 1965. Leur fils Julio a grandi derrière le bar. Vers 1990, il a changé la margarita de la maison. Il a pris une tequila 100 % agave, du jus de lime frais et du sirop d’agave, sans aucune liqueur d’orange.",
-   "L’idée de la Tommy’s Margarita était de laisser parler la tequila. Le triple sec apporte du sucre et de l’orange, mais il masque aussi l’alcool. Le sirop d’agave sucre avec une saveur qui vient de la même plante que la tequila. Selon Bermejo, la famille ne l’a jamais appelée Tommy’s Margarita : c’était simplement leur margarita. Le nom vient des barmans de passage.",
+   "Tomás et Elmy Bermejo ont ouvert le Tommy’s Mexican Restaurant à San Francisco en 1965. Leur fils Julio a grandi au restaurant et a pris la charge du bar à la fin des années 1980. Vers 1990, il a fixé la margarita de la maison qui porte aujourd’hui le nom du restaurant : une tequila 100 % agave, du jus de lime frais et du sirop d’agave, sans aucune liqueur d’orange.",
+   "L’idée de la Tommy’s Margarita était de laisser parler la tequila. La liqueur d’orange avait déjà disparu de la recette de la maison avant que Julio prenne le bar, sans doute par économie. Lui a remplacé le sirop de sucre par du sirop d’agave, qui sucre avec une saveur tirée de la même plante que la tequila. Chez Tommy’s, c’était simplement la margarita. Le nom Tommy’s Margarita vient de barmans de passage, notamment les Londoniens Henry Besant et Dre Masso, qui l’ont fait connaître chez eux.",
    "Le Tommy’s a bâti l’une des plus grandes collections de tequilas aux États-Unis, et Bermejo est devenu un ambassadeur reconnu de la tequila. Au fil des années 2000, sa recette a voyagé de bar en bar. La Tommy’s Margarita est aujourd’hui enseignée comme un classique moderne, aux côtés de l’originale."
   ],
   "quote": null,
@@ -61,14 +84,37 @@
     "Peut-on remplacer le sirop d’agave par du sirop simple?",
     "Oui, mais une Tommy’s Margarita au sirop simple perd sa raison d’être. Le sirop d’agave est moins neutre et fait écho à la tequila; si vous le remplacez, mettez un peu moins de sirop simple."
    ]
+  ],
+  "variations": [
+   [
+    "Tommy’s au mezcal",
+    "Du mezcal à la place de la tequila, avec la même lime et le même agave. Fumé, et le sirop d’agave fait le lien."
+   ],
+   [
+    "Tommy’s au reposado",
+    "Une tequila reposado au lieu d’une blanco. Plus douce, avec un peu de vanille et de bois."
+   ],
+   [
+    "Margarita classique",
+    "Tequila, lime et liqueur d’orange, servie d’ordinaire sans glace avec le bord givré de sel. Plus sucrée, l’orange prenant la place de l’agave."
+   ]
+  ],
+  "tips": [
+   "Le sirop d’agave est épais et colle au fond du shaker. Mélangez les 15 ml au jus de lime avant d’ajouter la tequila et la glace.",
+   "Goûtez vos limes. Si elles sont très acides, montez à 20 ml d’agave; si elles sont douces, restez à 15 ml pour que la tequila garde le premier rôle.",
+   "Secouez fort et filtrez sur de la glace neuve dans le verre à whisky. La glace du shaker est déjà à moitié fondue et diluerait le cocktail."
+  ],
+  "sources": [
+   "Punch, « How the Tommy’s Margarita Became a Modern Classic » (2021)",
+   "Richmond District Blog, nécrologie de Tomás Bermejo, fondateur du Tommy’s Mexican Restaurant (2011)"
   ]
  },
  "es": {
   "h2": "La historia de la Tommy’s Margarita",
   "origin": "Creada hacia 1990 por Julio Bermejo en el Tommy’s Mexican Restaurant de San Francisco, el restaurante familiar que sus padres abrieron en 1965.",
   "history": [
-   "Tomás y Elmy Bermejo abrieron el Tommy’s Mexican Restaurant en San Francisco en 1965. Su hijo Julio creció detrás de la barra. Hacia 1990 cambió la margarita de la casa. Usó tequila 100 % de agave, zumo de lima fresco y sirope de agave, sin nada de licor de naranja.",
-   "La idea de la Tommy’s Margarita era dejar hablar al tequila. El triple seco aporta dulzor y naranja, pero también tapa el destilado. El sirope de agave endulza con un sabor que viene de la misma planta que el tequila. Según Bermejo, la familia nunca la llamó Tommy’s Margarita: era simplemente su margarita. El nombre se lo dieron los bármanes que pasaban por allí.",
+   "Tomás y Elmy Bermejo abrieron el Tommy’s Mexican Restaurant en San Francisco en 1965. Su hijo Julio creció en el restaurante y se hizo cargo de la barra a finales de los ochenta. Hacia 1990 fijó la margarita de la casa que hoy lleva el nombre del restaurante: tequila 100 % de agave, zumo de lima fresco y sirope de agave, sin nada de licor de naranja.",
+   "La idea de la Tommy’s Margarita era dejar hablar al tequila. El licor de naranja ya había desaparecido de la receta de la casa antes de que Julio se hiciera cargo de la barra, probablemente por ahorrar. Su cambio fue sustituir el almíbar por sirope de agave, que endulza con un sabor de la misma planta que el tequila. En Tommy’s era simplemente la margarita. El nombre de Tommy’s Margarita se lo dieron bármanes de visita, sobre todo los londinenses Henry Besant y Dre Masso, que la dieron a conocer en su ciudad.",
    "El Tommy’s reunió una de las mayores colecciones de tequila de Estados Unidos, y Bermejo se convirtió en un conocido defensor del tequila. A lo largo de los años 2000 su receta pasó de barra en barra. Hoy la Tommy’s Margarita se enseña como un clásico moderno junto a la original."
   ],
   "quote": null,
@@ -93,6 +139,29 @@
     "¿Se puede usar almíbar simple en lugar de sirope de agave?",
     "Se puede, pero una Tommy’s Margarita con almíbar simple pierde su sentido. El sirope de agave es menos neutro y hace eco del tequila; si lo cambias, usa algo menos de almíbar."
    ]
+  ],
+  "variations": [
+   [
+    "Tommy’s de mezcal",
+    "Mezcal en lugar de tequila, con la misma lima y el mismo agave. Ahumado, y el sirope de agave lo une todo."
+   ],
+   [
+    "Tommy’s con reposado",
+    "Un tequila reposado en lugar de blanco. Más suave, con un poco de vainilla y madera."
+   ],
+   [
+    "Margarita clásica",
+    "Tequila, lima y licor de naranja, servida normalmente sin hielo y con borde de sal. Más dulce, con la naranja en lugar del agave."
+   ]
+  ],
+  "tips": [
+   "El sirope de agave es espeso y se queda pegado al fondo de la coctelera. Mezcla los 15 ml con el zumo de lima antes de añadir el tequila y el hielo.",
+   "Prueba las limas. Si son muy ácidas, sube a 20 ml de agave; si son suaves, quédate en 15 ml para que mande el tequila.",
+   "Agita con fuerza y cuela sobre hielo nuevo en el vaso bajo. El hielo de la coctelera ya está medio derretido y aguaría la bebida."
+  ],
+  "sources": [
+   "Punch, «How the Tommy’s Margarita Became a Modern Classic» (2021)",
+   "Richmond District Blog, necrológica de Tomás Bermejo, fundador del Tommy’s Mexican Restaurant (2011)"
   ]
  }
 }

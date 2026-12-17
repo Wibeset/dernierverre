@@ -12,10 +12,44 @@
    "Most commercial ginger beers today are non-alcoholic soft drinks, but a few alcoholic “hard” ginger beers exist, so check the label."
   ],
   "faq": [
-   ["Is ginger beer alcoholic?", "Most ginger beer sold today is a non-alcoholic soft drink, which is why it works for a Virgin Mule. Some brewed or “hard” ginger beers do contain alcohol, so check the label."],
-   ["What is the difference between ginger beer and ginger ale?", "Ginger beer is spicier and less sweet than ginger ale, with a stronger ginger bite. A Virgin Mule made with ginger ale will be much softer and sweeter."],
-   ["Do I need a copper mug for a Virgin Mule?", "A Virgin Mule does not need a copper mug. A highball glass full of ice works just as well. If you use copper, choose a mug lined with stainless steel, since lime juice is acidic."],
-   ["Does a Virgin Mule taste like a Moscow Mule?", "A Virgin Mule tastes very close to a Moscow Mule. Vodka adds alcohol but little flavour, so the ginger beer and lime carry the drink either way."]
+   [
+    "Is ginger beer alcoholic?",
+    "Most ginger beer sold today is a non-alcoholic soft drink, which is why it works for a Virgin Mule. Some brewed or “hard” ginger beers do contain alcohol, so check the label."
+   ],
+   [
+    "What is the difference between ginger beer and ginger ale?",
+    "Ginger beer is spicier and less sweet than ginger ale, with a stronger ginger bite. A Virgin Mule made with ginger ale will be much softer and sweeter."
+   ],
+   [
+    "Do I need a copper mug for a Virgin Mule?",
+    "A Virgin Mule does not need a copper mug. A highball glass full of ice works just as well. If you use copper, choose a mug lined with stainless steel, since lime juice is acidic."
+   ],
+   [
+    "Does a Virgin Mule taste like a Moscow Mule?",
+    "A Virgin Mule tastes very close to a Moscow Mule. Vodka adds alcohol but little flavour, so the ginger beer and lime carry the drink either way."
+   ]
+  ],
+  "variations": [
+   [
+    "Gunner",
+    "Ginger beer and ginger ale half and half with lime and a few dashes of Angostura, a classic of Hong Kong clubs. Softer and spiced. The bitters add a trace of alcohol, so leave them out if it has to be strictly zero."
+   ],
+   [
+    "Cucumber Mule, alcohol-free",
+    "Press three slices of cucumber with the lime before adding ice. Cooler and greener."
+   ],
+   [
+    "Fresh ginger Mule",
+    "Press two or three thin slices of fresh ginger with the lime. Hotter and more peppery, good with a mild ginger beer."
+   ]
+  ],
+  "tips": [
+   "Pick a strong, spicy ginger beer. With no vodka in the glass, it is the whole drink; taste it, and if it is mild, add fresh ginger.",
+   "Squeeze the 20 ml of lime into the mug first, fill it with ice, then pour the ginger beer and stir once. With less lime it tastes like a soft drink.",
+   "Slap the mint between your palms before tucking it in next to the straw. You get the smell with every sip without bitter, bruised leaves."
+  ],
+  "sources": [
+   "Difford’s Guide, “Moscow Mule”"
   ]
  },
  "fr": {
@@ -31,10 +65,44 @@
    "La plupart des ginger beers du commerce sont sans alcool, mais il existe des ginger beers alcoolisés : vérifiez l’étiquette."
   ],
   "faq": [
-   ["Le ginger beer contient-il de l’alcool?", "La plupart des ginger beers vendus aujourd’hui sont des boissons gazeuses sans alcool, d’où leur place dans le Mule sans alcool. Certains ginger beers brassés ou alcoolisés en contiennent : vérifiez l’étiquette."],
-   ["Quelle est la différence entre le ginger beer et le ginger ale?", "Le ginger beer est plus piquant et moins sucré que le ginger ale, avec un goût de gingembre plus prononcé. Un Mule sans alcool au ginger ale sera beaucoup plus doux et plus sucré."],
-   ["Faut-il une tasse en cuivre pour un Mule sans alcool?", "Le Mule sans alcool n’exige pas de tasse en cuivre. Un verre highball rempli de glaçons fait tout aussi bien l’affaire. En cuivre, choisissez une tasse doublée d’acier inoxydable, car le jus de lime est acide."],
-   ["Le Mule sans alcool goûte-t-il comme le Moscow Mule?", "Le Mule sans alcool goûte presque comme le Moscow Mule. La vodka apporte de l’alcool mais peu de saveur : le ginger beer et la lime portent le cocktail dans les deux cas."]
+   [
+    "Le ginger beer contient-il de l’alcool?",
+    "La plupart des ginger beers vendus aujourd’hui sont des boissons gazeuses sans alcool, d’où leur place dans le Mule sans alcool. Certains ginger beers brassés ou alcoolisés en contiennent : vérifiez l’étiquette."
+   ],
+   [
+    "Quelle est la différence entre le ginger beer et le ginger ale?",
+    "Le ginger beer est plus piquant et moins sucré que le ginger ale, avec un goût de gingembre plus prononcé. Un Mule sans alcool au ginger ale sera beaucoup plus doux et plus sucré."
+   ],
+   [
+    "Faut-il une tasse en cuivre pour un Mule sans alcool?",
+    "Le Mule sans alcool n’exige pas de tasse en cuivre. Un verre highball rempli de glaçons fait tout aussi bien l’affaire. En cuivre, choisissez une tasse doublée d’acier inoxydable, car le jus de lime est acide."
+   ],
+   [
+    "Le Mule sans alcool goûte-t-il comme le Moscow Mule?",
+    "Le Mule sans alcool goûte presque comme le Moscow Mule. La vodka apporte de l’alcool mais peu de saveur : le ginger beer et la lime portent le cocktail dans les deux cas."
+   ]
+  ],
+  "variations": [
+   [
+    "Gunner",
+    "Ginger beer et ginger ale moitié-moitié, avec de la lime et quelques traits d’Angostura, un classique des clubs de Hong Kong. Plus doux et épicé. L’amer ajoute une trace d’alcool : laissez-le de côté s’il faut un verre strictement sans alcool."
+   ],
+   [
+    "Mule au concombre sans alcool",
+    "Pressez trois tranches de concombre avec la lime avant d’ajouter la glace. Plus frais et plus végétal."
+   ],
+   [
+    "Mule au gingembre frais",
+    "Pressez deux ou trois fines tranches de gingembre frais avec la lime. Plus piquant et poivré, idéal avec un ginger beer doux."
+   ]
+  ],
+  "tips": [
+   "Choisissez un ginger beer fort et piquant. Sans vodka, c’est lui qui fait tout le cocktail; goûtez-le, et s’il est doux, ajoutez du gingembre frais.",
+   "Pressez d’abord les 20 ml de lime dans la tasse, remplissez-la de glace, puis versez le ginger beer et remuez une fois. Avec moins de lime, on dirait une simple boisson gazeuse.",
+   "Frappez la menthe entre vos paumes avant de la glisser près de la paille. On la sent à chaque gorgée, sans feuilles meurtries et amères."
+  ],
+  "sources": [
+   "Difford’s Guide, « Moscow Mule »"
   ]
  },
  "es": {
@@ -50,10 +118,44 @@
    "Casi todas las ginger beers comerciales son refrescos sin alcohol, pero existen ginger beers alcohólicas: mira la etiqueta."
   ],
   "faq": [
-   ["¿La ginger beer lleva alcohol?", "Casi toda la ginger beer que se vende hoy es un refresco sin alcohol, por eso sirve para el Mule sin alcohol. Algunas ginger beers fermentadas o «hard» sí llevan alcohol, así que mira la etiqueta."],
-   ["¿Qué diferencia hay entre ginger beer y ginger ale?", "La ginger beer es más picante y menos dulce que el ginger ale, con más sabor a jengibre. Un Mule sin alcohol con ginger ale quedará mucho más suave y dulce."],
-   ["¿Hace falta una taza de cobre para el Mule sin alcohol?", "El Mule sin alcohol no necesita taza de cobre. Un vaso highball lleno de hielo funciona igual de bien. Si usas cobre, elige una taza revestida de acero inoxidable, porque el zumo de lima es ácido."],
-   ["¿El Mule sin alcohol sabe como el Moscow Mule?", "El Mule sin alcohol sabe casi igual que el Moscow Mule. El vodka aporta alcohol pero poco sabor, así que la ginger beer y la lima sostienen la bebida en ambos casos."]
+   [
+    "¿La ginger beer lleva alcohol?",
+    "Casi toda la ginger beer que se vende hoy es un refresco sin alcohol, por eso sirve para el Mule sin alcohol. Algunas ginger beers fermentadas o «hard» sí llevan alcohol, así que mira la etiqueta."
+   ],
+   [
+    "¿Qué diferencia hay entre ginger beer y ginger ale?",
+    "La ginger beer es más picante y menos dulce que el ginger ale, con más sabor a jengibre. Un Mule sin alcohol con ginger ale quedará mucho más suave y dulce."
+   ],
+   [
+    "¿Hace falta una taza de cobre para el Mule sin alcohol?",
+    "El Mule sin alcohol no necesita taza de cobre. Un vaso highball lleno de hielo funciona igual de bien. Si usas cobre, elige una taza revestida de acero inoxidable, porque el zumo de lima es ácido."
+   ],
+   [
+    "¿El Mule sin alcohol sabe como el Moscow Mule?",
+    "El Mule sin alcohol sabe casi igual que el Moscow Mule. El vodka aporta alcohol pero poco sabor, así que la ginger beer y la lima sostienen la bebida en ambos casos."
+   ]
+  ],
+  "variations": [
+   [
+    "Gunner",
+    "Ginger beer y ginger ale a partes iguales, con lima y unas gotas de Angostura, un clásico de los clubes de Hong Kong. Más suave y especiado. El amargo aporta una traza de alcohol, así que quítalo si tiene que ser estrictamente sin alcohol."
+   ],
+   [
+    "Mule de pepino sin alcohol",
+    "Presiona tres rodajas de pepino con la lima antes de añadir el hielo. Más fresco y más vegetal."
+   ],
+   [
+    "Mule de jengibre fresco",
+    "Presiona dos o tres láminas finas de jengibre fresco con la lima. Más picante y con más pimienta, ideal con una ginger beer suave."
+   ]
+  ],
+  "tips": [
+   "Elige una ginger beer fuerte y picante. Sin vodka, ella es toda la bebida; pruébala y, si es suave, añade jengibre fresco.",
+   "Exprime primero los 20 ml de lima en la taza, llénala de hielo, añade la ginger beer y remueve una vez. Con menos lima sabe a refresco.",
+   "Da una palmada a la menta entre las manos antes de ponerla junto a la pajita. Se huele en cada sorbo, sin hojas machacadas y amargas."
+  ],
+  "sources": [
+   "Difford’s Guide, «Moscow Mule»"
   ]
  }
 }

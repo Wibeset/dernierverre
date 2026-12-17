@@ -13,6 +13,25 @@
    "Ward’s original used reposado tequila; this recipe uses blanco, which makes the agave fresher and lighter.",
    "Mezcal and tequila are both made from agave, but mezcal’s hearts are usually roasted in earth pits, which gives the smoke."
   ],
+  "variations": [
+   [
+    "Mezcal Old Fashioned",
+    "All mezcal, no tequila, with agave syrup and bitters. Much smokier and more savoury, for people who already like mezcal."
+   ],
+   [
+    "Tequila Old Fashioned",
+    "Reposado tequila alone with agave syrup and bitters, no mezcal. Softer, with vanilla and cooked agave instead of smoke."
+   ],
+   [
+    "With mole bitters",
+    "A common bar swap: chocolate-and-chili mole bitters in place of, or alongside, the Angostura. Adds cocoa and spice that suit the smoke."
+   ]
+  ],
+  "tips": [
+   "Thin the agave syrup with an equal amount of warm water before you use it, and double the measure to 10 ml. Straight agave is thick and doesn’t mix well in a cold stirred drink.",
+   "A young espadín mezcal with moderate smoke is the safest choice. With a very smoky one, start with 10 ml and fill in with tequila.",
+   "Stir for a full 30 seconds. With no juice at all, the drink relies on stirring for both chill and dilution."
+  ],
   "faq": [
    [
     "Who invented the Oaxaca Old Fashioned?",
@@ -49,6 +68,25 @@
    "L’original de Ward utilisait une tequila reposado; cette recette prend une blanco, qui rend l’agave plus frais et plus léger.",
    "Mezcal et tequila sont tous deux faits d’agave, mais pour le mezcal, les cœurs sont généralement cuits dans des fosses en terre, d’où la fumée."
   ],
+  "variations": [
+   [
+    "Old Fashioned au mezcal",
+    "Uniquement du mezcal, sans tequila, avec sirop d’agave et bitter. Beaucoup plus fumé et plus salin, pour ceux qui aiment déjà le mezcal."
+   ],
+   [
+    "Old Fashioned à la tequila",
+    "De la tequila reposado seule, avec sirop d’agave et bitter, sans mezcal. Plus doux, avec de la vanille et de l’agave cuit au lieu de la fumée."
+   ],
+   [
+    "Au bitter mole",
+    "Une substitution courante dans les bars : un bitter mole au chocolat et au piment à la place de l’angostura, ou en plus. Il ajoute du cacao et des épices qui vont bien avec la fumée."
+   ]
+  ],
+  "tips": [
+   "Allongez le sirop d’agave d’autant d’eau tiède avant de l’utiliser, et doublez la dose à 10 ml. Pur, l’agave est épais et se mélange mal dans un cocktail froid remué.",
+   "Un mezcal espadín joven, modérément fumé, est le choix le plus sûr. Avec un mezcal très fumé, commencez à 10 ml et complétez avec de la tequila.",
+   "Remuez 30 bonnes secondes. Sans aucun jus, le cocktail compte uniquement sur le brassage pour se refroidir et se diluer."
+  ],
   "faq": [
    [
     "Qui a inventé l’Oaxaca Old Fashioned?",
@@ -84,6 +122,25 @@
    "El estado de Oaxaca, en el sur de México, produce la mayor parte del mezcal del mundo.",
    "El original de Ward usaba tequila reposado; esta receta lleva blanco, que hace el agave más fresco y ligero.",
    "Mezcal y tequila se hacen de agave, pero las piñas del mezcal suelen cocerse en hornos de tierra, de ahí el humo."
+  ],
+  "variations": [
+   [
+    "Old Fashioned de mezcal",
+    "Solo mezcal, sin tequila, con sirope de agave y bitter. Mucho más ahumado y salino, para quien ya disfruta del mezcal."
+   ],
+   [
+    "Old Fashioned de tequila",
+    "Tequila reposado solo, con sirope de agave y bitter, sin mezcal. Más suave, con vainilla y agave cocido en lugar de humo."
+   ],
+   [
+    "Con bitter de mole",
+    "Un cambio habitual en barra: bitter de mole, con chocolate y chile, en lugar de la angostura o junto a ella. Aporta cacao y especias que van bien con el humo."
+   ]
+  ],
+  "tips": [
+   "Rebaja el sirope de agave con la misma cantidad de agua tibia antes de usarlo y dobla la medida a 10 ml. Puro, el agave es espeso y se mezcla mal en un trago frío removido.",
+   "Un mezcal espadín joven, de humo moderado, es la opción más segura. Con uno muy ahumado, empieza con 10 ml y completa con tequila.",
+   "Remueve 30 segundos bien contados. Sin ningún zumo, el cóctel depende solo de la remoción para enfriarse y diluirse."
   ],
   "faq": [
    [

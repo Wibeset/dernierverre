@@ -24,6 +24,30 @@
     "Is there alcohol in non-alcoholic sparkling wine?",
     "Non-alcoholic sparkling wine can still contain up to 0.5% alcohol, and some are labelled 0.0%. Check the label if you need a drink with no alcohol at all."
    ]
+  ],
+  "variations": [
+   [
+    "Virgin Tom Collins",
+    "The same non-alcoholic gin, lemon and syrup, built over ice in a tall glass and topped with soda water. Longer and tarter."
+   ],
+   [
+    "With sparkling grape juice",
+    "The older way to make an alcohol-free 75. Sweeter and fruitier, so cut the syrup to 5 ml."
+   ],
+   [
+    "Gin-free 75",
+    "Skip the non-alcoholic gin and shake lemon and syrup with a few juniper berries before topping. Simpler, with a lighter botanical note."
+   ]
+  ],
+  "tips": [
+   "Shake only the non-alcoholic gin, lemon and syrup, strain into the flute, then top with the 60 ml of sparkling wine. Never put the bubbles in the shaker.",
+   "Pour the sparkling wine slowly down the side of the flute. Alcohol-free sparkling wines foam more than champagne and overflow easily.",
+   "Twist the long lemon zest over the glass before dropping it in. The oil on the surface does a lot of the work the gin’s alcohol would do."
+  ],
+  "sources": [
+   "Harry Craddock, The Savoy Cocktail Book (1930)",
+   "John French, The Art of Distillation (1651)",
+   "Seedlip, “Our Story” (company history)"
   ]
  },
  "fr": {
@@ -51,6 +75,30 @@
     "Le mousseux sans alcool contient-il de l’alcool?",
     "Le mousseux sans alcool peut encore contenir jusqu’à 0,5 % d’alcool, et certains sont étiquetés 0,0 %. Vérifiez l’étiquette si vous devez éviter tout alcool."
    ]
+  ],
+  "variations": [
+   [
+    "Tom Collins sans alcool",
+    "Le même gin sans alcool, citron et sirop, montés sur glace dans un grand verre et allongés d’eau gazeuse. Plus long et plus acidulé."
+   ],
+   [
+    "Au jus de raisin pétillant",
+    "L’ancienne façon de faire un 75 sans alcool. Plus sucré et plus fruité : réduisez le sirop à 5 ml."
+   ],
+   [
+    "75 sans gin",
+    "Oubliez le gin sans alcool et secouez le citron et le sirop avec quelques baies de genièvre avant d’allonger. Plus simple, avec une note botanique plus légère."
+   ]
+  ],
+  "tips": [
+   "Secouez seulement le gin sans alcool, le citron et le sirop, filtrez dans la flûte, puis complétez avec les 60 ml de mousseux. Les bulles ne vont jamais dans le shaker.",
+   "Versez le mousseux lentement le long de la flûte. Les mousseux sans alcool moussent plus que le champagne et débordent facilement.",
+   "Tordez le long zeste de citron au-dessus du verre avant de le déposer. L’huile en surface fait une bonne partie du travail que ferait l’alcool du gin."
+  ],
+  "sources": [
+   "Harry Craddock, The Savoy Cocktail Book (1930)",
+   "John French, The Art of Distillation (1651)",
+   "Seedlip, « Our Story » (histoire de l’entreprise)"
   ]
  },
  "es": {
@@ -78,6 +126,30 @@
     "¿El espumoso sin alcohol lleva alcohol?",
     "El espumoso sin alcohol puede contener todavía hasta un 0,5 % de alcohol, y algunos se etiquetan como 0,0 %. Revisa la etiqueta si necesitas evitar el alcohol por completo."
    ]
+  ],
+  "variations": [
+   [
+    "Tom Collins sin alcohol",
+    "La misma ginebra sin alcohol, limón y almíbar, en vaso alto con hielo y completados con soda. Más largo y más ácido."
+   ],
+   [
+    "Con mosto con gas",
+    "La forma antigua de hacer un 75 sin alcohol. Más dulce y frutal, así que baja el almíbar a 5 ml."
+   ],
+   [
+    "75 sin ginebra",
+    "Prescinde de la ginebra sin alcohol y agita el limón y el almíbar con unas bayas de enebro antes de completar. Más sencillo, con una nota botánica más ligera."
+   ]
+  ],
+  "tips": [
+   "Agita solo la ginebra sin alcohol, el limón y el almíbar, cuela en la copa y completa con los 60 ml de espumoso. Las burbujas nunca van a la coctelera.",
+   "Vierte el espumoso despacio por la pared de la copa. Los espumosos sin alcohol hacen más espuma que el champán y rebosan con facilidad.",
+   "Retuerce la tira larga de piel de limón sobre la copa antes de echarla. El aceite en la superficie hace buena parte del trabajo que haría el alcohol de la ginebra."
+  ],
+  "sources": [
+   "Harry Craddock, The Savoy Cocktail Book (1930)",
+   "John French, The Art of Distillation (1651)",
+   "Seedlip, «Our Story» (historia de la empresa)"
   ]
  }
 }

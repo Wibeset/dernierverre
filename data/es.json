@@ -10,7 +10,8 @@
    "aperitif": "Aperitivos",
    "bulles": "Burbujas",
    "liqueur": "Licores",
-   "sansAlcool": "Sin alcohol"
+   "sansAlcool": "Sin alcohol",
+   "vin": "Vino"
   },
   "flavors": {
    "agrumes": "Cítrico",
@@ -66,7 +67,8 @@
    "verreMelange": "Vaso mezclador",
    "construit": "En el vaso",
    "pile": "Machacado",
-   "melangeur": "Batidora"
+   "melangeur": "Batidora",
+   "casserole": "Al fuego"
   },
   "glass": {
    "coupe": "Copa coupé",
@@ -76,7 +78,8 @@
    "flute": "Copa flauta",
    "vin": "Copa de vino",
    "tiki": "Vaso tiki",
-   "cuivre": "Taza de cobre"
+   "cuivre": "Taza de cobre",
+   "tasse": "Taza"
   }
  },
  "units": {
@@ -119,7 +122,19 @@
   ],
   "Pour givrer le verre": "Para escarchar el vaso",
   "Pour rincer le verre": "Para enjuagar el vaso",
-  "top": "Completar"
+  "top": "Completar",
+  "bâton": [
+   "rama",
+   "ramas"
+  ],
+  "clou": [
+   "clavo",
+   "clavos"
+  ],
+  "œuf": [
+   "huevo",
+   "huevos"
+  ]
  },
  "ingredients": {
   "gin": "Ginebra",
@@ -195,7 +210,20 @@
   "mousseuxSansAlcool": "Espumoso sin alcohol",
   "siropSureau": "Sirope de flor de saúco",
   "siropCassis": "Sirope de casis",
-  "theNoir": "Té negro preparado"
+  "theNoir": "Té negro preparado",
+  "whiskeyIrlandais": "Whiskey irlandés",
+  "vinRouge": "Vino tinto",
+  "jusPomme": "Zumo de manzana",
+  "cremeCocoSucree": "Crema de coco azucarada (Coco López)",
+  "creme35": "Nata para montar",
+  "lait": "Leche",
+  "oeuf": "Huevo",
+  "cafe": "Café de filtro caliente",
+  "eauChaude": "Agua caliente",
+  "orange": "Naranja",
+  "jalapeno": "Jalapeño",
+  "cannelle": "Canela",
+  "girofle": "Clavos de olor"
  },
  "cocktails": {
   "amaretto-sour": {
@@ -628,10 +656,10 @@
   "pina-colada": {
    "name": "Piña colada",
    "tagline": "Piña y coco, vacaciones al instante",
-   "description": "Ron, crema de coco y piña batidos hasta quedar sedosos. La bebida nacional de Puerto Rico y el camino más corto entre tu cocina y la playa.",
+   "description": "Ron, crema de coco azucarada y piña batidos hasta quedar sedosos. La bebida nacional de Puerto Rico y el camino más corto entre tu cocina y la playa.",
    "steps": [
     "Bate con una taza de hielo hasta que quede homogéneo.",
-    "Sirve en un vaso alto."
+    "Sirve en un vaso tiki."
    ],
    "garnish": "Trozo de piña y cereza"
   },
@@ -704,7 +732,7 @@
    "description": "Toda la cremosidad de piña y coco de una piña colada, sin el ron. Bátela hasta que quede suave y sírvela con pajita.",
    "steps": [
     "Bate con una taza de hielo.",
-    "Sirve en un vaso alto."
+    "Sirve en un vaso tiki."
    ],
    "garnish": "Trozo de piña"
   },
@@ -896,6 +924,140 @@
     "Sirve el espumoso aparte, en un vasito."
    ],
    "garnish": "Medio maracuyá"
+  },
+  "hot-toddy": {
+   "name": "Hot toddy",
+   "tagline": "Whisky, miel y limón, bien caliente",
+   "description": "Whisky escocés, sirope de miel y zumo de limón completados con agua caliente, más una rama de canela y unos clavos si los tienes. El clásico de las noches más frías y casi la bebida caliente más sencilla que existe.",
+   "steps": [
+    "Calienta la taza con agua hirviendo y vacíala.",
+    "Vierte el whisky, el sirope de miel y el zumo de limón.",
+    "Completa con agua caliente, añade las especias y remueve."
+   ],
+   "garnish": "Rodaja de limón y rama de canela"
+  },
+  "irish-coffee": {
+   "name": "Irish coffee",
+   "tagline": "Café caliente, whiskey irlandés y nata fría por encima",
+   "description": "Café caliente endulzado y whiskey irlandés bajo una capa de nata apenas montada. El café caliente se bebe a través de la nata fría, así que no se remueve.",
+   "steps": [
+    "Calienta el vaso con agua hirviendo y vacíalo.",
+    "Disuelve el azúcar en el café caliente y añade el whiskey.",
+    "Monta la nata solo hasta que espese, sin que llegue a formar picos.",
+    "Viértela sobre el dorso de una cuchara para que flote, sin remover."
+   ],
+   "garnish": null
+  },
+  "vin-chaud": {
+   "name": "Vino caliente",
+   "tagline": "Vino tinto, naranja y especias, a fuego lento",
+   "description": "Vino tinto calentado despacio con azúcar, rodajas de naranja, canela y clavo, y un chorrito de coñac al final si te apetece. Prepara una olla entera y déjala al mínimo para que cada uno se sirva.",
+   "steps": [
+    "Pon el vino, el azúcar, la naranja y las especias en un cazo.",
+    "Calienta a fuego lento unos diez minutos, sin que llegue a hervir.",
+    "Retira del fuego, añade el coñac y sirve en una taza."
+   ],
+   "garnish": "Rodaja de naranja y rama de canela"
+  },
+  "lait-de-poule": {
+   "name": "Ponche de huevo",
+   "tagline": "Huevo, leche, ron y coñac, con nuez moscada",
+   "description": "Un huevo entero agitado con coñac, ron añejo, almíbar, leche y nata hasta que queda ligero y espumoso, con nuez moscada recién rallada por encima. Es la versión de un solo vaso, fría, parecida a la que publicó Jerry Thomas.",
+   "steps": [
+    "Agita todos los ingredientes sin hielo 15 s para batir bien el huevo.",
+    "Añade hielo y agita otros 15 s.",
+    "Cuela en una taza o un vaso pequeño, sin hielo."
+   ],
+   "garnish": "Nuez moscada recién rallada"
+  },
+  "cidre-chaud-sans-alcool": {
+   "name": "Sidra caliente sin alcohol",
+   "tagline": "Zumo de manzana, canela y naranja, a fuego lento",
+   "description": "Zumo de manzana turbio calentado con canela, clavo y una rodaja de naranja, y endulzado con un poco de sirope de arce si hace falta. Sin alcohol, para que los niños y quien conduce también tengan su taza.",
+   "steps": [
+    "Pon el zumo de manzana, las especias y la naranja en un cazo.",
+    "Calienta a fuego lento unos diez minutos, sin que hierva.",
+    "Cuela en una taza y endulza con sirope de arce al gusto."
+   ],
+   "garnish": "Rama de canela y rodaja de naranja"
+  },
+  "long-island-iced-tea": {
+   "name": "Long Island iced tea",
+   "tagline": "Cinco destilados, un toque de cola y ni una gota de té",
+   "description": "Vodka, ginebra, ron blanco, tequila y triple seco en medidas pequeñas e iguales, con limón, almíbar y la cola justa para que parezca té helado. Entra muy fácil: cuéntalo como dos copas.",
+   "steps": [
+    "Llena un vaso highball de hielo.",
+    "Vierte los cinco destilados, el zumo de limón y el almíbar, y remueve.",
+    "Completa con un poco de cola, solo para dar color."
+   ],
+   "garnish": "Gajo de limón"
+  },
+  "mint-julep": {
+   "name": "Mint julep",
+   "tagline": "Bourbon, menta y hielo picado, el trago del Derby de Kentucky",
+   "description": "Bourbon sobre menta y un poco de almíbar, con el vaso lleno de hielo picado y removido hasta que se escarcha por fuera. Fuerte, frío y muy sencillo, así que usa un bourbon que te guste.",
+   "steps": [
+    "Presiona suavemente la menta con el almíbar en el fondo del vaso.",
+    "Añade el bourbon y llena de hielo picado.",
+    "Remueve hasta que el vaso se escarche por fuera y corona con más hielo picado."
+   ],
+   "garnish": "Ramillete grande de menta"
+  },
+  "tom-collins": {
+   "name": "Tom Collins",
+   "tagline": "Ginebra, limón y soda, en vaso largo",
+   "description": "Ginebra, zumo de limón y azúcar con hielo, completados con agua con gas. Una limonada seca para adultos, en vaso alto, y el trago que dio nombre al vaso Collins.",
+   "steps": [
+    "Llena un vaso highball de hielo.",
+    "Vierte la ginebra, el zumo de limón y el almíbar, y remueve.",
+    "Completa con agua con gas y remueve una vez."
+   ],
+   "garnish": "Rodaja de limón y cereza"
+  },
+  "negroni-sbagliato": {
+   "name": "Negroni sbagliato",
+   "tagline": "El negroni «equivocado», con prosecco en lugar de ginebra",
+   "description": "Campari y vermut rojo con hielo, completados con prosecco donde iría la ginebra. Más ligero y menos amargo que un Negroni, y un buen trago para empezar la noche.",
+   "steps": [
+    "Llena el vaso de hielo.",
+    "Vierte el Campari y el vermut, y remueve.",
+    "Completa con prosecco y remueve una sola vez, con suavidad."
+   ],
+   "garnish": "Rodaja de naranja"
+  },
+  "margarita-epicee": {
+   "name": "Margarita picante",
+   "tagline": "Tequila, lima y jalapeño, con su punto picante",
+   "description": "Una margarita al estilo Tommy’s, con tequila, lima y agave, y dos rodajas de jalapeño machacadas en la coctelera. Prueba antes el chile: unos apenas pican y otros pican mucho.",
+   "steps": [
+    "Escarcha con sal la mitad del borde del vaso (opcional).",
+    "Machaca suavemente el jalapeño con el sirope de agave en la coctelera.",
+    "Añade el tequila, el zumo de lima y hielo, y agita.",
+    "Cuela dos veces sobre hielo nuevo."
+   ],
+   "garnish": "Rodaja de jalapeño y rodaja de lima"
+  },
+  "sangria": {
+   "name": "Sangría",
+   "tagline": "Vino tinto, naranja y un poco de brandy, para hacer en jarra",
+   "description": "Vino tinto, brandy, triple seco, zumo de naranja y azúcar que reposan con rodajas de naranja, servidos con hielo y un chorrito de agua con gas. Las medidas son por vaso: elige el número de vasos y prepara la jarra entera un par de horas antes.",
+   "steps": [
+    "En una jarra, mezcla el vino, el coñac, el triple seco, el zumo de naranja y el almíbar.",
+    "Añade las rodajas de naranja cortadas por la mitad y deja en la nevera al menos 2 horas.",
+    "Sirve en vasos llenos de hielo y completa con un chorrito de agua con gas."
+   ],
+   "garnish": "Rodaja de naranja"
+  },
+  "lemon-drop": {
+   "name": "Lemon drop",
+   "tagline": "Vodka, limón y borde de azúcar, como el caramelo",
+   "description": "Vodka, triple seco, zumo de limón y almíbar agitados con fuerza y servidos en una copa con el borde azucarado. Dulce y ácido, muy parecido al caramelo de limón que le da nombre.",
+   "steps": [
+    "Escarcha el borde de la copa con azúcar.",
+    "Agita con hielo.",
+    "Cuela en la copa bien fría."
+   ],
+   "garnish": "Piel de limón"
   }
  }
 }

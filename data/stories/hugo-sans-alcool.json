@@ -24,6 +24,28 @@
     "Can I make a virgin Hugo with sparkling water only?",
     "Yes. A virgin Hugo made with sparkling water only is lighter and less winey. Add a squeeze of lime to balance the elderflower syrup."
    ]
+  ],
+  "variations": [
+   [
+    "Lemon balm Hugo, alcohol-free",
+    "Lemon balm (melissa) syrup instead of elderflower, as in Gruber’s first version. More lemony and herbal."
+   ],
+   [
+    "Hugo with soda water only",
+    "All soda water and a squeeze of lime instead of alcohol-free sparkling wine. Lighter, less winey and less sweet."
+   ],
+   [
+    "Elderflower and tonic",
+    "Tonic water in place of the soda water. A bitter edge that keeps the elderflower from tasting too sweet."
+   ]
+  ],
+  "tips": [
+   "Elderflower syrups vary a lot in sweetness. Start with 15 ml, taste, then go up to the full 20 ml if it needs it.",
+   "Choose a dry alcohol-free sparkling wine. A sweet one on top of the syrup makes the drink taste like soda.",
+   "Put the syrup in first and pour the sparkling wine over it, then the soda. Give it one gentle lift with a spoon, otherwise the syrup sits at the bottom."
+  ],
+  "sources": [
+   "Mixology, “Spritzvarianten des Südens (Teil 1): Der Hugo” (2011)"
   ]
  },
  "fr": {
@@ -51,6 +73,28 @@
     "Peut-on faire un Hugo sans alcool avec seulement de l’eau gazeuse?",
     "Oui. Un Hugo sans alcool fait seulement avec de l’eau gazeuse est plus léger et moins vineux. Ajoutez un trait de lime pour équilibrer le sirop de sureau."
    ]
+  ],
+  "variations": [
+   [
+    "Hugo à la mélisse sans alcool",
+    "Du sirop de mélisse au lieu du sureau, comme dans la première version de Gruber. Plus citronné et plus herbacé."
+   ],
+   [
+    "Hugo à l’eau gazeuse seulement",
+    "Seulement de l’eau gazeuse et un trait de lime au lieu du mousseux sans alcool. Plus léger, moins vineux et moins sucré."
+   ],
+   [
+    "Sureau et tonic",
+    "Du tonic à la place de l’eau gazeuse. Une pointe d’amertume qui empêche le sureau de paraître trop sucré."
+   ]
+  ],
+  "tips": [
+   "Les sirops de sureau varient beaucoup en sucre. Commencez par 15 ml, goûtez, puis montez aux 20 ml au complet si nécessaire.",
+   "Choisissez un mousseux sans alcool sec. Un mousseux sucré par-dessus le sirop donne un goût de boisson gazeuse.",
+   "Versez le sirop en premier, le mousseux par-dessus, puis l’eau gazeuse. Remontez une fois doucement avec une cuillère, sinon le sirop reste au fond."
+  ],
+  "sources": [
+   "Mixology, « Spritzvarianten des Südens (Teil 1): Der Hugo » (2011)"
   ]
  },
  "es": {
@@ -78,6 +122,28 @@
     "¿Se puede hacer un Hugo sin alcohol solo con agua con gas?",
     "Sí. Un Hugo sin alcohol hecho solo con agua con gas es más ligero y menos vinoso. Añade un chorrito de lima para equilibrar el sirope de saúco."
    ]
+  ],
+  "variations": [
+   [
+    "Hugo de melisa sin alcohol",
+    "Sirope de melisa en lugar de saúco, como en la primera versión de Gruber. Más alimonado y herbal."
+   ],
+   [
+    "Hugo solo con soda",
+    "Todo agua con gas y un chorrito de lima en lugar de espumoso sin alcohol. Más ligero, menos vinoso y menos dulce."
+   ],
+   [
+    "Saúco y tónica",
+    "Tónica en lugar de agua con gas. Un punto amargo que evita que el saúco resulte demasiado dulce."
+   ]
+  ],
+  "tips": [
+   "Los siropes de saúco varían mucho de dulzor. Empieza con 15 ml, prueba y sube a los 20 ml si hace falta.",
+   "Elige un espumoso sin alcohol seco. Uno dulce encima del sirope hace que la bebida sepa a refresco.",
+   "Echa primero el sirope, encima el espumoso y luego la soda. Sube una vez con suavidad con una cuchara, o el sirope se queda en el fondo."
+  ],
+  "sources": [
+   "Mixology, «Spritzvarianten des Südens (Teil 1): Der Hugo» (2011)"
   ]
  }
 }

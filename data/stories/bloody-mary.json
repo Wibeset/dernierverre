@@ -17,14 +17,51 @@
    "Make it with gin instead of vodka and the Bloody Mary becomes a Red Snapper, a name the St. Regis is said to have preferred for a time.",
    "The celery stalk garnish is popularly traced to Chicago’s Ambassador East hotel in the 1960s, where a guest is said to have stirred his drink with one."
   ],
-  "faq": [
-   ["Who invented the Bloody Mary?", "Nobody knows for certain who invented the Bloody Mary. It is usually credited to Fernand Petiot of Harry’s New York Bar in Paris, in the 1920s. A 1939 New York column linked the name to actor George Jessel."],
-   ["What is the difference between a Bloody Mary and a Caesar?", "A Bloody Mary uses plain tomato juice and lemon. A Caesar uses Clamato, a tomato juice seasoned with clam broth, with lime and a celery salt rim."],
-   ["Why is it called a Bloody Mary?", "The origin of the Bloody Mary’s name is unknown. The most popular theory points to Queen Mary I of England, nicknamed Bloody Mary. Other stories mention a Chicago bar or a woman named Mary."],
-   ["Can you make a pitcher of Bloody Marys ahead of time?", "Yes, the Bloody Mary batches well. Mix everything except the ice a few hours ahead and keep it in the fridge. Stir, check the seasoning and pour over fresh ice."],
-   ["How do you make a Bloody Mary spicier?", "A Bloody Mary is easy to adjust. Add more Tabasco, a little horseradish or cracked black pepper, then taste. Go in small steps, because the heat builds as you drink."]
+  "variations": [
+   [
+    "Bloody Maria",
+    "Tequila in place of vodka. The agave adds a peppery, vegetal note that works well with the tomato and spice."
+   ],
+   [
+    "Bloody Bull",
+    "Half the tomato juice is replaced with cold beef consommé, a drink long associated with Brennan’s in New Orleans. Meatier and more savoury, a true brunch drink."
+   ],
+   [
+    "Danish Mary",
+    "Made with aquavit, the Scandinavian spirit flavoured with caraway or dill. The herbs bring the drink closer to a cold soup."
+   ]
   ],
-  "sources": ["Lucius Beebe, New York Herald Tribune (December 1939)", "Ernest Hemingway, letter to Bernard Peyton (1947)"]
+  "tips": [
+   "Roll rather than shake: pour the drink back and forth between two glasses or shaker tins four or five times. Shaking tomato juice makes it foamy and thin.",
+   "Check the salt in your tomato juice before adding the pinch. Many store juices are already salty, and celery salt or Worcestershire add more.",
+   "Season a little more than seems right when tasting at room temperature. Cold and ice dull spice, so a balanced mix tastes bland once poured."
+  ],
+  "faq": [
+   [
+    "Who invented the Bloody Mary?",
+    "Nobody knows for certain who invented the Bloody Mary. It is usually credited to Fernand Petiot of Harry’s New York Bar in Paris, in the 1920s. A 1939 New York column linked the name to actor George Jessel."
+   ],
+   [
+    "What is the difference between a Bloody Mary and a Caesar?",
+    "A Bloody Mary uses plain tomato juice and lemon. A Caesar uses Clamato, a tomato juice seasoned with clam broth, with lime and a celery salt rim."
+   ],
+   [
+    "Why is it called a Bloody Mary?",
+    "The origin of the Bloody Mary’s name is unknown. The most popular theory points to Queen Mary I of England, nicknamed Bloody Mary. Other stories mention a Chicago bar or a woman named Mary."
+   ],
+   [
+    "Can you make a pitcher of Bloody Marys ahead of time?",
+    "Yes, the Bloody Mary batches well. Mix everything except the ice a few hours ahead and keep it in the fridge. Stir, check the seasoning and pour over fresh ice."
+   ],
+   [
+    "How do you make a Bloody Mary spicier?",
+    "A Bloody Mary is easy to adjust. Add more Tabasco, a little horseradish or cracked black pepper, then taste. Go in small steps, because the heat builds as you drink."
+   ]
+  ],
+  "sources": [
+   "Lucius Beebe, New York Herald Tribune (December 1939)",
+   "Ernest Hemingway, letter to Bernard Peyton (1947)"
+  ]
  },
  "fr": {
   "h2": "L’histoire du Bloody Mary",
@@ -44,14 +81,51 @@
    "Préparé au gin plutôt qu’à la vodka, le Bloody Mary devient un Red Snapper, un nom que le St. Regis aurait préféré pendant un temps.",
    "La branche de céleri viendrait de l’hôtel Ambassador East de Chicago, dans les années 1960. Selon l’histoire populaire, un client s’en serait servi pour remuer son verre."
   ],
-  "faq": [
-   ["Qui a inventé le Bloody Mary?", "Personne ne sait avec certitude qui a inventé le Bloody Mary. On l’attribue généralement à Fernand Petiot, du Harry’s New York Bar de Paris, dans les années 1920. Une chronique new-yorkaise de 1939 liait toutefois le nom à l’acteur George Jessel."],
-   ["Quelle est la différence entre un Bloody Mary et un Caesar?", "Le Bloody Mary se fait avec du jus de tomate et du citron. Le Caesar se fait avec du Clamato, un jus de tomate assaisonné au bouillon de palourde. On y ajoute de la lime et un bord givré au sel de céleri."],
-   ["Pourquoi l’appelle-t-on Bloody Mary?", "Personne ne connaît l’origine exacte du nom Bloody Mary. La théorie la plus populaire évoque Marie Ire d’Angleterre, surnommée Bloody Mary. D’autres histoires parlent d’un bar de Chicago ou d’une certaine Mary."],
-   ["Peut-on préparer un pichet de Bloody Mary à l’avance?", "Oui, le Bloody Mary se prépare très bien en grande quantité. Mélangez tout sauf la glace quelques heures d’avance et gardez au frigo. Remuez, goûtez l’assaisonnement et versez sur des glaçons frais."],
-   ["Comment rendre un Bloody Mary plus épicé?", "Le Bloody Mary s’ajuste facilement. Ajoutez du Tabasco, un peu de raifort ou du poivre noir concassé, puis goûtez. Allez-y petit à petit : le piquant monte au fil des gorgées."]
+  "variations": [
+   [
+    "Bloody Maria",
+    "De la tequila à la place de la vodka. L’agave ajoute une note poivrée et végétale qui va très bien avec la tomate et les épices."
+   ],
+   [
+    "Bloody Bull",
+    "La moitié du jus de tomate est remplacée par du consommé de bœuf froid, une recette associée depuis longtemps au Brennan’s de La Nouvelle-Orléans. Plus charnu et plus salé, un vrai cocktail de brunch."
+   ],
+   [
+    "Danish Mary",
+    "À l’aquavit, l’eau-de-vie scandinave parfumée au carvi ou à l’aneth. Les herbes rapprochent le cocktail d’une soupe froide."
+   ]
   ],
-  "sources": ["Lucius Beebe, New York Herald Tribune (décembre 1939)", "Ernest Hemingway, lettre à Bernard Peyton (1947)"]
+  "tips": [
+   "Faites rouler le cocktail plutôt que de le secouer : versez-le d’un verre à l’autre, ou d’une timbale à l’autre, quatre ou cinq fois. Secoué, le jus de tomate devient mousseux et perd sa texture.",
+   "Vérifiez le sel de votre jus de tomate avant d’ajouter la pincée. Beaucoup de jus du commerce sont déjà salés, et le sel de céleri ou la Worcestershire en rajoutent.",
+   "Assaisonnez un peu plus que ce qui vous semble juste en goûtant à température ambiante. Le froid et la glace atténuent les épices, et un mélange équilibré devient fade une fois servi."
+  ],
+  "faq": [
+   [
+    "Qui a inventé le Bloody Mary?",
+    "Personne ne sait avec certitude qui a inventé le Bloody Mary. On l’attribue généralement à Fernand Petiot, du Harry’s New York Bar de Paris, dans les années 1920. Une chronique new-yorkaise de 1939 liait toutefois le nom à l’acteur George Jessel."
+   ],
+   [
+    "Quelle est la différence entre un Bloody Mary et un Caesar?",
+    "Le Bloody Mary se fait avec du jus de tomate et du citron. Le Caesar se fait avec du Clamato, un jus de tomate assaisonné au bouillon de palourde. On y ajoute de la lime et un bord givré au sel de céleri."
+   ],
+   [
+    "Pourquoi l’appelle-t-on Bloody Mary?",
+    "Personne ne connaît l’origine exacte du nom Bloody Mary. La théorie la plus populaire évoque Marie Ire d’Angleterre, surnommée Bloody Mary. D’autres histoires parlent d’un bar de Chicago ou d’une certaine Mary."
+   ],
+   [
+    "Peut-on préparer un pichet de Bloody Mary à l’avance?",
+    "Oui, le Bloody Mary se prépare très bien en grande quantité. Mélangez tout sauf la glace quelques heures d’avance et gardez au frigo. Remuez, goûtez l’assaisonnement et versez sur des glaçons frais."
+   ],
+   [
+    "Comment rendre un Bloody Mary plus épicé?",
+    "Le Bloody Mary s’ajuste facilement. Ajoutez du Tabasco, un peu de raifort ou du poivre noir concassé, puis goûtez. Allez-y petit à petit : le piquant monte au fil des gorgées."
+   ]
+  ],
+  "sources": [
+   "Lucius Beebe, New York Herald Tribune (décembre 1939)",
+   "Ernest Hemingway, lettre à Bernard Peyton (1947)"
+  ]
  },
  "es": {
   "h2": "La historia del Bloody Mary",
@@ -71,13 +145,50 @@
    "Preparado con ginebra en lugar de vodka, el Bloody Mary se convierte en un Red Snapper, nombre que el St. Regis habría preferido durante un tiempo.",
    "La rama de apio se atribuye popularmente al hotel Ambassador East de Chicago, en los años sesenta. Según se cuenta, un cliente la usó para remover su copa."
   ],
-  "faq": [
-   ["¿Quién inventó el Bloody Mary?", "Nadie sabe con certeza quién inventó el Bloody Mary. Se suele atribuir a Fernand Petiot, del Harry’s New York Bar de París, en los años veinte. Una columna neoyorquina de 1939 vinculó el nombre al actor George Jessel."],
-   ["¿Qué diferencia hay entre un Bloody Mary y un Caesar?", "El Bloody Mary lleva zumo de tomate y limón. El Caesar lleva Clamato, un zumo de tomate sazonado con caldo de almeja, con lima y el borde escarchado con sal de apio."],
-   ["¿Por qué se llama Bloody Mary?", "No se conoce el origen del nombre Bloody Mary. La teoría más popular apunta a María I de Inglaterra, apodada Bloody Mary. Otras historias hablan de un bar de Chicago o de una mujer llamada Mary."],
-   ["¿Se puede preparar una jarra de Bloody Mary con antelación?", "Sí, el Bloody Mary se prepara muy bien en jarra. Mezcla todo menos el hielo unas horas antes y guárdalo en la nevera. Remueve, prueba la sazón y sirve sobre hielo nuevo."],
-   ["¿Cómo se hace un Bloody Mary más picante?", "El Bloody Mary se ajusta fácilmente. Añade más Tabasco, un poco de rábano picante o pimienta negra recién molida, y prueba. Ve poco a poco, porque el picante aumenta con cada sorbo."]
+  "variations": [
+   [
+    "Bloody Maria",
+    "Tequila en lugar de vodka. El agave aporta una nota vegetal y a pimienta que le sienta muy bien al tomate y a las especias."
+   ],
+   [
+    "Bloody Bull",
+    "La mitad del zumo de tomate se sustituye por consomé de ternera frío, una receta asociada desde hace décadas al Brennan’s de Nueva Orleans. Más sabroso y salino, un trago de brunch de verdad."
+   ],
+   [
+    "Danish Mary",
+    "Con aquavit, el destilado escandinavo aromatizado con alcaravea o eneldo. Las hierbas lo acercan a una sopa fría."
+   ]
   ],
-  "sources": ["Lucius Beebe, New York Herald Tribune (diciembre de 1939)", "Ernest Hemingway, carta a Bernard Peyton (1947)"]
+  "tips": [
+   "Mejor rodar que agitar: pasa el cóctel de un vaso a otro, o de una coctelera a otra, cuatro o cinco veces. Agitado, el zumo de tomate se llena de espuma y pierde cuerpo.",
+   "Mira la sal del zumo de tomate antes de añadir la pizca. Muchos zumos comerciales ya vienen salados, y la sal de apio o la Worcestershire suman más.",
+   "Sazona algo más de lo que parece justo al probar a temperatura ambiente. El frío y el hielo apagan las especias, y una mezcla equilibrada queda sosa una vez servida."
+  ],
+  "faq": [
+   [
+    "¿Quién inventó el Bloody Mary?",
+    "Nadie sabe con certeza quién inventó el Bloody Mary. Se suele atribuir a Fernand Petiot, del Harry’s New York Bar de París, en los años veinte. Una columna neoyorquina de 1939 vinculó el nombre al actor George Jessel."
+   ],
+   [
+    "¿Qué diferencia hay entre un Bloody Mary y un Caesar?",
+    "El Bloody Mary lleva zumo de tomate y limón. El Caesar lleva Clamato, un zumo de tomate sazonado con caldo de almeja, con lima y el borde escarchado con sal de apio."
+   ],
+   [
+    "¿Por qué se llama Bloody Mary?",
+    "No se conoce el origen del nombre Bloody Mary. La teoría más popular apunta a María I de Inglaterra, apodada Bloody Mary. Otras historias hablan de un bar de Chicago o de una mujer llamada Mary."
+   ],
+   [
+    "¿Se puede preparar una jarra de Bloody Mary con antelación?",
+    "Sí, el Bloody Mary se prepara muy bien en jarra. Mezcla todo menos el hielo unas horas antes y guárdalo en la nevera. Remueve, prueba la sazón y sirve sobre hielo nuevo."
+   ],
+   [
+    "¿Cómo se hace un Bloody Mary más picante?",
+    "El Bloody Mary se ajusta fácilmente. Añade más Tabasco, un poco de rábano picante o pimienta negra recién molida, y prueba. Ve poco a poco, porque el picante aumenta con cada sorbo."
+   ]
+  ],
+  "sources": [
+   "Lucius Beebe, New York Herald Tribune (diciembre de 1939)",
+   "Ernest Hemingway, carta a Bernard Peyton (1947)"
+  ]
  }
 }

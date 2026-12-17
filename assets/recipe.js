@@ -1,4 +1,4 @@
-/* Recipe pages: ml/oz and 1–12 glasses, formatted like the app (UserLibrary.swift).
+/* Recipe pages: ml/cl/oz (cl on French and Spanish pages) and 1–12 glasses, formatted like the app (UserLibrary.swift).
    The page is rendered for 1 glass in ml, so it reads fine without JavaScript. */
 (() => {
 const sep = ['fr', 'es'].includes(document.documentElement.lang) ? ',' : '.';
@@ -37,12 +37,12 @@ const list = document.querySelector('.ing-list');
 if (!list) return;
 let servings = 1;
 let unit = 'ml';
-try { if (localStorage.getItem('dv-unit') === 'oz') unit = 'oz'; } catch {}
+try { const u = localStorage.getItem('dv-unit'); if (document.querySelector(`[data-unit="${u}"]`)) unit = u; } catch {}
 
 function render() {
   list.querySelectorAll('[data-ml]').forEach(el => {
     const t = parseFloat(el.dataset.ml) * servings;
-    el.textContent = unit === 'ml' ? `${decimal(t)} ml` : `${fraction(t / 30)} oz`;
+    el.textContent = unit === 'oz' ? `${fraction(t / 30)} oz` : unit === 'cl' ? `${decimal(t / 10)} cl` : `${decimal(t)} ml`;
   });
   list.querySelectorAll('[data-count]').forEach(el => {
     const t = parseFloat(el.dataset.count) * servings;

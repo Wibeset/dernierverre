@@ -11,6 +11,10 @@ Writes, for each language (en, fr, es):
     assets/og/<lang>/<id>.jpg                      1200×630, link previews + Recipe schema
     assets/og/<lang>/<id>-1x1.jpg                  1200×1200, Recipe schema (Google wants several ratios)
     assets/og/<lang>/c-<key>.jpg, g-<key>.jpg      1200×630, collection and guide link previews
+    assets/og/recipe/<id>-1x1.jpg, -4x3.jpg, -16x9.jpg   the poster illustration (the drink itself) in the three ratios
+                                                   Google asks for in Recipe structured data; the same in every language
+
+    python3 tools/images.py recipe       # only those (add ids to limit, --force to redo)
 
 Run after a cocktail's name, tagline, colour or ingredients change. Commit the output.
 Icons and favicons come from tools/icon.py (see README).
@@ -27,6 +31,8 @@ KICK = {'en': ('Cocktail recipe', 'Now on iPhone', 'One more, perfectly mixed.',
         'fr': ('Recette de cocktail', 'Maintenant sur iPhone', 'Un dernier, parfaitement dosé.', 'Toutes les recettes.', 'recettes'),
         'es': ('Receta de cóctel', 'Ya en iPhone', 'Una más, en su punto justo.', 'Todas las recetas.', 'recetas')}
 TMP = Path(tempfile.mkdtemp(prefix='dv-img-'))
+sys.path.insert(0, str(ROOT / 'tools'))
+import posters  # the illustrated posters, as on the site and in the app
 GUIDE_WORD = {'en': 'Guide', 'fr': 'Guide', 'es': 'Guía'}
 def matches(r, m):  # same rules as build.py
     every, required = {i['id'] for i in r['ingredients']}, {i['id'] for i in r['ingredients'] if not i.get('optional')}
@@ -78,11 +84,44 @@ def jpg(png, dest):
     subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '82', str(png), '--out', str(dest)],
                    check=True, stdout=subprocess.DEVNULL)
 
+def poster_box(ratio):
+    """The poster canvas widened (or heightened) to this width/height ratio around the same drawing, as in export.py."""
+    if ratio <= posters.W / posters.H:
+        bh = posters.W / ratio
+        return 0, posters.H - bh, posters.W, bh
+    bw = posters.H * ratio
+    return posters.CX - bw / 2, 0, bw, posters.H
+
+def svg_shot(name, w, h, svg):
+    src, png = TMP / f'{name}.html', TMP / f'{name}.png'
+    src.write_text('<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;width:%dpx;height:%dpx;overflow:hidden}'
+                   'svg{display:block;width:100%%;height:100%%}</style></head><body>%s</body></html>' % (w, h, svg))
+    cmd = [CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', f'--window-size={w},{h}', f'--screenshot={png}', src.as_uri()]
+    for attempt in range(3):
+        if subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0 and png.exists():
+            return png
+    raise SystemExit(f'Chrome failed to render {name}')
+
+RATIOS = (('1x1', 1200, 1200), ('4x3', 1600, 1200), ('16x9', 1600, 900))
+def recipe_shots(ids, force):
+    out = ROOT / 'assets/og/recipe'
+    for i, r in enumerate(recipes):  # same index as build.py, so the posters match
+        if ids and r['id'] not in ids: continue
+        for tag, w, h in RATIOS:
+            dest = out / f'{r["id"]}-{tag}.jpg'
+            if dest.exists() and not force: continue
+            svg = posters.render(r, i, box=poster_box(w / h)).replace('<svg ', '<svg preserveAspectRatio="xMidYMid meet" ', 1)
+            jpg(svg_shot(f'r-{r["id"]}-{tag}', w, h, svg), dest)
+        print('✓ recipe', r['id'])
+
 FORCE = '--force' in sys.argv
 LANGS = ('en', 'fr', 'es')
 args = {a for a in sys.argv[1:] if a != '--force'}
 langs = [l for l in LANGS if l in args] or LANGS
 only = args - set(LANGS)
+if 'recipe' in only or not only:
+    recipe_shots(only - {'recipe'} - {'home', 'pages'}, FORCE)
+    if 'recipe' in only and not (only - {'recipe'} - {r['id'] for r in recipes}): langs = []
 for lang in langs:
     d, (kick, free, tagline, every, word) = DATA[lang], KICK[lang]
     out = ROOT / 'assets/og' / lang

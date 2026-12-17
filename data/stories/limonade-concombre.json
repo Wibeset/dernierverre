@@ -24,6 +24,28 @@
     "How do you make a cucumber ribbon?",
     "Run a vegetable peeler down the length of a cucumber to cut a long, thin strip. Curl it inside the glass before adding ice."
    ]
+  ],
+  "variations": [
+   [
+    "Cucumber-mint lemonade",
+    "Mint instead of basil. Cooler and more familiar, a little like a Mojito without rum."
+   ],
+   [
+    "Agua de pepino",
+    "The Mexican version: cucumber blended with water, lime juice and sugar, then strained. Still rather than fizzy, and greener in taste."
+   ],
+   [
+    "Cucumber-basil lemonade with tonic",
+    "Tonic water in place of the soda water. A dry, bitter finish that makes it taste more grown-up."
+   ]
+  ],
+  "tips": [
+   "Muddle the 3 cucumber slices firmly but press the basil only lightly. Crushed basil turns dark and bitter within minutes.",
+   "Double strain into the glass through a fine sieve so seeds and bits of leaf don’t float in the drink.",
+   "Use English or other thin-skinned cucumbers. Waxed field cucumbers should be peeled first, or the wax and bitter skin end up in the glass."
+  ],
+  "sources": [
+   "USDA FoodData Central, “Cucumber, with peel, raw”"
   ]
  },
  "fr": {
@@ -51,6 +73,28 @@
     "Comment faire un ruban de concombre?",
     "Passez un économe sur toute la longueur d’un concombre pour tailler une longue lanière fine. Enroulez-la dans le verre avant d’ajouter les glaçons."
    ]
+  ],
+  "variations": [
+   [
+    "Limonade concombre-menthe",
+    "De la menthe au lieu du basilic. Plus fraîche et plus familière, un peu comme un Mojito sans rhum."
+   ],
+   [
+    "Agua de pepino",
+    "La version mexicaine : concombre passé au mélangeur avec de l’eau, du jus de lime et du sucre, puis filtré. Non pétillante, et plus végétale."
+   ],
+   [
+    "Limonade concombre-basilic au tonic",
+    "Du tonic à la place de l’eau gazeuse. Une finale sèche et amère qui lui donne un air plus adulte."
+   ]
+  ],
+  "tips": [
+   "Pilez fermement les 3 tranches de concombre, mais pressez le basilic doucement. Le basilic écrasé noircit et devient amer en quelques minutes.",
+   "Filtrez deux fois, au tamis fin, pour que les pépins et les bouts de feuilles ne flottent pas dans le verre.",
+   "Prenez un concombre anglais ou un autre à peau fine. Les concombres de champ cirés doivent être pelés, sinon la cire et la peau amère se retrouvent dans le verre."
+  ],
+  "sources": [
+   "USDA FoodData Central, « Cucumber, with peel, raw »"
   ]
  },
  "es": {
@@ -78,6 +122,28 @@
     "¿Cómo se hace una cinta de pepino?",
     "Pasa un pelador a lo largo de un pepino para cortar una tira larga y fina. Enróllala dentro del vaso antes de añadir el hielo."
    ]
+  ],
+  "variations": [
+   [
+    "Limonada de pepino y hierbabuena",
+    "Hierbabuena en lugar de albahaca. Más fresca y más conocida, algo así como un Mojito sin ron."
+   ],
+   [
+    "Agua de pepino",
+    "La versión mexicana: pepino triturado con agua, zumo de lima y azúcar, y luego colado. Sin gas y con un sabor más verde."
+   ],
+   [
+    "Limonada de pepino y albahaca con tónica",
+    "Tónica en lugar de agua con gas. Un final seco y amargo que la hace más adulta."
+   ]
+  ],
+  "tips": [
+   "Machaca con firmeza las 3 rodajas de pepino, pero presiona la albahaca solo un poco. La albahaca aplastada se oscurece y amarga en pocos minutos.",
+   "Cuela dos veces, con un colador fino, para que las pepitas y los trozos de hoja no floten en la bebida.",
+   "Usa pepino holandés u otro de piel fina. Los pepinos encerados conviene pelarlos, o la cera y la piel amarga acaban en el vaso."
+  ],
+  "sources": [
+   "USDA FoodData Central, «Cucumber, with peel, raw»"
   ]
  }
 }

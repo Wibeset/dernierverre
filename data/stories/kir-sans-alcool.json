@@ -24,6 +24,28 @@
     "Is there alcohol in non-alcoholic sparkling wine?",
     "Non-alcoholic sparkling wine can contain a trace of alcohol, usually up to 0.5%, while some brands are labelled 0.0%. Check the label if you need no alcohol at all."
    ]
+  ],
+  "variations": [
+   [
+    "Still virgin kir",
+    "The original Kir is blanc-cassis, made with still white wine, not bubbles. Use a dry alcohol-free white wine for a flat, more winey version."
+   ],
+   [
+    "Raspberry or blackberry kir",
+    "Kirs are also made with raspberry or blackberry liqueur; the same works with syrups. Raspberry is brighter, blackberry darker."
+   ],
+   [
+    "Blackcurrant and soda",
+    "Syrup topped with soda water instead of wine. Lighter and simpler, close to the sirop à l’eau French children grow up on."
+   ]
+  ],
+  "tips": [
+   "Pour the 15 ml of syrup first, then the cold sparkling wine slowly on top. The bubbles mix it, no spoon needed.",
+   "Buy a real blackcurrant (cassis) syrup, with blackcurrant listed first, not a mixed berry one.",
+   "Syrup is sweeter than crème de cassis, so use less of it than you would of the liqueur: 15 ml for 120 ml of wine is plenty."
+  ],
+  "sources": [
+   "Difford’s Guide, “Kir”"
   ]
  },
  "fr": {
@@ -51,6 +73,28 @@
     "Y a-t-il de l’alcool dans le mousseux sans alcool?",
     "Le mousseux sans alcool peut contenir une trace d’alcool, généralement jusqu’à 0,5 %, alors que certaines marques affichent 0,0 %. Vérifiez l’étiquette si vous ne voulez aucun alcool."
    ]
+  ],
+  "variations": [
+   [
+    "Kir sans alcool non pétillant",
+    "Le Kir d’origine est un blanc-cassis, fait avec un vin blanc tranquille, pas avec des bulles. Prenez un vin blanc sans alcool sec pour une version plate et plus vineuse."
+   ],
+   [
+    "Kir framboise ou mûre",
+    "On fait aussi des kirs à la crème de framboise ou de mûre; ça marche de la même façon avec des sirops. La framboise est plus vive, la mûre plus sombre."
+   ],
+   [
+    "Cassis et eau gazeuse",
+    "Le sirop allongé d’eau gazeuse au lieu du vin. Plus léger et plus simple, proche du sirop à l’eau des enfants français."
+   ]
+  ],
+  "tips": [
+   "Versez d’abord les 15 ml de sirop, puis le mousseux bien froid, lentement, par-dessus. Les bulles font le mélange, pas besoin de cuillère.",
+   "Prenez un vrai sirop de cassis, avec le cassis en premier dans la liste des ingrédients, et non un sirop de petits fruits mélangés.",
+   "Le sirop est plus sucré que la crème de cassis : mettez-en moins que vous ne mettriez de liqueur. 15 ml pour 120 ml de mousseux suffisent."
+  ],
+  "sources": [
+   "Difford’s Guide, « Kir »"
   ]
  },
  "es": {
@@ -78,6 +122,28 @@
     "¿El espumoso sin alcohol lleva alcohol?",
     "El espumoso sin alcohol puede contener una traza, normalmente hasta un 0,5 %, mientras que algunas marcas indican 0,0 %. Revisa la etiqueta si no quieres nada de alcohol."
    ]
+  ],
+  "variations": [
+   [
+    "Kir sin alcohol sin burbujas",
+    "El Kir original es un blanc-cassis, con vino blanco tranquilo, no espumoso. Usa un vino blanco sin alcohol seco para una versión sin gas y más vinosa."
+   ],
+   [
+    "Kir de frambuesa o de mora",
+    "El Kir también se hace con licor de frambuesa o de mora, y con siropes funciona igual. La frambuesa es más viva y la mora más oscura."
+   ],
+   [
+    "Grosella negra y soda",
+    "El sirope completado con agua con gas en lugar de vino. Más ligero y sencillo, como el sirope con agua de los niños franceses."
+   ]
+  ],
+  "tips": [
+   "Echa primero los 15 ml de sirope y luego el espumoso bien frío, despacio, por encima. Las burbujas lo mezclan, sin cuchara.",
+   "Compra un sirope de grosella negra (cassis) de verdad, con la grosella como primer ingrediente, y no uno de frutos rojos mezclados.",
+   "El sirope es más dulce que la crème de cassis, así que usa menos que de licor: 15 ml por 120 ml de espumoso son suficientes."
+  ],
+  "sources": [
+   "Difford’s Guide, «Kir»"
   ]
  }
 }

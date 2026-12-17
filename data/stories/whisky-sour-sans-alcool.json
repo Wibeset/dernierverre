@@ -28,6 +28,28 @@
     "Can you make a virgin Whisky Sour without egg white?",
     "Yes, the egg white in a virgin Whisky Sour is optional. Aquafaba, the liquid from a can of chickpeas, is a common vegan substitute that also foams."
    ]
+  ],
+  "variations": [
+   [
+    "Smoky lapsang sour",
+    "Lapsang souchong instead of black tea. Smoky, a little like a sour made with peated Scotch."
+   ],
+   [
+    "New York Sour, alcohol-free",
+    "Float 15 ml of alcohol-free red wine on top by pouring it over the back of a spoon. A red layer, with dry fruit on the first sip."
+   ],
+   [
+    "Without egg white",
+    "Shake it without the egg white or with 20 ml of aquafaba. Lighter and sharper, or just as foamy and vegan."
+   ]
+  ],
+  "tips": [
+   "Brew the tea strong: two bags in 120 ml of water just off the boil for 5 minutes. Let it cool completely; warm tea melts the ice and flattens the foam.",
+   "Dry shake for 10 seconds without ice to whip the egg white, then shake again with ice for another 10 before straining over fresh ice.",
+   "Use pure maple syrup, not table syrup. An amber, rich-tasting grade gives the caramel note that stands in for the barrel."
+  ],
+  "sources": [
+   "Jerry Thomas, How to Mix Drinks, or The Bon-Vivant’s Companion (1862)"
   ]
  },
  "fr": {
@@ -59,6 +81,28 @@
     "Peut-on faire un Whisky Sour sans alcool sans blanc d’œuf?",
     "Oui, le blanc d’œuf est facultatif dans le Whisky Sour sans alcool. L’aquafaba, le liquide d’une conserve de pois chiches, est un substitut végane courant qui mousse aussi."
    ]
+  ],
+  "variations": [
+   [
+    "Sour fumé au lapsang",
+    "Du lapsang souchong au lieu du thé noir. Fumé, un peu comme un sour fait avec un scotch tourbé."
+   ],
+   [
+    "New York Sour sans alcool",
+    "Faites flotter 15 ml de vin rouge sans alcool en le versant sur le dos d’une cuillère. Une couche rouge, avec un fruit sec dès la première gorgée."
+   ],
+   [
+    "Sans blanc d’œuf",
+    "Secouez-le sans blanc d’œuf ou avec 20 ml d’aquafaba. Plus léger et plus vif, ou tout aussi mousseux et végane."
+   ]
+  ],
+  "tips": [
+   "Infusez le thé fort : deux sachets dans 120 ml d’eau juste sous l’ébullition, 5 minutes. Laissez-le refroidir complètement; un thé tiède fait fondre la glace et affaisse la mousse.",
+   "Faites un dry shake de 10 secondes sans glace pour monter le blanc d’œuf, puis secouez encore 10 secondes avec de la glace avant de filtrer sur de la glace neuve.",
+   "Prenez du sirop d’érable pur, pas du sirop de table. Un sirop ambré, au goût riche, donne la note de caramel qui remplace celle du fût."
+  ],
+  "sources": [
+   "Jerry Thomas, How to Mix Drinks, or The Bon-Vivant’s Companion (1862)"
   ]
  },
  "es": {
@@ -90,6 +134,28 @@
     "¿Se puede hacer un Whisky Sour sin alcohol sin clara de huevo?",
     "Sí, la clara de huevo es opcional en el Whisky Sour sin alcohol. El aquafaba, el líquido de los garbanzos en conserva, es un sustituto vegano habitual que también hace espuma."
    ]
+  ],
+  "variations": [
+   [
+    "Sour ahumado de lapsang",
+    "Lapsang souchong en lugar de té negro. Ahumado, algo así como un sour con whisky escocés de turba."
+   ],
+   [
+    "New York Sour sin alcohol",
+    "Haz flotar 15 ml de vino tinto sin alcohol vertiéndolo sobre el dorso de una cuchara. Una capa roja, con fruta seca en el primer sorbo."
+   ],
+   [
+    "Sin clara de huevo",
+    "Agítalo sin clara o con 20 ml de aquafaba. Más ligero y más vivo, o igual de espumoso y vegano."
+   ]
+  ],
+  "tips": [
+   "Prepara un té fuerte: dos bolsitas en 120 ml de agua recién hervida, 5 minutos. Deja que se enfríe del todo; el té tibio derrite el hielo y baja la espuma.",
+   "Haz un dry shake de 10 segundos sin hielo para montar la clara y luego agita otros 10 con hielo antes de colar sobre hielo nuevo.",
+   "Usa sirope de arce puro, no sirope de mesa. Uno ámbar, de sabor intenso, da la nota de caramelo que sustituye a la de la barrica."
+  ],
+  "sources": [
+   "Jerry Thomas, How to Mix Drinks, or The Bon-Vivant’s Companion (1862)"
   ]
  }
 }

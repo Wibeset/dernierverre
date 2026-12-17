@@ -41,7 +41,9 @@ def mix(a, b, t):
 S = f'stroke="{INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"'
 
 # ---------- background: flat colour, sunburst, halftone, deco frame ----------
-def background(bg, ray, dot, idx):
+def background(bg, ray, dot, idx, box=None):
+    """box (x, y, w, h): the canvas, when it is not the usual 300×400 (tools/export.py: other paper ratios)."""
+    bx, by, bw, bh = box or (0, 0, W, H)
     rays = []
     n = 22
     ox, oy = CX, 300
@@ -52,20 +54,23 @@ def background(bg, ray, dot, idx):
         r = 520
         rays.append(f'M{ox} {oy}L{ox + r * math.cos(a1):.1f} {oy + r * math.sin(a1):.1f}L{ox + r * math.cos(a2):.1f} {oy + r * math.sin(a2):.1f}Z')
     pid = f'ht{idx}'
-    clip = (f'<clipPath id="c{idx}"><rect width="{W}" height="{H}"/></clipPath></defs>' if BARE
-            else f'<clipPath id="c{idx}"><rect x="14" y="14" width="{W - 28}" height="{H - 28}"/></clipPath></defs>')
+    at = lambda x, y: (f' x="{x:g}"' if x else '') + (f' y="{y:g}"' if y else '')
+    clip = (f'<clipPath id="c{idx}"><rect{at(bx, by)} width="{bw:g}" height="{bh:g}"/></clipPath></defs>' if BARE
+            else f'<clipPath id="c{idx}"><rect x="{bx + 14:g}" y="{by + 14:g}" width="{bw - 28:g}" height="{bh - 28:g}"/></clipPath></defs>')
     return (f'<defs><pattern id="{pid}" width="9" height="9" patternUnits="userSpaceOnUse">'
             f'<circle cx="4.5" cy="4.5" r="1.6" fill="{dot}"/></pattern>'
             f'{clip}'
-            f'<rect width="{W}" height="{H}" fill="{bg}"/>'
+            f'<rect{at(bx, by)} width="{bw:g}" height="{bh:g}" fill="{bg}"/>'
             f'<g clip-path="url(#c{idx})"><path d="{"".join(rays)}" fill="{ray}"/>'
-            f'<rect x="0" y="300" width="{W}" height="{H - 300}" fill="url(#{pid})"/>'
+            f'<rect x="{bx:g}" y="300" width="{bw:g}" height="{by + bh - 300:g}" fill="url(#{pid})"/>'
             f'<circle cx="{CX}" cy="300" r="118" fill="{bg}" opacity=".55"/></g>')
 
-def frame(line):
-    return (f'<rect x="10" y="10" width="{W - 20}" height="{H - 20}" fill="none" stroke="{line}" stroke-width="2.5"/>'
-            f'<rect x="17" y="17" width="{W - 34}" height="{H - 34}" fill="none" stroke="{line}" stroke-width="1"/>'
-            f'<path d="M10 40L40 10M{W - 10} 40L{W - 40} 10M10 {H - 40}L40 {H - 10}M{W - 10} {H - 40}L{W - 40} {H - 10}" stroke="{line}" stroke-width="1.5"/>')
+def frame(line, box=None):
+    x, y, w, h = box or (0, 0, W, H)
+    X, Y = x + w, y + h
+    return (f'<rect x="{x + 10:g}" y="{y + 10:g}" width="{w - 20:g}" height="{h - 20:g}" fill="none" stroke="{line}" stroke-width="2.5"/>'
+            f'<rect x="{x + 17:g}" y="{y + 17:g}" width="{w - 34:g}" height="{h - 34:g}" fill="none" stroke="{line}" stroke-width="1"/>'
+            f'<path d="M{x + 10:g} {y + 40:g}L{x + 40:g} {y + 10:g}M{X - 10:g} {y + 40:g}L{X - 40:g} {y + 10:g}M{x + 10:g} {Y - 40:g}L{x + 40:g} {Y - 10:g}M{X - 10:g} {Y - 40:g}L{X - 40:g} {Y - 10:g}" stroke="{line}" stroke-width="1.5"/>')
 
 def shadow(w=70):
     return f'<ellipse cx="{CX}" cy="352" rx="{w}" ry="9" fill="{INK}" opacity=".28"/>'
@@ -160,7 +165,22 @@ def tiki(c, d):
              f'<path d="{body}" fill="none" {S}/><path d="M120 150Q124 178 132 196M120 240Q116 270 126 296" stroke="#FFFFFF" stroke-width="5" opacity=".5" fill="none" stroke-linecap="round"/>')
     return '', front, (108, 192, 118), 140
 
-GLASSES = {'rocks': rocks, 'highball': highball, 'coupe': coupe, 'martini': martini, 'flute': flute, 'vin': wine, 'cuivre': mug, 'tiki': tiki}
+def tasse(c, d):
+    # glass mug for hot drinks (Irish coffee, toddy, mulled wine): handle on the right, steam when hot
+    body = 'M100 196L106 340Q106 350 116 350L184 350Q194 350 194 340L200 196Z'
+    liq = 'M101.6 216L106 340Q106 350 116 350L184 350Q194 350 194 340L198.4 216Z'
+    handle = 'M197 226Q238 226 238 266Q238 306 192 308'
+    foam = f'<path d="M101.6 216L198.4 216L197.6 238L102.4 238Z" fill="#FBF7EE" {S}/>' if d.get('foam') else ''
+    steam = ''.join(f'<path d="M{x} 184c-10 -12 10 -22 0 -34s10 -22 0 -34" fill="none" stroke="{d["steam"]}" stroke-width="4" opacity=".5" stroke-linecap="round"/>'
+                    for x in (128, 150, 172)) if d.get('hot') else ''
+    back = f'<path d="{body}" fill="{GLASS}" opacity=".35"/>'
+    front = (f'<path d="{handle}" fill="none" stroke="{INK}" stroke-width="15" stroke-linecap="round"/>'
+             f'<path d="{handle}" fill="none" stroke="{GLASS}" stroke-width="8" stroke-linecap="round" opacity=".85"/>'
+             f'<path d="{liq}" fill="{c}"/>{foam}<path d="{body}" fill="none" {S}/>'
+             f'<path d="M114 210L119 334" stroke="#FFFFFF" stroke-width="5" opacity=".45" stroke-linecap="round"/>{steam}')
+    return back, front, (100, 200, 196), 216
+
+GLASSES = {'rocks': rocks, 'highball': highball, 'coupe': coupe, 'martini': martini, 'flute': flute, 'vin': wine, 'cuivre': mug, 'tiki': tiki, 'tasse': tasse}
 
 # ---------- garnishes ----------
 ORANGE, LEMON, LIME, GRAPEF = '#E8892B', '#F2D34A', '#8CC63F', '#F28C7A'
@@ -220,6 +240,20 @@ def passion(x, y):
 def ginger(x, y):
     return f'<rect x="{x - 10}" y="{y - 10}" width="20" height="20" rx="3" transform="rotate(14 {x} {y})" fill="#E6C27A" {S}/><path d="M{x - 6} {y - 2}L{x + 6} {y + 2}" stroke="#B08940" stroke-width="2"/>'
 
+def cinnamon(x, y):
+    # a cinnamon stick standing in the drink, leaning left
+    return (f'<path d="M{x} {y + 40}L{x - 34} {y - 58}" stroke="{INK}" stroke-width="15" stroke-linecap="round"/>'
+            f'<path d="M{x} {y + 40}L{x - 34} {y - 58}" stroke="#9A5A2C" stroke-width="9" stroke-linecap="round"/>'
+            f'<path d="M{x - 3} {y + 28}L{x - 31} {y - 52}" stroke="#C98A55" stroke-width="2.5" stroke-linecap="round"/>')
+
+def jalapeno(x, y):
+    seeds = ''.join(f'<circle cx="{x + dx}" cy="{y + dy}" r="1.8" fill="#F4E9B8"/>' for dx, dy in ((-4, -2), (3, -4), (0, 4), (5, 2)))
+    return f'<circle cx="{x}" cy="{y}" r="15" fill="#3F8A2E" {S}/><circle cx="{x}" cy="{y}" r="9.5" fill="#B9DB7A"/>{seeds}'
+
+def nutmeg(x1, x2, y):
+    return ''.join(f'<circle cx="{x1 + (x2 - x1) * t:.1f}" cy="{y + dy}" r="1.6" fill="#7A4A26"/>'
+                   for t, dy in ((.2, 2), (.32, -1), (.41, 3), (.5, 0), (.58, 2), (.66, -2), (.74, 1), (.45, 5), (.6, 5)))
+
 def cucumber_ribbon(x1, x2, top, bottom):
     pts = ' '.join(f'{x1 + 6 if k % 2 else x2 - 6} {top + k * (bottom - top) / 6:.0f}' for k in range(7))
     return (f'<polyline points="{pts}" fill="none" stroke="{INK}" stroke-width="10" stroke-linejoin="round" opacity=".9"/>'
@@ -246,6 +280,12 @@ def garnish(r, rim, liq_top):
         out.append(pick(rx - 10, y - 14, raspberries(rx + 8, y - 34)))
     if 'olive' in g:
         out.append(pick(rx - 12, y - 10, olive(rx + 10, y - 30)))
+    if 'muscade' in g:
+        out.append(nutmeg(x1 + 8, x2 - 8, liq_top + 8))
+    if 'cannelle' in g:
+        out.append(cinnamon(x1 + 46, y + 6))
+    if 'jalapeño' in g:
+        out.append(jalapeno(x1 + 28, y - 6))
     if 'gingembre' in g:
         out.append(pick(rx - 12, y - 10, ginger(rx + 10, y - 30)))
     if 'cerise' in g and 'tranche' not in g and 'zeste' not in g:
@@ -258,6 +298,10 @@ def garnish(r, rim, liq_top):
         out.append(wheel(rx, y, 22, LIME))
     elif 'quartier de lime' in g:
         out.append(wedge(rx - 4, y - 2, 22, LIME))
+    elif 'roue de citron' in g or 'tranche de citron' in g:
+        out.append(wheel(rx, y, 22, LEMON))
+    elif 'quartier de citron' in g:
+        out.append(wedge(rx - 4, y - 2, 22, LEMON))
     if 'zeste' in g:
         col = LEMON if 'citron' in g else ORANGE
         out.append(zest(x2 - 40, y - 12, col, long='long' in g))
@@ -276,19 +320,24 @@ def ground(r, i):
     return CREAM, mix(CREAM, c, .18), mix(CREAM, c, .32), INK
 
 
-def render(r, i, bare=False):
+def render(r, i, bare=False, box=None):
+    """The poster as SVG. box (x, y, w, h) widens or heightens the canvas around the same drawing."""
     global BARE
     BARE = bare
     c = r['color']
     bg, ray, dot, line = ground(r, i)
     ings = {x['id'] for x in r['ingredients']}
-    d = {'foam': 'blancOeuf' in ings or r['id'].startswith(('espresso', 'pina', 'virgin-colada')),
+    d = {'foam': bool(ings & {'blancOeuf', 'oeuf', 'creme35'}) or r['id'].startswith(('espresso', 'pina', 'virgin-colada')),
+         'hot': r['method'] == 'casserole' or bool(ings & {'eauChaude', 'cafe'}),
+         'steam': '#FFFFFF' if bg != CREAM else INK,
          'bubbles': bool(ings & {'soda', 'tonic', 'gingerBeer', 'ginger', 'prosecco', 'champagne', 'mousseuxSansAlcool', 'pamplemousseSoda'}) or r['glass'] == 'highball' and r['method'] == 'construit',
          'bigcube': r['glass'] == 'rocks' and r['method'] == 'verreMelange'}
     back, front, rim, liq_top = GLASSES[r['glass']](c, d)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
-            + background(bg, ray, dot, i) + shadow(72 if r['glass'] != 'flute' else 54) + back + front
-            + garnish(r, rim, liq_top) + ('' if bare else frame(line)) + '</svg>')
+    vb = ' '.join(f'{v:g}' for v in box) if box else f'0 0 {W} {H}'
+    size = f'width="{box[2]:g}" height="{box[3]:g}"' if box else f'width="{W}" height="{H}"'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" {size}>'
+            + background(bg, ray, dot, i, box) + shadow(72 if r['glass'] != 'flute' else 54) + back + front
+            + garnish(r, rim, liq_top) + ('' if bare else frame(line, box)) + '</svg>')
 
 
 def write_svgs(out, bare=False):
@@ -311,7 +360,7 @@ def write_ios(app):
         if root.exists():
             for p in sorted(root.rglob('*'), reverse=True):
                 p.unlink() if p.is_file() else p.rmdir()
-        root.mkdir()
+        root.mkdir(exist_ok=True)
         (root / 'Contents.json').write_text(json.dumps({**info, 'properties': {'provides-namespace': True}}, indent=2) + '\n')
         for i, r in enumerate(R):
             s = root / f'{r["id"]}.imageset'

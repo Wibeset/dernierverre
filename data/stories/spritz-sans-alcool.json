@@ -24,6 +24,29 @@
     "Is there alcohol in alcohol-free sparkling wine?",
     "Alcohol-free sparkling wine can contain a trace of alcohol. Dealcoholized wines are usually labelled up to 0.5% and some are 0.0%. Check the label if you need to avoid alcohol completely."
    ]
+  ],
+  "variations": [
+   [
+    "Crodino spritz",
+    "Crodino, the golden Italian non-alcoholic bitter, in place of the bitter aperitif. Softer, more herbal and less orange."
+   ],
+   [
+    "Sanbittèr spritz",
+    "The red Sanbittèr instead. Deeper red and more bitter, closer to a Campari spritz than an Aperol one."
+   ],
+   [
+    "Virgin spritz with tonic",
+    "Tonic water in place of the soda water. Extra bitterness that makes up for the missing alcohol."
+   ]
+  ],
+  "tips": [
+   "Build it in a large wine glass full of ice: 90 ml of sparkling wine first, then the 60 ml of bitter aperitif, then 30 ml of soda. The heavier aperitif sinks and mixes on its way down.",
+   "Non-alcoholic bitters vary a lot in sweetness. Taste yours; if it is sweet, use 45 ml and add a squeeze of orange.",
+   "Use large, hard ice cubes and keep every bottle in the fridge. Without alcohol, a watery spritz tastes of almost nothing."
+  ],
+  "sources": [
+   "AGI, “Crodino compie 58 anni, la storia” (2023)",
+   "Beverfood, “Studio Sanbittèr: l’aperitivo all’italiana conquista il Bel Paese”"
   ]
  },
  "fr": {
@@ -51,6 +74,29 @@
     "Y a-t-il de l’alcool dans le mousseux sans alcool?",
     "Le mousseux sans alcool peut contenir des traces d’alcool. Les vins désalcoolisés affichent généralement jusqu’à 0,5 %, et certains 0,0 %. Vérifiez l’étiquette si vous devez éviter tout alcool."
    ]
+  ],
+  "variations": [
+   [
+    "Spritz au Crodino",
+    "Du Crodino, l’amer italien sans alcool de couleur dorée, au lieu de l’apéritif amer. Plus doux, plus herbacé, moins orangé."
+   ],
+   [
+    "Spritz au Sanbittèr",
+    "Le Sanbittèr rouge à la place. Plus rouge et plus amer, plus proche d’un spritz au Campari que d’un spritz à l’Aperol."
+   ],
+   [
+    "Spritz sans alcool au tonic",
+    "Du tonic à la place de l’eau gazeuse. Un surplus d’amertume qui compense l’absence d’alcool."
+   ]
+  ],
+  "tips": [
+   "Montez-le dans un grand verre à vin rempli de glace : 90 ml de mousseux d’abord, puis les 60 ml d’amer, puis 30 ml d’eau gazeuse. L’apéritif, plus lourd, descend et se mélange en chemin.",
+   "Les amers sans alcool varient beaucoup en sucre. Goûtez le vôtre; s’il est sucré, mettez-en 45 ml et pressez un peu d’orange.",
+   "Prenez de gros glaçons bien durs et gardez toutes les bouteilles au frigo. Sans alcool, un spritz dilué n’a presque plus de goût."
+  ],
+  "sources": [
+   "AGI, « Crodino compie 58 anni, la storia » (2023)",
+   "Beverfood, « Studio Sanbittèr: l’aperitivo all’italiana conquista il Bel Paese »"
   ]
  },
  "es": {
@@ -78,6 +124,29 @@
     "¿El espumoso sin alcohol lleva algo de alcohol?",
     "El espumoso sin alcohol puede llevar trazas de alcohol. Los vinos desalcoholizados suelen indicar hasta un 0,5 % y algunos un 0,0 %. Revisa la etiqueta si necesitas evitarlo por completo."
    ]
+  ],
+  "variations": [
+   [
+    "Spritz con Crodino",
+    "Crodino, el bitter italiano sin alcohol de color dorado, en lugar del aperitivo amargo. Más suave, más herbal y menos anaranjado."
+   ],
+   [
+    "Spritz con Sanbittèr",
+    "El Sanbittèr rojo en su lugar. Más rojo y más amargo, más cerca de un spritz de Campari que de uno de Aperol."
+   ],
+   [
+    "Spritz sin alcohol con tónica",
+    "Tónica en lugar de soda. Un extra de amargor que compensa la falta de alcohol."
+   ]
+  ],
+  "tips": [
+   "Móntalo en una copa de vino grande llena de hielo: primero 90 ml de espumoso, luego los 60 ml de aperitivo amargo y después 30 ml de soda. El aperitivo, más pesado, baja y se mezcla por el camino.",
+   "Los aperitivos amargos sin alcohol varían mucho de dulzor. Prueba el tuyo; si es dulce, usa 45 ml y exprime un poco de naranja.",
+   "Usa cubitos grandes y duros y guarda todas las botellas en la nevera. Sin alcohol, un spritz aguado casi no sabe a nada."
+  ],
+  "sources": [
+   "AGI, «Crodino compie 58 anni, la storia» (2023)",
+   "Beverfood, «Studio Sanbittèr: l’aperitivo all’italiana conquista il Bel Paese»"
   ]
  }
 }

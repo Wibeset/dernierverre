@@ -28,6 +28,28 @@
     "Is there alcohol in alcohol-free sparkling wine?",
     "Alcohol-free sparkling wine can contain a trace of alcohol. Dealcoholized wines are usually labelled up to 0.5% and some are 0.0%. Check the label if you need to avoid alcohol completely."
    ]
+  ],
+  "variations": [
+   [
+    "Peach and soda",
+    "The purée topped with soda water and a squeeze of lemon instead of alcohol-free wine. Lighter and less sweet, closer to a peach spritzer."
+   ],
+   [
+    "Virgin Rossini",
+    "Strawberry purée in place of peach, as in Harry’s Bar’s Rossini. Redder and a little tarter."
+   ],
+   [
+    "With sparkling white grape juice",
+    "Sweeter and fruitier, popular with kids. Add a few drops of lemon so it doesn’t taste like plain juice."
+   ]
+  ],
+  "tips": [
+   "Taste the alcohol-free sparkling wine before mixing and pick a brut. A sweet one plus ripe peach tastes like canned nectar.",
+   "Out of season, frozen white peach slices, thawed and blended, make a better purée than canned peaches in syrup.",
+   "Strain the purée through a fine sieve and keep it to a third of the flute, 50 ml for 100 ml of wine. Pour the wine slowly; alcohol-free sparkling wines foam up fast."
+  ],
+  "sources": [
+   "Arrigo Cipriani, Harry’s Bar: The Life and Times of the Legendary Venice Landmark (1996)"
   ]
  },
  "fr": {
@@ -59,6 +81,28 @@
     "Y a-t-il de l’alcool dans le mousseux sans alcool?",
     "Le mousseux sans alcool peut contenir des traces d’alcool. Les vins désalcoolisés affichent généralement jusqu’à 0,5 %, et certains 0,0 %. Vérifiez l’étiquette si vous devez éviter tout alcool."
    ]
+  ],
+  "variations": [
+   [
+    "Pêche et eau gazeuse",
+    "La purée allongée d’eau gazeuse et d’un trait de citron au lieu du mousseux sans alcool. Plus léger et moins sucré, presque un spritz à la pêche."
+   ],
+   [
+    "Rossini sans alcool",
+    "De la purée de fraises au lieu de la pêche, comme dans le Rossini du Harry’s Bar. Plus rouge et un peu plus acidulé."
+   ],
+   [
+    "Au jus de raisin blanc pétillant",
+    "Plus sucré et plus fruité, apprécié des enfants. Ajoutez quelques gouttes de citron pour qu’il ne goûte pas simplement le jus."
+   ]
+  ],
+  "tips": [
+   "Goûtez le mousseux sans alcool avant de mélanger et choisissez un brut. Un mousseux sucré avec une pêche bien mûre donne un goût de nectar en conserve.",
+   "Hors saison, des tranches de pêche blanche surgelées, décongelées puis réduites en purée, font mieux que des pêches en conserve au sirop.",
+   "Passez la purée au tamis fin et limitez-la au tiers de la flûte, soit 50 ml pour 100 ml de mousseux. Versez lentement : les mousseux sans alcool moussent vite."
+  ],
+  "sources": [
+   "Arrigo Cipriani, Harry’s Bar: The Life and Times of the Legendary Venice Landmark (1996)"
   ]
  },
  "es": {
@@ -90,6 +134,28 @@
     "¿El espumoso sin alcohol lleva algo de alcohol?",
     "El espumoso sin alcohol puede llevar trazas de alcohol. Los vinos desalcoholizados suelen indicar hasta un 0,5 % y algunos un 0,0 %. Revisa la etiqueta si necesitas evitarlo por completo."
    ]
+  ],
+  "variations": [
+   [
+    "Melocotón y soda",
+    "El puré completado con agua con gas y un chorrito de limón en lugar de espumoso sin alcohol. Más ligero y menos dulce, casi un spritz de melocotón."
+   ],
+   [
+    "Rossini sin alcohol",
+    "Puré de fresa en lugar de melocotón, como en el Rossini del Harry’s Bar. Más rojo y algo más ácido."
+   ],
+   [
+    "Con mosto blanco con gas",
+    "Más dulce y frutal, gusta mucho a los niños. Añade unas gotas de limón para que no sepa a simple zumo."
+   ]
+  ],
+  "tips": [
+   "Prueba el espumoso sin alcohol antes de mezclar y elige un brut. Uno dulce con melocotón bien maduro sabe a néctar de lata.",
+   "Fuera de temporada, unas rodajas de melocotón blanco congelado, descongeladas y trituradas, dan mejor puré que el melocotón en almíbar.",
+   "Pasa el puré por un colador fino y no pases de un tercio de la copa: 50 ml por 100 ml de espumoso. Vierte despacio, que los espumosos sin alcohol hacen mucha espuma."
+  ],
+  "sources": [
+   "Arrigo Cipriani, Harry’s Bar: The Life and Times of the Legendary Venice Landmark (1996)"
   ]
  }
 }

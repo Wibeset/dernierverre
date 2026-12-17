@@ -12,10 +12,44 @@
    "A splash of vanilla syrup echoes the vanilla notes found in many coffee liqueurs."
   ],
   "faq": [
-   ["Does a Virgin Espresso Martini foam without alcohol?", "A Virgin Espresso Martini foams just as well as the original. The foam comes from fresh espresso shaken hard with plenty of ice, not from the vodka."],
-   ["Does a Virgin Espresso Martini have caffeine?", "A Virgin Espresso Martini is made with a double espresso, so it has about twice the caffeine of a single shot. Use decaf if you are serving it late."],
-   ["Does a Virgin Espresso Martini taste like the original?", "A Virgin Espresso Martini tastes more like coffee than the original, with less warmth. The vanilla syrup helps replace the round sweetness of the coffee liqueur."],
-   ["Can I use decaf in a Virgin Espresso Martini?", "Yes, a Virgin Espresso Martini works well with decaf. Choose a freshly brewed decaf espresso so you still get a good foam."]
+   [
+    "Does a Virgin Espresso Martini foam without alcohol?",
+    "A Virgin Espresso Martini foams just as well as the original. The foam comes from fresh espresso shaken hard with plenty of ice, not from the vodka."
+   ],
+   [
+    "Does a Virgin Espresso Martini have caffeine?",
+    "A Virgin Espresso Martini is made with a double espresso, so it has about twice the caffeine of a single shot. Use decaf if you are serving it late."
+   ],
+   [
+    "Does a Virgin Espresso Martini taste like the original?",
+    "A Virgin Espresso Martini tastes more like coffee than the original, with less warmth. The vanilla syrup helps replace the round sweetness of the coffee liqueur."
+   ],
+   [
+    "Can I use decaf in a Virgin Espresso Martini?",
+    "Yes, a Virgin Espresso Martini works well with decaf. Choose a freshly brewed decaf espresso so you still get a good foam."
+   ]
+  ],
+  "variations": [
+   [
+    "Shakerato",
+    "Italy’s shaken iced espresso: espresso, sugar and ice, shaken hard and strained. The same idea without the vanilla, a little more bitter."
+   ],
+   [
+    "Espresso tonic",
+    "A shot of espresso poured over tonic water and ice. Long, bitter and fizzy rather than creamy."
+   ],
+   [
+    "Mocha version",
+    "Swap the vanilla syrup for 10 ml of chocolate syrup. Rounder and more dessert-like, with the same foam."
+   ]
+  ],
+  "tips": [
+   "Pull the espresso just before you shake, while it is hot and full of crema. Coffee made an hour earlier gives almost no foam.",
+   "Shake very hard for 15 seconds with a full tin of ice, then double strain into a chilled coupe. The hot coffee needs that much ice to end up cold.",
+   "No machine: a moka pot works, and so does a good instant espresso dissolved in 60 ml of hot water, which foams surprisingly well."
+  ],
+  "sources": [
+   "Difford’s Guide, “Espresso Martini”"
   ]
  },
  "fr": {
@@ -31,10 +65,44 @@
    "Le trait de sirop de vanille rappelle les notes vanillées de bien des liqueurs de café."
   ],
   "faq": [
-   ["L’Espresso Martini sans alcool mousse-t-il sans alcool?", "L’Espresso Martini sans alcool mousse aussi bien que l’original. La mousse vient de l’espresso frais secoué fort avec beaucoup de glace, et non de la vodka."],
-   ["L’Espresso Martini sans alcool contient-il de la caféine?", "L’Espresso Martini sans alcool se fait avec un double espresso, donc environ deux fois la caféine d’un espresso simple. Prenez du décaféiné si vous le servez tard."],
-   ["L’Espresso Martini sans alcool goûte-t-il comme l’original?", "L’Espresso Martini sans alcool goûte davantage le café que l’original, avec moins de chaleur. Le sirop de vanille aide à remplacer la douceur ronde de la liqueur de café."],
-   ["Peut-on faire un Espresso Martini sans alcool avec du décaféiné?", "Oui, l’Espresso Martini sans alcool se fait très bien avec du décaféiné. Choisissez un espresso décaféiné fraîchement préparé pour garder une belle mousse."]
+   [
+    "L’Espresso Martini sans alcool mousse-t-il sans alcool?",
+    "L’Espresso Martini sans alcool mousse aussi bien que l’original. La mousse vient de l’espresso frais secoué fort avec beaucoup de glace, et non de la vodka."
+   ],
+   [
+    "L’Espresso Martini sans alcool contient-il de la caféine?",
+    "L’Espresso Martini sans alcool se fait avec un double espresso, donc environ deux fois la caféine d’un espresso simple. Prenez du décaféiné si vous le servez tard."
+   ],
+   [
+    "L’Espresso Martini sans alcool goûte-t-il comme l’original?",
+    "L’Espresso Martini sans alcool goûte davantage le café que l’original, avec moins de chaleur. Le sirop de vanille aide à remplacer la douceur ronde de la liqueur de café."
+   ],
+   [
+    "Peut-on faire un Espresso Martini sans alcool avec du décaféiné?",
+    "Oui, l’Espresso Martini sans alcool se fait très bien avec du décaféiné. Choisissez un espresso décaféiné fraîchement préparé pour garder une belle mousse."
+   ]
+  ],
+  "variations": [
+   [
+    "Shakerato",
+    "L’espresso glacé secoué des Italiens : espresso, sucre et glace, secoués fort et filtrés. La même idée sans la vanille, un peu plus amère."
+   ],
+   [
+    "Espresso tonic",
+    "Un espresso versé sur du tonic et de la glace. Long, amer et pétillant plutôt que crémeux."
+   ],
+   [
+    "Version moka",
+    "Remplacez le sirop de vanille par 10 ml de sirop de chocolat. Plus rond, plus dessert, avec la même mousse."
+   ]
+  ],
+  "tips": [
+   "Faites l’espresso juste avant de secouer, quand il est encore chaud et plein de crema. Un café préparé une heure plus tôt ne donne presque pas de mousse.",
+   "Secouez très fort 15 secondes avec un shaker rempli de glace, puis filtrez deux fois dans une coupe refroidie. Il faut toute cette glace pour que le café chaud finisse froid.",
+   "Pas de machine? Une cafetière italienne fait l’affaire, tout comme un bon espresso instantané dissous dans 60 ml d’eau chaude, qui mousse étonnamment bien."
+  ],
+  "sources": [
+   "Difford’s Guide, « Espresso Martini »"
   ]
  },
  "es": {
@@ -50,10 +118,44 @@
    "El toque de sirope de vainilla recuerda las notas de vainilla de muchos licores de café."
   ],
   "faq": [
-   ["¿El Espresso Martini sin alcohol hace espuma sin alcohol?", "El Espresso Martini sin alcohol hace tanta espuma como el original. La espuma sale del espresso recién hecho agitado con fuerza y mucho hielo, no del vodka."],
-   ["¿El Espresso Martini sin alcohol tiene cafeína?", "El Espresso Martini sin alcohol lleva un espresso doble, así que tiene más o menos el doble de cafeína que un espresso solo. Usa descafeinado si lo sirves tarde."],
-   ["¿El Espresso Martini sin alcohol sabe como el original?", "El Espresso Martini sin alcohol sabe más a café que el original, con menos calor. El sirope de vainilla ayuda a sustituir el dulzor redondo del licor de café."],
-   ["¿Se puede hacer un Espresso Martini sin alcohol con descafeinado?", "Sí, el Espresso Martini sin alcohol queda muy bien con descafeinado. Elige un espresso descafeinado recién hecho para conservar una buena espuma."]
+   [
+    "¿El Espresso Martini sin alcohol hace espuma sin alcohol?",
+    "El Espresso Martini sin alcohol hace tanta espuma como el original. La espuma sale del espresso recién hecho agitado con fuerza y mucho hielo, no del vodka."
+   ],
+   [
+    "¿El Espresso Martini sin alcohol tiene cafeína?",
+    "El Espresso Martini sin alcohol lleva un espresso doble, así que tiene más o menos el doble de cafeína que un espresso solo. Usa descafeinado si lo sirves tarde."
+   ],
+   [
+    "¿El Espresso Martini sin alcohol sabe como el original?",
+    "El Espresso Martini sin alcohol sabe más a café que el original, con menos calor. El sirope de vainilla ayuda a sustituir el dulzor redondo del licor de café."
+   ],
+   [
+    "¿Se puede hacer un Espresso Martini sin alcohol con descafeinado?",
+    "Sí, el Espresso Martini sin alcohol queda muy bien con descafeinado. Elige un espresso descafeinado recién hecho para conservar una buena espuma."
+   ]
+  ],
+  "variations": [
+   [
+    "Shakerato",
+    "El espresso helado y agitado de los italianos: espresso, azúcar y hielo, agitados con fuerza y colados. La misma idea sin vainilla, algo más amarga."
+   ],
+   [
+    "Espresso tonic",
+    "Un espresso vertido sobre tónica y hielo. Largo, amargo y con burbuja en lugar de cremoso."
+   ],
+   [
+    "Versión moca",
+    "Cambia el sirope de vainilla por 10 ml de sirope de chocolate. Más redondo y más de postre, con la misma espuma."
+   ]
+  ],
+  "tips": [
+   "Prepara el espresso justo antes de agitar, cuando todavía está caliente y lleno de crema. Un café hecho una hora antes casi no hace espuma.",
+   "Agita muy fuerte 15 segundos con la coctelera llena de hielo y cuela dos veces en una copa fría. Hace falta todo ese hielo para que el café caliente acabe frío.",
+   "¿Sin cafetera exprés? Una cafetera italiana sirve, y también un buen espresso soluble disuelto en 60 ml de agua caliente, que hace una espuma sorprendente."
+  ],
+  "sources": [
+   "Difford’s Guide, «Espresso Martini»"
   ]
  }
 }

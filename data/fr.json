@@ -1,17 +1,18 @@
 {
  "labels": {
-  "base": {"gin": "Gin", "vodka": "Vodka", "rhum": "Rhum", "tequila": "Tequila", "whisky": "Whisky", "brandy": "Cognac & pisco", "aperitif": "Apéritifs", "bulles": "Bulles", "liqueur": "Liqueurs", "sansAlcool": "Sans alcool"},
+  "base": {"gin": "Gin", "vodka": "Vodka", "rhum": "Rhum", "tequila": "Tequila", "whisky": "Whisky", "brandy": "Cognac & pisco", "aperitif": "Apéritifs", "bulles": "Bulles", "vin": "Vin", "liqueur": "Liqueurs", "sansAlcool": "Sans alcool"},
   "flavors": {"agrumes": "Agrumes", "fruite": "Fruité", "sucre": "Sucré", "amer": "Amer", "herbace": "Frais & herbacé", "epice": "Épicé", "cremeux": "Crémeux", "sec": "Sec & corsé", "petillant": "Pétillant", "tropical": "Tropical"},
   "occasions": {"apero": ["🫒", "Apéro"], "brunch": ["🥐", "Brunch"], "terrasse": ["☀️", "Terrasse"], "fete": ["🎉", "Fête"], "cosy": ["🔥", "Soirée cosy"], "digestif": ["🌙", "Digestif"]},
   "strength": {"sansAlcool": "Sans alcool", "leger": "Léger", "moyen": "Moyen", "fort": "Corsé"},
   "difficulty": {"facile": "Facile", "moyen": "Intermédiaire", "avance": "Avancé"},
-  "method": {"shaker": "Shaker", "verreMelange": "Verre à mélange", "construit": "Au verre", "pile": "Pilé", "melangeur": "Mélangeur"},
-  "glass": {"coupe": "Coupe", "martini": "Verre à martini", "rocks": "Verre old fashioned", "highball": "Verre highball", "flute": "Flûte", "vin": "Verre à vin", "tiki": "Verre tiki", "cuivre": "Tasse en cuivre"}
+  "method": {"shaker": "Shaker", "verreMelange": "Verre à mélange", "construit": "Au verre", "pile": "Pilé", "melangeur": "Mélangeur", "casserole": "Casserole"},
+  "glass": {"coupe": "Coupe", "martini": "Verre à martini", "rocks": "Verre old fashioned", "highball": "Verre highball", "flute": "Flûte", "vin": "Verre à vin", "tiki": "Verre tiki", "cuivre": "Tasse en cuivre", "tasse": "Tasse"}
  },
  "units": {
   "blanc": ["blanc", "blancs"], "pincée": ["pincée", "pincées"], "quartier": ["quartier", "quartiers"], "trait": ["trait", "traits"],
   "goutte": ["goutte", "gouttes"], "tranche": ["tranche", "tranches"], "feuille": ["feuille", "feuilles"], "lime": ["lime", "limes"],
-  "2 c. à thé": "2 c. à thé", "c. à thé": ["c. à thé", "c. à thé"], "Pour givrer le verre": "Pour givrer le verre", "Pour rincer le verre": "Pour rincer le verre", "top": "Compléter"
+  "2 c. à thé": "2 c. à thé", "c. à thé": ["c. à thé", "c. à thé"], "Pour givrer le verre": "Pour givrer le verre", "Pour rincer le verre": "Pour rincer le verre", "top": "Compléter",
+  "bâton": ["bâton", "bâtons"], "clou": ["clou", "clous"], "œuf": ["œuf", "œufs"]
  },
  "ingredients": {
   "gin": "Gin", "vodka": "Vodka", "rhumBlanc": "Rhum blanc", "rhumAmbre": "Rhum ambré", "cachaca": "Cachaça", "tequila": "Tequila blanco",
@@ -29,7 +30,8 @@
   "blancOeuf": "Blanc d'œuf", "creme": "Crème 15 %", "cremeCoco": "Crème de coco", "espresso": "Espresso", "sel": "Sel", "sucre": "Sucre",
   "worcestershire": "Sauce Worcestershire", "tabasco": "Tabasco", "selCeleri": "Sel de céleri",
   "ginSansAlcool": "Gin sans alcool", "amerSansAlcool": "Apéritif amer sans alcool", "mousseuxSansAlcool": "Mousseux sans alcool",
-  "siropSureau": "Sirop de fleur de sureau", "siropCassis": "Sirop de cassis", "theNoir": "Thé noir infusé"
+  "siropSureau": "Sirop de fleur de sureau", "siropCassis": "Sirop de cassis", "theNoir": "Thé noir infusé",
+  "whiskeyIrlandais": "Whiskey irlandais", "vinRouge": "Vin rouge", "jusPomme": "Jus de pomme", "cremeCocoSucree": "Crème de coco sucrée (Coco López)", "creme35": "Crème 35 %", "lait": "Lait", "oeuf": "Œuf entier", "cafe": "Café filtre chaud", "eauChaude": "Eau chaude", "orange": "Orange", "jalapeno": "Piment jalapeño", "cannelle": "Cannelle", "girofle": "Clous de girofle"
  },
  "cocktails": {
   "amaretto-sour": "Le marzipan et le zeste de citron sous une douce couche de mousse. Le trait de bourbon est facultatif, mais il tempère le sucre et donne du corps au cocktail.",
@@ -84,7 +86,7 @@
   "pamplemousse-romarin": "La paloma sans la tequila : pamplemousse, lime et une touche d’agave, relevés d’une pincée de sel et d’eau gazeuse. La preuve que sans alcool ne veut pas dire ennuyeux.",
   "paper-plane": "Un classique moderne à parts égales : bourbon, Aperol, Amaro Nonino et citron. Doux-amer, lumineux et dangereusement facile à aimer.",
   "penicillin": "Un whisky sour adouci au sirop miel-gingembre. Créé à New York dans les années 2000, il est réconfortant, épicé et apaisant — le remède du barman.",
-  "pina-colada": "Rhum, crème de coco et ananas passés au mélangeur jusqu’à ce que ce soit lisse. La boisson nationale de Porto Rico, et le chemin le plus court entre votre cuisine et la plage.",
+  "pina-colada": "Rhum, crème de coco sucrée et ananas passés au mélangeur jusqu’à ce que ce soit lisse. La boisson nationale de Porto Rico, et le chemin le plus court entre votre cuisine et la plage.",
   "pisco-sour": "Pisco, lime, sucre et blanc d’œuf, terminés par quelques gouttes de bitters sur la mousse. Le Pérou et le Chili le revendiquent tous les deux — tout le monde s’entend pour dire qu’il est délicieux.",
   "pornstar-martini": "Vodka, fruit de la passion et vanille, avec un petit verre de prosecco à côté. Fruité, acidulé et fait pour célébrer.",
   "pornstar-sans-alcool": "Fruit de la passion, ananas, lime et vanille, secoués et servis en coupe, avec un peu de mousseux sans alcool à côté.",
@@ -98,6 +100,18 @@
   "virgin-mojito": "Menthe, lime, sucre, glace pilée et eau gazeuse. Tout ce qui rend le mojito rafraîchissant, moins le rhum.",
   "whisky-sour": "Bourbon, citron et sucre, avec un blanc d’œuf facultatif pour une texture crémeuse. Quelques gouttes de bitters sur la mousse le rendent aussi joli qu’équilibré.",
   "whisky-sour-sans-alcool": "Thé noir corsé, citron et sirop d’érable, secoués avec un blanc d’œuf. Le thé apporte les tanins et la profondeur du bourbon; la mousse reste.",
-  "white-russian": "Vodka et liqueur de café sur glace, nappées de crème. Un dessert dans un verre, à savourer lentement dans un bon fauteuil."
+  "white-russian": "Vodka et liqueur de café sur glace, nappées de crème. Un dessert dans un verre, à savourer lentement dans un bon fauteuil.",
+  "hot-toddy": "Du scotch, du sirop de miel et du jus de citron allongés d’eau chaude, avec un bâton de cannelle et quelques clous de girofle si vous en avez. Le classique des soirs de grand froid, et à peu près la boisson chaude la plus simple qui soit.",
+  "irish-coffee": "Du café chaud sucré et du whiskey irlandais sous une couche de crème à peine fouettée. On boit le café chaud à travers la crème froide : surtout, on ne remue pas.",
+  "vin-chaud": "Du vin rouge chauffé lentement avec du sucre, des tranches d’orange, de la cannelle et du clou de girofle, et un trait de cognac à la fin si vous voulez. Faites-en une pleine casserole et gardez-la à feu minimum : chacun se sert.",
+  "lait-de-poule": "Un œuf entier secoué avec du cognac, du rhum ambré, du sirop, du lait et de la crème jusqu’à ce que le tout soit léger et mousseux, puis de la muscade fraîchement râpée. C’est la version au verre, servie froide, proche de celle de Jerry Thomas.",
+  "cidre-chaud-sans-alcool": "Du jus de pomme non filtré chauffé avec de la cannelle, du clou de girofle et une tranche d’orange, puis sucré d’un peu de sirop d’érable s’il en a besoin. Sans alcool : les enfants et ceux qui conduisent ont droit à leur tasse aussi.",
+  "long-island-iced-tea": "Vodka, gin, rhum blanc, tequila et triple sec en petites doses égales, avec du citron, du sirop et juste assez de cola pour lui donner l’air d’un thé glacé. Il se boit tout seul : comptez-le pour deux verres.",
+  "mint-julep": "Du bourbon versé sur la menthe et un peu de sirop, de la glace pilée jusqu’en haut, et on remue jusqu’à ce que le verre givre. Fort, froid et très simple : prenez un bourbon que vous aimez.",
+  "tom-collins": "Gin, jus de citron et sucre sur glace, allongés d’eau gazeuse. Une limonade sèche pour adultes, servie en verre haut, et le cocktail qui a donné son nom au verre Collins.",
+  "negroni-sbagliato": "Campari et vermouth rouge sur glace, complétés de prosecco là où irait le gin. Plus léger et moins amer qu’un negroni, c’est un bon verre pour commencer la soirée.",
+  "margarita-epicee": "Une margarita à la Tommy’s, tequila, lime et agave, avec deux tranches de jalapeño pilées dans le shaker. Goûtez le piment avant : certains sont doux, d’autres pas du tout.",
+  "sangria": "Vin rouge, brandy, triple sec, jus d’orange et sucre qui reposent avec des tranches d’orange, puis servis sur glace avec un trait d’eau gazeuse. Les doses sont pour un verre : choisissez le nombre de verres et faites tout le pichet d’un coup, deux heures d’avance.",
+  "lemon-drop": "Vodka, triple sec, jus de citron et sirop secoués fort et servis dans un verre givré au sucre. Sucré et acidulé, comme le bonbon au citron qui lui donne son nom."
  }
 }

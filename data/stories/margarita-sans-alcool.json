@@ -24,6 +24,28 @@
     "Can I make a frozen virgin margarita?",
     "Yes, a virgin margarita blends well. Blend it with a cup of ice until smooth; you may want a little extra agave, since cold dulls sweetness."
    ]
+  ],
+  "variations": [
+   [
+    "Frozen virgin margarita",
+    "Blended with about a cup of ice until smooth. Add an extra 5 ml of agave, since cold dulls sweetness."
+   ],
+   [
+    "Spicy virgin margarita",
+    "Muddle two thin slices of jalapeño in the shaker before adding the juices. The same drink with heat on the finish."
+   ],
+   [
+    "Strawberry virgin margarita",
+    "Blend or muddle four ripe strawberries with the juices and strain. Fruitier and pink, with less need for the orange juice."
+   ]
+  ],
+  "tips": [
+   "Shake a strip of orange zest with the juices. The oil in the peel is where triple sec gets its aroma, and juice alone doesn’t have it.",
+   "Salt only half the rim, on the outside, with coarse salt. Each sip can be with or without salt, and none falls into the drink.",
+   "Shake hard with plenty of ice for 12 seconds and serve very cold. Without tequila, a warm virgin margarita tastes like sweet juice."
+  ],
+  "sources": [
+   "Difford’s Guide, “Margarita”"
   ]
  },
  "fr": {
@@ -51,6 +73,28 @@
     "Peut-on faire une margarita sans alcool glacée?",
     "Oui, la margarita sans alcool se passe très bien au mélangeur. Mixez-la avec une tasse de glaçons jusqu’à consistance lisse; ajoutez un peu d’agave, car le froid atténue le sucre."
    ]
+  ],
+  "variations": [
+   [
+    "Margarita sans alcool glacée",
+    "Passée au mélangeur avec environ une tasse de glace jusqu’à ce qu’elle soit lisse. Ajoutez 5 ml d’agave, car le froid atténue le sucre."
+   ],
+   [
+    "Margarita sans alcool épicée",
+    "Pilez deux fines tranches de jalapeño dans le shaker avant d’ajouter les jus. Le même cocktail, avec du piquant en finale."
+   ],
+   [
+    "Margarita sans alcool aux fraises",
+    "Passez ou pilez quatre fraises bien mûres avec les jus, puis filtrez. Plus fruitée et rose, avec moins besoin du jus d’orange."
+   ]
+  ],
+  "tips": [
+   "Secouez une lanière de zeste d’orange avec les jus. C’est dans l’huile de l’écorce que le triple sec prend son parfum, et le jus seul ne l’a pas.",
+   "Givrez seulement la moitié du bord, à l’extérieur, avec du gros sel. Chaque gorgée peut se prendre avec ou sans sel, et rien ne tombe dans le verre.",
+   "Secouez fort avec beaucoup de glace pendant 12 secondes et servez très froid. Sans tequila, une margarita tiède goûte le jus sucré."
+  ],
+  "sources": [
+   "Difford’s Guide, « Margarita »"
   ]
  },
  "es": {
@@ -78,6 +122,28 @@
     "¿Se puede hacer una margarita sin alcohol frozen?",
     "Sí, la margarita sin alcohol queda muy bien en batidora. Tritúrala con un vaso de hielo hasta que esté lisa; quizá necesites algo más de agave, porque el frío apaga el dulzor."
    ]
+  ],
+  "variations": [
+   [
+    "Margarita sin alcohol frozen",
+    "Batida con más o menos una taza de hielo hasta que quede lisa. Añade 5 ml más de agave, porque el frío apaga el dulzor."
+   ],
+   [
+    "Margarita sin alcohol picante",
+    "Machaca dos rodajas finas de jalapeño en la coctelera antes de añadir los zumos. La misma bebida con un final picante."
+   ],
+   [
+    "Margarita sin alcohol de fresa",
+    "Tritura o machaca cuatro fresas maduras con los zumos y cuela. Más frutal y rosa, con menos necesidad de zumo de naranja."
+   ]
+  ],
+  "tips": [
+   "Agita una tira de piel de naranja con los zumos. El aroma del triple seco sale del aceite de la piel, y el zumo solo no lo tiene.",
+   "Escarcha solo la mitad del borde, por fuera, con sal gruesa. Cada sorbo puede ir con o sin sal, y no cae nada en la bebida.",
+   "Agita con fuerza con mucho hielo durante 12 segundos y sírvela muy fría. Sin tequila, una margarita tibia sabe a zumo dulce."
+  ],
+  "sources": [
+   "Difford’s Guide, «Margarita»"
   ]
  }
 }

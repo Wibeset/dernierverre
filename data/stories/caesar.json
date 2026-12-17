@@ -13,14 +13,51 @@
    "The Calgary Inn is now The Westin Calgary, and the hotel still celebrates being the Caesar’s birthplace.",
    "Caesar garnishes have turned into a competition: some bars crown the glass with pickled beans, shrimp, bacon, onion rings or even small burgers."
   ],
-  "faq": [
-   ["Who invented the Caesar?", "Walter Chell created the Caesar in 1969 at the Calgary Inn in Calgary, Alberta. It was the signature drink for the hotel’s new Italian restaurant, Marco’s, and was inspired by spaghetti alle vongole."],
-   ["What is the difference between a Caesar and a Bloody Mary?", "A Caesar uses Clamato, a tomato juice seasoned with clam broth, with lime and a celery salt rim. A Bloody Mary uses plain tomato juice and lemon."],
-   ["Does a Caesar taste like clams?", "A Caesar does not really taste of clams. The clam broth in Clamato adds a savoury, slightly salty depth rather than a seafood taste. It is not suitable for people with a shellfish allergy."],
-   ["Is the Caesar Canada’s national cocktail?", "The Caesar is widely called Canada’s national cocktail and is by far the country’s favourite. The title comes from popular acclaim, not from any law."],
-   ["How do you rim a Caesar glass with celery salt?", "To rim a Caesar glass, run a lime wedge around the edge, then dip it in a saucer of celery salt. Many Canadians mix in a little steak spice or black pepper."]
+  "variations": [
+   [
+    "Tequila Caesar",
+    "Tequila instead of vodka, often with a lime-and-chili rim. Earthier and spicier, a cousin of the Bloody Maria."
+   ],
+   [
+    "Gin Caesar",
+    "Gin in place of vodka. The juniper and herbs give the clam and tomato a sharper, more aromatic edge."
+   ],
+   [
+    "Clamato beer",
+    "Clamato topped up with a cold lager, with lime and hot sauce, a common order in Québec and Mexico. Lighter and lower in alcohol, made for hot days."
+   ]
   ],
-  "sources": ["The Canadian Encyclopedia, “Caesar”", "Dictionary of Canadianisms on Historical Principles, “Caesar”"]
+  "tips": [
+   "Rim the glass before adding ice, and only on the outside edge. Salt that falls inside the glass ends up in the drink and makes it too salty.",
+   "Keep the Clamato in the fridge and stir the drink in the glass rather than shaking it. Shaken Clamato goes foamy and loses its body.",
+   "Squeeze the lime fresh: 10 ml is about a third of a lime. A spoonful of pickle brine or a little prepared horseradish are the most common house touches in Canada."
+  ],
+  "faq": [
+   [
+    "Who invented the Caesar?",
+    "Walter Chell created the Caesar in 1969 at the Calgary Inn in Calgary, Alberta. It was the signature drink for the hotel’s new Italian restaurant, Marco’s, and was inspired by spaghetti alle vongole."
+   ],
+   [
+    "What is the difference between a Caesar and a Bloody Mary?",
+    "A Caesar uses Clamato, a tomato juice seasoned with clam broth, with lime and a celery salt rim. A Bloody Mary uses plain tomato juice and lemon."
+   ],
+   [
+    "Does a Caesar taste like clams?",
+    "A Caesar does not really taste of clams. The clam broth in Clamato adds a savoury, slightly salty depth rather than a seafood taste. It is not suitable for people with a shellfish allergy."
+   ],
+   [
+    "Is the Caesar Canada’s national cocktail?",
+    "The Caesar is widely called Canada’s national cocktail and is by far the country’s favourite. The title comes from popular acclaim, not from any law."
+   ],
+   [
+    "How do you rim a Caesar glass with celery salt?",
+    "To rim a Caesar glass, run a lime wedge around the edge, then dip it in a saucer of celery salt. Many Canadians mix in a little steak spice or black pepper."
+   ]
+  ],
+  "sources": [
+   "The Canadian Encyclopedia, “Caesar”",
+   "Dictionary of Canadianisms on Historical Principles, “Caesar”"
+  ]
  },
  "fr": {
   "h2": "L’histoire du Caesar",
@@ -36,14 +73,51 @@
    "Le Calgary Inn est aujourd’hui le Westin Calgary, et l’hôtel célèbre toujours son statut de berceau du Caesar.",
    "Les garnitures du Caesar sont devenues une compétition. Certains bars couronnent le verre de haricots marinés, de crevettes, de bacon, de rondelles d’oignon, voire de mini-burgers."
   ],
-  "faq": [
-   ["Qui a inventé le Caesar?", "Walter Chell a créé le Caesar en 1969 au Calgary Inn, à Calgary. C’était le cocktail signature du nouveau restaurant italien de l’hôtel, le Marco’s, inspiré des spaghettis alle vongole."],
-   ["Quelle est la différence entre un Caesar et un Bloody Mary?", "Le Caesar se fait avec du Clamato, un jus de tomate assaisonné au bouillon de palourde. On y ajoute de la lime et un bord givré au sel de céleri. Le Bloody Mary se fait avec du jus de tomate et du citron."],
-   ["Le Caesar goûte-t-il la palourde?", "Le Caesar ne goûte pas vraiment la palourde. Le bouillon du Clamato apporte une profondeur salée et savoureuse plutôt qu’un goût de fruits de mer. Il ne convient toutefois pas aux personnes allergiques aux fruits de mer."],
-   ["Le Caesar est-il le cocktail national du Canada?", "Le Caesar est couramment appelé le cocktail national du Canada, et c’est de loin le favori au pays. Ce titre vient de la faveur populaire, et non d’une loi."],
-   ["Comment givrer un verre à Caesar au sel de céleri?", "Pour givrer un verre à Caesar, passez un quartier de lime sur le bord, puis trempez-le dans une soucoupe de sel de céleri. Bien des gens y ajoutent un peu d’épices à steak ou de poivre."]
+  "variations": [
+   [
+    "Caesar à la tequila",
+    "De la tequila au lieu de la vodka, souvent avec un givrage lime et piment. Plus terreux et plus épicé, un cousin du Bloody Maria."
+   ],
+   [
+    "Caesar au gin",
+    "Du gin à la place de la vodka. Le genièvre et les herbes donnent au Clamato une touche plus vive et plus aromatique."
+   ],
+   [
+    "Bière-Clamato",
+    "Du Clamato allongé d’une lager bien froide, avec de la lime et de la sauce piquante, une commande courante au Québec et au Mexique. Plus léger et moins alcoolisé, pour les journées chaudes."
+   ]
   ],
-  "sources": ["L’Encyclopédie canadienne, « Caesar »", "Dictionary of Canadianisms on Historical Principles, « Caesar »"]
+  "tips": [
+   "Givrez le verre avant d’ajouter la glace, et seulement sur le bord extérieur. Le sel qui tombe dans le verre finit dans le cocktail et le rend trop salé.",
+   "Gardez le Clamato au frigo et remuez le cocktail dans le verre plutôt que de le secouer. Secoué, le Clamato mousse et perd sa texture.",
+   "Pressez la lime à la dernière minute : 10 ml, c’est environ un tiers de lime. Une cuillerée de jus de cornichons ou un peu de raifort préparé sont les touches maison les plus courantes au Canada."
+  ],
+  "faq": [
+   [
+    "Qui a inventé le Caesar?",
+    "Walter Chell a créé le Caesar en 1969 au Calgary Inn, à Calgary. C’était le cocktail signature du nouveau restaurant italien de l’hôtel, le Marco’s, inspiré des spaghettis alle vongole."
+   ],
+   [
+    "Quelle est la différence entre un Caesar et un Bloody Mary?",
+    "Le Caesar se fait avec du Clamato, un jus de tomate assaisonné au bouillon de palourde. On y ajoute de la lime et un bord givré au sel de céleri. Le Bloody Mary se fait avec du jus de tomate et du citron."
+   ],
+   [
+    "Le Caesar goûte-t-il la palourde?",
+    "Le Caesar ne goûte pas vraiment la palourde. Le bouillon du Clamato apporte une profondeur salée et savoureuse plutôt qu’un goût de fruits de mer. Il ne convient toutefois pas aux personnes allergiques aux fruits de mer."
+   ],
+   [
+    "Le Caesar est-il le cocktail national du Canada?",
+    "Le Caesar est couramment appelé le cocktail national du Canada, et c’est de loin le favori au pays. Ce titre vient de la faveur populaire, et non d’une loi."
+   ],
+   [
+    "Comment givrer un verre à Caesar au sel de céleri?",
+    "Pour givrer un verre à Caesar, passez un quartier de lime sur le bord, puis trempez-le dans une soucoupe de sel de céleri. Bien des gens y ajoutent un peu d’épices à steak ou de poivre."
+   ]
+  ],
+  "sources": [
+   "L’Encyclopédie canadienne, « Caesar »",
+   "Dictionary of Canadianisms on Historical Principles, « Caesar »"
+  ]
  },
  "es": {
   "h2": "La historia del Caesar",
@@ -59,13 +133,50 @@
    "El Calgary Inn es hoy The Westin Calgary, y el hotel sigue presumiendo de ser la cuna del Caesar.",
    "La decoración del Caesar se ha vuelto una competición: algunos bares coronan el vaso con judías verdes encurtidas, gambas, beicon, aros de cebolla o incluso minihamburguesas."
   ],
-  "faq": [
-   ["¿Quién inventó el Caesar?", "Walter Chell creó el Caesar en 1969 en el Calgary Inn de Calgary, Alberta. Era el cóctel de la casa del nuevo restaurante italiano del hotel, el Marco’s, inspirado en los espaguetis alle vongole."],
-   ["¿Qué diferencia hay entre un Caesar y un Bloody Mary?", "El Caesar lleva Clamato, un zumo de tomate sazonado con caldo de almeja, con lima y el borde escarchado con sal de apio. El Bloody Mary lleva zumo de tomate y limón."],
-   ["¿El Caesar sabe a almeja?", "El Caesar no sabe realmente a almeja. El caldo del Clamato aporta una profundidad salada y sabrosa más que un sabor a marisco. Aun así, no es apto para personas alérgicas al marisco."],
-   ["¿El Caesar es el cóctel nacional de Canadá?", "El Caesar se llama a menudo el cóctel nacional de Canadá y es, con diferencia, el favorito del país. El título viene del favor popular, no de ninguna ley."],
-   ["¿Cómo se escarcha un vaso de Caesar con sal de apio?", "Para escarchar un vaso de Caesar, pasa un gajo de lima por el borde y mójalo en un platito con sal de apio. Muchos canadienses añaden un poco de especias para carne o pimienta negra."]
+  "variations": [
+   [
+    "Caesar con tequila",
+    "Tequila en lugar de vodka, a menudo con un borde de lima y chile. Más terroso y picante, primo del Bloody Maria."
+   ],
+   [
+    "Caesar con ginebra",
+    "Ginebra en lugar de vodka. El enebro y las hierbas dan al Clamato un punto más vivo y aromático."
+   ],
+   [
+    "Cerveza con Clamato",
+    "Clamato completado con una lager muy fría, con lima y salsa picante, un pedido habitual en Quebec y en México. Más ligero y con menos alcohol, para los días de calor."
+   ]
   ],
-  "sources": ["The Canadian Encyclopedia, «Caesar»", "Dictionary of Canadianisms on Historical Principles, «Caesar»"]
+  "tips": [
+   "Escarcha el vaso antes de poner el hielo, y solo por el borde exterior. La sal que cae dentro acaba en el cóctel y lo deja demasiado salado.",
+   "Guarda el Clamato en la nevera y remueve el cóctel en el vaso en vez de agitarlo. Agitado, el Clamato hace espuma y pierde cuerpo.",
+   "Exprime la lima al momento: 10 ml son más o menos un tercio de lima. Una cucharada del líquido de los pepinillos o un poco de rábano picante son los toques caseros más habituales en Canadá."
+  ],
+  "faq": [
+   [
+    "¿Quién inventó el Caesar?",
+    "Walter Chell creó el Caesar en 1969 en el Calgary Inn de Calgary, Alberta. Era el cóctel de la casa del nuevo restaurante italiano del hotel, el Marco’s, inspirado en los espaguetis alle vongole."
+   ],
+   [
+    "¿Qué diferencia hay entre un Caesar y un Bloody Mary?",
+    "El Caesar lleva Clamato, un zumo de tomate sazonado con caldo de almeja, con lima y el borde escarchado con sal de apio. El Bloody Mary lleva zumo de tomate y limón."
+   ],
+   [
+    "¿El Caesar sabe a almeja?",
+    "El Caesar no sabe realmente a almeja. El caldo del Clamato aporta una profundidad salada y sabrosa más que un sabor a marisco. Aun así, no es apto para personas alérgicas al marisco."
+   ],
+   [
+    "¿El Caesar es el cóctel nacional de Canadá?",
+    "El Caesar se llama a menudo el cóctel nacional de Canadá y es, con diferencia, el favorito del país. El título viene del favor popular, no de ninguna ley."
+   ],
+   [
+    "¿Cómo se escarcha un vaso de Caesar con sal de apio?",
+    "Para escarchar un vaso de Caesar, pasa un gajo de lima por el borde y mójalo en un platito con sal de apio. Muchos canadienses añaden un poco de especias para carne o pimienta negra."
+   ]
+  ],
+  "sources": [
+   "The Canadian Encyclopedia, «Caesar»",
+   "Dictionary of Canadianisms on Historical Principles, «Caesar»"
+  ]
  }
 }

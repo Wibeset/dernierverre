@@ -15,12 +15,12 @@ Static HTML in English (`/`), French (`/fr/`) and Spanish (`/es/`), hosted on Gi
 | `data/es.json` | Spanish recipe copy, ingredients and labels. Names, taglines, steps, garnishes, ingredients and labels come from the app's `Recipes.xcstrings` / `Localizable.xcstrings`; descriptions are web-only |
 | `data/collections/<key>.json` | Collection pages (`/cocktails/<slug>/`): which recipes (`match`), slug and copy per language, FAQ. `{n}` is the recipe count |
 | `data/guides/<key>.json` | Guides (`/guides/<slug>/`, Spanish `/es/guias/`): practical articles and "X vs Y" comparisons. `recipes` lists the cocktails whose pages link to it |
-| `data/stories/<id>.json` | The story under each recipe, `en`, `fr` and `es`: `h2`, `origin` (one sentence, also in `llms.txt`), `history` (paragraphs), `quote` (`text`, `by`, `source`, or `null`), `trivia`, `faq` (also `FAQPage` JSON-LD). Plain text |
-| `src/privacy.<lang>.html`, `src/support.<lang>.html` | Privacy policy and support page bodies |
+| `data/stories/<id>.json` | The story under each recipe, `en`, `fr` and `es`: `h2`, `origin` (one sentence, also in `llms.txt`), `history` (paragraphs), `quote` (`text`, `by`, `source`, or `null`), `trivia`, `faq` (also `FAQPage` JSON-LD), `sources` (checked references), `tips` (shown after the steps) and `variations` (`[name, text]` pairs). Plain text |
+| `src/privacy.<lang>.html`, `src/support.<lang>.html`, `src/about.<lang>.html` | Privacy policy, support and about page bodies (`{{n}}`, `{{support}}`, `{{privacy}}`…) |
 | `assets/site.css` | All styles (« A2 » look). Cream paper, ink, terracotta accent, as in the app's `Theme` (Components.swift) |
 | `assets/fonts/` | Jost and Cormorant Garamond (roman and italic), variable woff2, latin and latin-ext, SIL OFL (licences alongside) |
 | `tools/posters.py` | The illustrated poster of each cocktail. `build.py` writes them to `assets/posters/<id>.svg`; `python3 tools/posters.py ios ../dernierverre-ios` writes the app's copies |
-| `assets/home.js`, `recipe.js`, `site.js` | Hero preview and "My bar" demo; ml/oz and glasses; FAQ and reveal |
+| `assets/home.js`, `recipe.js`, `bar.js`, `site.js` | Home "My bar" demo and filters; ml/cl/oz and glasses; the full My bar tool (`/my-bar/`, `/fr/mon-bar/`, `/es/mi-bar/`); FAQ and reveal |
 | favicons at the root, `assets/icons/` | Drawn by `tools/icon.py` (`python3 tools/icon.py ../dernierverre-ios` also writes the app's AppIcon set: light, dark, tinted) |
 
 ## Build
@@ -29,10 +29,22 @@ Static HTML in English (`/`), French (`/fr/`) and Spanish (`/es/`), hosted on Gi
 python3 tools/build.py      # all pages, every language, data.<lang>.js, sitemap, llms.txt, 404
 python3 tools/images.py     # link-preview and recipe images in assets/og/<lang>/ (macOS + Chrome; slow)
 python3 tools/images.py home  # only the home and recipe-list images
+python3 tools/images.py recipe  # only the Recipe images: the poster in 1:1, 4:3 and 16:9 (assets/og/recipe/)
 ```
 
 `build.py` stops if a cocktail is missing English copy or a French description, or if its step
 count differs from the app's. Commit everything it writes: GitHub Pages serves the repo as is.
+
+## Printable posters (digital downloads)
+
+```sh
+python3 tools/export.py                  # every cocktail: image + recipe in fr, en, es (macOS + Chrome; ~20 min)
+python3 tools/export.py negroni --force  # one cocktail, redone
+```
+
+Writes to `export/` (not committed): for each cocktail an `image` version (the illustration alone) and a
+`recette`/`recipe`/`receta` version per language, each as five vector PDFs (3:4, 4:5, 2:3, ISO A, 11×14) and a
+3600×4800 JPEG at 300 dpi, plus one zip per product with a read-me (`export/zip/`) and a contact sheet (`export/index.html`).
 
 ## Collections and guides
 
@@ -59,7 +71,12 @@ python3 tools/build.py && python3 tools/images.py <new-ids>
   `CollectionPage` + `ItemList` on the recipe lists; `Recipe` (with images) + `BreadcrumbList` + `FAQPage` (from its story) on each cocktail.
 - Each recipe opens with a one-sentence answer ("A Negroni is made with…"), also used as the meta description.
 - `llms.txt` summarizes the app, the FAQ and every recipe for answer engines.
-- `sitemap.xml` lists every language with alternates.
+- `sitemap.xml` lists every language with alternates. Each page's `lastmod` (and the schema dates) comes from the last commit that touched its source
+  file (`git log`), so the deploy workflow checks out the full history.
+- Titles over 60 characters drop the " — Dernier Verre" suffix. In `data/ui.json`, `{N}` and `{N_free}` are replaced by the number of recipes and of
+  alcohol-free ones, so the counts never go stale.
+- IndexNow: the key is the `<32 hex>.txt` file at the root. After each deploy, `tools/indexnow.py` sends the pages changed that day to Bing
+  and the other IndexNow engines (`--all` sends everything).
 
 ## App Store
 

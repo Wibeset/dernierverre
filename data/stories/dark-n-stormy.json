@@ -30,6 +30,29 @@
     "Can you use ginger ale in a Dark 'n' Stormy?",
     "A Dark 'n' Stormy needs ginger beer, not ginger ale. Ginger beer has a strong, spicy bite; ginger ale is lighter and sweeter and makes the drink soft and sugary."
    ]
+  ],
+  "variations": [
+   [
+    "Moscow Mule",
+    "Vodka instead of rum, with more lime, traditionally in a copper mug. Cleaner and sharper; the ginger does all the talking."
+   ],
+   [
+    "Kentucky Mule",
+    "Bourbon in place of the rum. Drier, with vanilla and oak under the ginger."
+   ],
+   [
+    "Rum and ginger",
+    "The same build with any dark or amber rum, the name bars use when they don’t pour Gosling’s. It tastes as good as the rum you choose."
+   ]
+  ],
+  "tips": [
+   "Pour the ginger beer and lime over ice first, then float the 60 ml of rum by pouring it slowly over the back of a spoon. Rum is lighter than sugary ginger beer, so it stays on top for the first sips.",
+   "Pick a ginger beer with real bite and taste it before you start. If it is sweet, use the full 10 ml of lime or a little more.",
+   "Use a dark or amber rum with some body. A light white rum won’t hold up against the ginger and gives a thin, sweet drink."
+  ],
+  "sources": [
+   "Smithsonian Magazine, “There’s Only One Way to Make a Dark ’n’ Stormy Without Breaking the Law” (2015)",
+   "Gosling’s Rum, company history"
   ]
  },
  "fr": {
@@ -63,6 +86,29 @@
     "Peut-on faire un Dark 'n' Stormy avec du ginger ale?",
     "Le Dark 'n' Stormy demande de la ginger beer, pas du ginger ale. La ginger beer a un mordant épicé; le ginger ale, plus léger et plus sucré, rend le cocktail mou et sucré."
    ]
+  ],
+  "variations": [
+   [
+    "Moscow Mule",
+    "De la vodka au lieu du rhum, plus de lime, et traditionnellement une tasse en cuivre. Plus net et plus vif; le gingembre prend toute la place."
+   ],
+   [
+    "Kentucky Mule",
+    "Du bourbon à la place du rhum. Plus sec, avec de la vanille et du bois sous le gingembre."
+   ],
+   [
+    "Rhum et gingembre",
+    "La même recette avec n’importe quel rhum brun ou ambré, le nom qu’emploient les bars qui ne servent pas de Gosling’s. Il vaut ce que vaut le rhum choisi."
+   ]
+  ],
+  "tips": [
+   "Versez d’abord le ginger beer et la lime sur la glace, puis faites flotter les 60 ml de rhum en les versant lentement sur le dos d’une cuillère. Le rhum est plus léger que le ginger beer sucré : il reste en surface pour les premières gorgées.",
+   "Choisissez un ginger beer qui pique vraiment et goûtez-le avant de commencer. S’il est sucré, mettez les 10 ml de lime au complet, ou un peu plus.",
+   "Prenez un rhum brun ou ambré qui a du corps. Un rhum blanc léger ne tient pas face au gingembre et donne un verre mince et sucré."
+  ],
+  "sources": [
+   "Smithsonian Magazine, « There’s Only One Way to Make a Dark ’n’ Stormy Without Breaking the Law » (2015)",
+   "Gosling’s Rum, histoire de l’entreprise"
   ]
  },
  "es": {
@@ -96,6 +142,29 @@
     "¿Se puede hacer un Dark 'n' Stormy con ginger ale?",
     "El Dark 'n' Stormy necesita ginger beer, no ginger ale. La ginger beer tiene un toque picante; el ginger ale, más ligero y dulce, deja la bebida blanda y azucarada."
    ]
+  ],
+  "variations": [
+   [
+    "Moscow Mule",
+    "Vodka en lugar de ron, más lima y, por tradición, taza de cobre. Más limpio y más vivo; el jengibre lleva la voz cantante."
+   ],
+   [
+    "Kentucky Mule",
+    "Bourbon en lugar del ron. Más seco, con vainilla y madera bajo el jengibre."
+   ],
+   [
+    "Ron con ginger beer",
+    "La misma receta con cualquier ron oscuro o ámbar, el nombre que usan los bares que no sirven Gosling’s. Sabe tan bien como el ron que elijas."
+   ]
+  ],
+  "tips": [
+   "Echa primero la ginger beer y la lima sobre el hielo y luego haz flotar los 60 ml de ron vertiéndolo despacio sobre el dorso de una cuchara. El ron pesa menos que la ginger beer azucarada, así que se queda arriba en los primeros sorbos.",
+   "Elige una ginger beer que pique de verdad y pruébala antes de empezar. Si es dulce, pon los 10 ml de lima completos o algo más.",
+   "Usa un ron oscuro o ámbar con cuerpo. Un ron blanco ligero no aguanta el jengibre y deja una bebida aguada y dulce."
+  ],
+  "sources": [
+   "Smithsonian Magazine, «There’s Only One Way to Make a Dark ’n’ Stormy Without Breaking the Law» (2015)",
+   "Gosling’s Rum, historia de la empresa"
   ]
  }
 }

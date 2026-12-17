@@ -24,6 +24,28 @@
     "Is there alcohol in non-alcoholic sparkling wine?",
     "Non-alcoholic sparkling wine can contain a trace of alcohol, usually up to 0.5%, while some brands are labelled 0.0%. Check the label if you need no alcohol at all."
    ]
+  ],
+  "variations": [
+   [
+    "Virgin Buck’s Fizz",
+    "Two parts orange juice to one of alcohol-free sparkling wine, the ratio of London’s Buck’s Fizz. Juicier, with less fizz."
+   ],
+   [
+    "Grapefruit mimosa, alcohol-free",
+    "Pink grapefruit juice instead of orange. Tarter and less sweet."
+   ],
+   [
+    "Blood orange mimosa, alcohol-free",
+    "Blood orange juice in winter. Deeper red, with a light berry note."
+   ]
+  ],
+  "tips": [
+   "Pour the sparkling wine first, then the orange juice. Juice in the glass first makes the wine foam up and overflow.",
+   "Chill both bottles for at least three hours. A Mimosa gets no ice, so the cold has to come from the fridge.",
+   "Strain the pulp out of freshly squeezed juice. Pulp knocks the bubbles out and leaves a flat drink."
+  ],
+  "sources": [
+   "Difford’s Guide, “Mimosa”"
   ]
  },
  "fr": {
@@ -51,6 +73,28 @@
     "Y a-t-il de l’alcool dans le mousseux sans alcool?",
     "Le mousseux sans alcool peut contenir une trace d’alcool, généralement jusqu’à 0,5 %, alors que certaines marques affichent 0,0 %. Vérifiez l’étiquette si vous ne voulez aucun alcool."
    ]
+  ],
+  "variations": [
+   [
+    "Buck’s Fizz sans alcool",
+    "Deux parts de jus d’orange pour une de mousseux sans alcool, la proportion du Buck’s Fizz londonien. Plus juteux, moins pétillant."
+   ],
+   [
+    "Mimosa sans alcool au pamplemousse",
+    "Du jus de pamplemousse rose au lieu de l’orange. Plus acidulé et moins sucré."
+   ],
+   [
+    "Mimosa sans alcool à l’orange sanguine",
+    "Du jus d’orange sanguine en hiver. Plus rouge, avec une légère note de petits fruits."
+   ]
+  ],
+  "tips": [
+   "Versez d’abord le mousseux, puis le jus d’orange. Avec le jus au fond, le mousseux mousse et déborde.",
+   "Mettez les deux bouteilles au froid au moins trois heures. Le mimosa ne prend pas de glace : tout le froid doit venir du frigo.",
+   "Filtrez la pulpe du jus fraîchement pressé. La pulpe casse les bulles et donne un verre plat."
+  ],
+  "sources": [
+   "Difford’s Guide, « Mimosa »"
   ]
  },
  "es": {
@@ -78,6 +122,28 @@
     "¿El espumoso sin alcohol lleva alcohol?",
     "El espumoso sin alcohol puede contener una traza, normalmente hasta un 0,5 %, mientras que algunas marcas indican 0,0 %. Revisa la etiqueta si no quieres nada de alcohol."
    ]
+  ],
+  "variations": [
+   [
+    "Buck’s Fizz sin alcohol",
+    "Dos partes de zumo de naranja por una de espumoso sin alcohol, la proporción del Buck’s Fizz londinense. Más zumo y menos burbuja."
+   ],
+   [
+    "Mimosa sin alcohol de pomelo",
+    "Zumo de pomelo rosa en lugar de naranja. Más ácida y menos dulce."
+   ],
+   [
+    "Mimosa sin alcohol de naranja sanguina",
+    "Zumo de naranja sanguina en invierno. Más roja, con una ligera nota de frutos del bosque."
+   ]
+  ],
+  "tips": [
+   "Echa primero el espumoso y después el zumo de naranja. Con el zumo en el fondo, el espumoso hace espuma y rebosa.",
+   "Enfría las dos botellas al menos tres horas. La Mimosa no lleva hielo, así que todo el frío tiene que venir de la nevera.",
+   "Cuela la pulpa del zumo recién exprimido. La pulpa rompe la burbuja y deja la bebida sin gas."
+  ],
+  "sources": [
+   "Difford’s Guide, «Mimosa»"
   ]
  }
 }

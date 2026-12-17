@@ -26,7 +26,7 @@ Output (English at the root, French under /fr/, Spanish under /es/)
 
 Images (assets/og/) are rendered separately by tools/images.py. Standard library only.
 """
-import html, json, re, sys
+import html, json, re, subprocess, sys
 from datetime import date
 from pathlib import Path
 
@@ -38,7 +38,12 @@ LANGS = ('en', 'fr', 'es')
 PREFIX = {'en': '', 'fr': 'fr/', 'es': 'es/'}
 # Privacy and support pages: their slug in each language (body in src/<page>.<lang>.html)
 PAGES = {'privacy': {'en': 'privacy', 'fr': 'confidentialite', 'es': 'privacidad'},
-         'support': {'en': 'support', 'fr': 'assistance', 'es': 'ayuda'}}
+         'support': {'en': 'support', 'fr': 'assistance', 'es': 'ayuda'},
+         'about': {'en': 'about', 'fr': 'a-propos', 'es': 'acerca-de'}}
+# "What can I make with what I have?": the full My bar tool, one page per language (assets/bar.js)
+BAR_SLUG = {'en': 'my-bar', 'fr': 'mon-bar', 'es': 'mi-bar'}
+APP_RELEASED = '2026-11-30'  # first App Store release
+APP_STORE_NAME = 'Dernier Verre : Cocktails'  # the name on the App Store listing
 
 sys.path.insert(0, str(ROOT / 'tools'))
 import posters  # tools/posters.py: one illustrated poster per cocktail
@@ -48,6 +53,33 @@ DATA = {lang: json.loads((ROOT / f'data/{lang}.json').read_text()) for lang in L
 UI = json.loads((ROOT / 'data/ui.json').read_text())
 HOME = (ROOT / 'src/home.html').read_text()
 TODAY = date.today().isoformat()
+
+# When each source file was first committed and last changed (YYYY-MM-DD), for sitemap lastmod and schema dates.
+# Uncommitted changes count as today. The deploy workflow checks out the full history for this.
+def _git_dates():
+    first, last = {}, {}
+    try:
+        out = subprocess.run(['git', 'log', '--format=@%cs', '--name-only'], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+        dirty = subprocess.run(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return first, last
+    day = None
+    for line in out.splitlines():
+        if line.startswith('@'): day = line[1:]
+        elif line:
+            last.setdefault(line, day)  # newest commit comes first
+            first[line] = day
+    for line in dirty.splitlines():
+        p = line[3:].split(' -> ')[-1].strip('"')
+        last[p] = TODAY
+        first.setdefault(p, TODAY)
+    return first, last
+FIRST, LAST = _git_dates()
+def changed(*paths):
+    """Last change of any of these source files (relative to the repo root)."""
+    return max((LAST.get(p, TODAY) for p in paths), default=TODAY)
+def created(*paths):
+    return min((FIRST.get(p, TODAY) for p in paths), default=TODAY)
 
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -164,6 +196,9 @@ for p in sorted((ROOT / 'data/stories').glob('*.json')):
         if missing: raise SystemExit(f'data/stories/{p.name}: {lang} is missing {", ".join(missing)}')
         q = t.get('quote')
         if q and not (q.get('text') and q.get('by')): raise SystemExit(f'data/stories/{p.name}: {lang} quote needs text and by')
+        if any(not (isinstance(v, list) and len(v) == 2 and all(v)) for v in t.get('variations', [])):
+            raise SystemExit(f'data/stories/{p.name}: {lang} variations must be [name, text] pairs')
+        if any(not isinstance(v, str) or not v for v in t.get('tips', [])): raise SystemExit(f'data/stories/{p.name}: {lang} tips must be strings')
     STORIES[p.stem] = x
 for i in sorted(IDS - set(STORIES)): print(f'warning: no story for {i} (data/stories/{i}.json)')
 QUOTES = {'en': ('“', '”'), 'fr': ('« ', ' »'), 'es': ('«', '»')}
@@ -203,7 +238,23 @@ def story_html(c, lang, u):
   </section>
 '''
     return out, faq
-BASE_COLL = {x['match']['base'][0]: x for x in COLLS if x['group'] == 'base' and list(x['match']) == ['base'] and len(x['match']['base']) == 1}
+
+def a_an(name):
+    return 'an' if name[:1].upper() in 'AEIOU' else 'a'
+
+def practice_html(c, lang, u):
+    """Tips and variations from the story file, right after the steps."""
+    t = STORIES.get(c['id'], {}).get(lang) or {}
+    fmt = lambda s: s.format(name=c['name'], a=a_an(c['name']))
+    out = ''
+    if t.get('tips'):
+        out += (f'<section class="r-tips" aria-labelledby="tips-h"><h2 class="r-h2" id="tips-h">{e(fmt(u["tips_h2"]))}</h2><ul>'
+                + ''.join(f'<li>{e(x)}</li>' for x in t['tips']) + '</ul></section>')
+    if t.get('variations'):
+        out += (f'<section class="r-var" aria-labelledby="var-h"><h2 class="r-h2" id="var-h">{e(fmt(u["variations_h2"]))}</h2><dl>'
+                + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in t['variations']) + '</dl></section>')
+    return out
+BASE_COLL ={x['match']['base'][0]: x for x in COLLS if x['group'] == 'base' and list(x['match']) == ['base'] and len(x['match']['base']) == 1}
 coll_path = lambda x, lang: f'/{PREFIX[lang]}cocktails/{x["slug"][lang]}/'
 guide_path = lambda x, lang: f'/{PREFIX[lang]}{GDIR[lang]}/{x["slug"][lang]}/'
 
@@ -272,7 +323,10 @@ def meta_desc(c, lang):
 # ---------- shared page parts ----------
 APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46a4.24 4.24 0 0 0-3.33-1.8c-1.42-.15-2.77.84-3.49.84-.72 0-1.83-.82-3-.8a4.46 4.46 0 0 0-3.77 2.29c-1.61 2.79-.41 6.92 1.16 9.18.77 1.1 1.68 2.35 2.88 2.3 1.16-.04 1.6-.74 3-.74s1.79.74 3.01.72c1.25-.02 2.04-1.12 2.8-2.23a9.8 9.8 0 0 0 1.27-2.6 4.04 4.04 0 0 1-2.46-3.7zM14.05 5.86A4.03 4.03 0 0 0 15 2.9a4.1 4.1 0 0 0-2.66 1.37 3.84 3.84 0 0 0-.97 2.86 3.4 3.4 0 0 0 2.68-1.27z"/></svg>'
 HEART = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 01-.383-.218 25.18 25.18 0 01-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0112 5.052 5.5 5.5 0 0116.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 01-4.244 3.17 15.247 15.247 0 01-.383.219l-.022.012-.007.004-.003.001a.752.752 0 01-.704 0l-.003-.001z"/></svg>'
-ORG = {'@type': 'Organization', '@id': f'{SITE}/#wibeset', 'name': 'Wibeset', 'url': 'https://wibeset.ca'}
+ORG = {'@type': 'Organization', '@id': f'{SITE}/#wibeset', 'name': 'Wibeset', 'url': 'https://wibeset.ca',
+       'description': 'A small studio in Saguenay, Quebec, that builds web and mobile apps, including Dernier Verre.',
+       'address': {'@type': 'PostalAddress', 'addressLocality': 'Saguenay', 'addressRegion': 'QC', 'addressCountry': 'CA'}}
+ORG_REF = {'@type': 'Organization', '@id': ORG['@id'], 'name': ORG['name'], 'url': ORG['url']}
 
 def store_button(label, cls='pill'):
     """App Store button: a link once APP_STORE is set, a plain 'coming soon' pill before that."""
@@ -323,6 +377,8 @@ def up_for(path):
 def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex=False, base=None):
     """alt: {lang: path} — the same page in each language."""
     u = UI[lang]
+    if len(title) > 60 and title.endswith(' — Dernier Verre'):
+        title = title[:-len(' — Dernier Verre')]  # search results cut long titles: keep the words that say what the page is
     up = base if base is not None else up_for(path)
     theme = '#F6F2EA'
     style = ''
@@ -369,6 +425,7 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="{up}assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}assets/fonts/cormorant-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>{fonts(up)}{CSS}</style>
 {ld}</head>
 <body>
@@ -380,7 +437,7 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
     <nav class="main" aria-label="Sections">
       <a href="{home}cocktails/">{u['carte']}</a>
       <a href="{home}{GDIR[lang]}/">{u['nav_guides']}</a>
-      <a href="{home}#bar">{u['nav_bar']}</a>
+      <a href="{home}{BAR_SLUG[lang]}/">{u['nav_bar']}</a>
       <a href="{home}#faq">{u['faq_h2']}</a>
     </nav>
     {switch}
@@ -428,11 +485,12 @@ def foot(lang, up, scripts=('site.js',), current=None):
   <nav class="col pad foot-cols" aria-label="Footer">
     {col(u['carte'], [f'<li><a href="{home}cocktails/"{cur("list")}>{e(u["all_n_short"].format(n=N))}</a></li>',
                       f'<li><a href="{home}cocktails/{COLL["mocktails"]["slug"][lang]}/">{e(COLL["mocktails"][lang]["nav"])}</a></li>',
-                      f'<li><a href="{home}#bar">{u["nav_bar"]}</a></li>'])}
+                      f'<li><a href="{home}{BAR_SLUG[lang]}/"{cur("bar")}>{u["nav_bar"]}</a></li>'])}
     {col(u['nav_guides'], [f'<li><a href="{home}{GDIR[lang]}/"{cur("guides")}>{u["guides_all"]}</a></li>',
                            f'<li><a href="{home}{GDIR[lang]}/{GUIDE["home-bar"]["slug"][lang]}/">{e(GUIDE["home-bar"][lang]["nav"])}</a></li>',
                            f'<li><a href="{home}{GDIR[lang]}/{GUIDE["techniques"]["slug"][lang]}/">{e(GUIDE["techniques"][lang]["nav"])}</a></li>'])}
-    {col(u['foot_app'], [store, f'<li><a href="{home}{PAGES["support"][lang]}/"{cur("support")}>{u["nav_support"]}</a></li>',
+    {col(u['foot_app'], [store, f'<li><a href="{home}{PAGES["about"][lang]}/"{cur("about")}>{u["nav_about"]}</a></li>',
+                         f'<li><a href="{home}{PAGES["support"][lang]}/"{cur("support")}>{u["nav_support"]}</a></li>',
                          f'<li><a href="{home}{PAGES["privacy"][lang]}/"{cur("privacy")}>{u["nav_privacy"]}</a></li>'])}
     {col(u['foot_langs'], langs)}
   </nav>
@@ -492,7 +550,18 @@ def faq_ld(items, path, lang):
 BOTTLES = {'gin', 'vodka', 'rhumBlanc', 'rhumAmbre', 'cachaca', 'tequila', 'mezcal', 'bourbon', 'rye', 'scotch', 'cognac', 'pisco',
            'absinthe', 'tripleSec', 'campari', 'aperol', 'liqueurCafe', 'amaretto', 'chartreuse', 'marasquin', 'violette', 'cassis',
            'sureau', 'amaro', 'vermouthRouge', 'vermouthSec', 'champagne', 'angostura', 'orangeBitters', 'peychaud'}
-SAME_BOTTLE = {'prosecco': 'champagne'}  # any dry sparkling wine does for both
+SAME_BOTTLE = {'prosecco': 'champagne'}
+# Groups on the My bar page, in this order. Anything not listed is kitchen and mixers.
+CATEGORIES = {'spirits': {'gin', 'vodka', 'rhumBlanc', 'rhumAmbre', 'cachaca', 'tequila', 'mezcal', 'bourbon', 'rye', 'scotch', 'cognac', 'pisco',
+                          'absinthe', 'whiskeyIrlandais', 'irishWhiskey', 'brandy', 'rhumEpice'},
+              'liqueurs': {'tripleSec', 'campari', 'aperol', 'liqueurCafe', 'amaretto', 'chartreuse', 'marasquin', 'violette', 'cassis', 'sureau',
+                           'amaro', 'angostura', 'orangeBitters', 'peychaud'},
+              'wine': {'vermouthRouge', 'vermouthSec', 'prosecco', 'champagne', 'vinRouge', 'cava'},
+              'zero': {'ginSansAlcool', 'amerSansAlcool', 'mousseuxSansAlcool'}}
+CAT_ORDER = ('spirits', 'liqueurs', 'wine', 'zero', 'kitchen')
+def category(i):
+    return next((k for k, ids in CATEGORIES.items() if i in ids), 'kitchen')
+USED = sorted({m['id'] for r in recipes for m in r['ingredients']})  # any dry sparkling wine does for both
 def bar_ranking(steps=12):
     need = {r['id']: {SAME_BOTTLE.get(i['id'], i['id']) for i in r['ingredients'] if not i.get('optional')} & BOTTLES for r in recipes}
     have, ready, out = set(), {i for i, n in need.items() if not n}, []
@@ -596,7 +665,17 @@ HERO_TRIO = ('manhattan', 'negroni', 'french-75')  # the posters fanned out in t
 for lang in LANGS:
     for c in C[lang]: BY_BASE[lang].setdefault(c['base'], []).append(c)
 N = len(recipes)
-sitemap = []  # {lang: path} for each page
+N_FREE = sum(r['base'] == 'sansAlcool' for r in recipes)
+def counts(v):
+    """{N} and {N_free} in ui.json: the number of recipes and of alcohol-free ones, so the copy never goes stale."""
+    if isinstance(v, str): return v.replace('{N}', str(N)).replace('{N_free}', str(N_FREE))
+    if isinstance(v, list): return [counts(x) for x in v]
+    if isinstance(v, dict): return {k: counts(x) for k, x in v.items()}
+    return v
+UI = counts(UI)
+sitemap = []  # ({lang: path}, lastmod) for each page
+ALL_DATA = [p for p in LAST if p.startswith(('data/', 'src/'))]
+SITE_CHANGED = changed(*ALL_DATA) if ALL_DATA else TODAY
 LD_TEXT = {'en': {'cocktail': 'Cocktail', 'free': 'Mocktail', 'yield': '1 drink'},
            'fr': {'cocktail': 'Cocktail', 'free': 'Cocktail sans alcool', 'yield': '1 verre'},
            'es': {'cocktail': 'Cóctel', 'free': 'Cóctel sin alcohol', 'yield': '1 vaso'}}
@@ -612,6 +691,7 @@ for lang in LANGS:
         'cocktails': [{'id': c['id'], 'name': c['name'], 'tagline': c['tagline'], 'base': c['base'], 'color': c['color'],
                        'ing': [[m['id'], m.get('ml'), bool(m.get('optional'))] for m in c['ingredients']]} for c in C[lang]],
         'ingredients': d['ingredients'], 'base': L['base'], 'ui': u['js'],
+        'cat': {i: category(i) for i in USED},
     }
     if lang == 'en':  # the posters are the same in every language
         for i, r in enumerate(recipes):
@@ -632,22 +712,26 @@ for lang in LANGS:
     trio_html += f'      <figcaption class="kicker muted">{" · ".join(e(c["name"]) for c in trio)}</figcaption>'
     values = {**{k: v for k, v in u.items() if isinstance(v, str)},
               'lib_count': u['lib_count'].format(n=N), 'hero_browse': u['hero_browse'].format(n=N),
-              'n': str(N), 'n_free': str(sum(c['base'] == 'sansAlcool' for c in C[lang])),
+              'bar_slug': BAR_SLUG[lang], 'n': str(N), 'n_free': str(sum(c['base'] == 'sansAlcool' for c in C[lang])),
               'store_button': store_button(u['cta_download']), 'library': library, 'faq': faq, 'ads': ads(lang, up),
               'trio': trio_html}
     body = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], HOME)
-    app = {'@type': 'MobileApplication', '@id': f'{SITE}/#app', 'name': 'Dernier Verre', 'operatingSystem': 'iOS',
-           'applicationCategory': 'LifestyleApplication', 'description': u['home_desc'], 'image': f'{SITE}/assets/icons/icon-1024.png',
-           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'CAD'}, 'downloadUrl': APP_STORE, 'installUrl': APP_STORE, 'author': {'@id': ORG['@id']}, 'publisher': {'@id': ORG['@id']}}
+    # No aggregateRating: add one only from real App Store ratings, never estimated.
+    app = {'@type': 'MobileApplication', '@id': f'{SITE}/#app', 'name': 'Dernier Verre', 'alternateName': APP_STORE_NAME, 'operatingSystem': 'iOS',
+           'applicationCategory': 'LifestyleApplication', 'applicationSubCategory': 'Food & Drink', 'description': u['home_desc'],
+           'image': f'{SITE}/assets/icons/icon-1024.png', 'datePublished': APP_RELEASED, 'inLanguage': list(LANGS),
+           'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'CAD'}, 'downloadUrl': APP_STORE, 'installUrl': APP_STORE,
+           'sameAs': [APP_STORE] if APP_STORE else [], 'author': {'@id': ORG['@id']}, 'publisher': {'@id': ORG['@id']}}
     graph = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'WebSite', '@id': f'{SITE}/#website', 'url': SITE + '/', 'name': 'Dernier Verre', 'inLanguage': lang, 'publisher': {'@id': ORG['@id']}},
+        {'@type': 'WebSite', '@id': f'{SITE}/{P}#website', 'url': f'{SITE}/{P}', 'name': 'Dernier Verre', 'alternateName': u['site_alt'],
+         'inLanguage': lang, 'publisher': {'@id': ORG['@id']}, 'about': {'@id': f'{SITE}/#app'}},
         ORG, app,
         {'@type': 'FAQPage', 'url': SITE + path, 'inLanguage': lang, 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in u['faq']]},
     ]}
     write(f'{P}index.html', head(lang, u['home_title'], u['home_desc'], path, alt, [graph], image=f'{SITE}/assets/og/{lang}/home.jpg')
           + body + foot(lang, up, (f'data.{lang}.js', 'site.js', 'home.js')))
-    if lang == 'en': sitemap.append(alt)
+    if lang == 'en': sitemap.append((alt, SITE_CHANGED))
 
     # ---------- one page per cocktail ----------
     for i, c in enumerate(C[lang]):
@@ -658,19 +742,25 @@ for lang in LANGS:
         base, glass = L['base'][c['base']], L['glass'][c['glass']]
         prev, nxt = C[lang][i - 1], C[lang][(i + 1) % N]
         s1, s2 = summary(c, lang)
-        title = (u['recipe_title_free'] if c['base'] == 'sansAlcool' else u['recipe_title']).format(name=c['name'])
-        img_w, img_s = f'{SITE}/assets/og/{lang}/{c["id"]}.jpg', f'{SITE}/assets/og/{lang}/{c["id"]}-1x1.jpg'
+        free = c['base'] == 'sansAlcool'
+        named_free = free and re.search(r'sans alcool|sin alcohol|alcohol-free|virgin|zero|\b0 ?%', c['name'], re.I)
+        title = (u['recipe_title_named'] if named_free else u['recipe_title_free'] if free else u['recipe_title']).format(name=c['name'])
+        img_w = f'{SITE}/assets/og/{lang}/{c["id"]}.jpg'
+        # Recipe images show the drink: the poster illustration in the three ratios Google asks for (tools/images.py).
+        shots = [f'assets/og/recipe/{c["id"]}-{r}.jpg' for r in ('1x1', '4x3', '16x9')]
+        images = [f'{SITE}/{s}' for s in shots if (ROOT / s).exists()] or [f'{SITE}/assets/og/{lang}/{c["id"]}-1x1.jpg', img_w]
+        story_file = f'data/stories/{c["id"]}.json'
         recipe_ld = {
             '@context': 'https://schema.org', '@type': 'Recipe', 'name': c['name'], 'description': f'{s1} {c["description"]}',
-            'image': [img_s, img_w], 'url': SITE + path, 'inLanguage': lang,
-            'author': {'@type': 'Organization', 'name': 'Dernier Verre', 'url': SITE + '/'},
-            'publisher': ORG,
+            'image': images, 'url': SITE + path, 'inLanguage': lang,
+            'datePublished': created(story_file), 'dateModified': changed(story_file),
+            'author': ORG_REF, 'publisher': ORG_REF,
             'recipeCategory': LD_TEXT[lang]['free' if c['base'] == 'sansAlcool' else 'cocktail'],
             'keywords': ', '.join([base] + [L['flavors'][f] for f in c['flavors']] + [L['occasions'][o][1] for o in c['occasions']]),
             'recipeYield': LD_TEXT[lang]['yield'],
             'prepTime': PREP_TIME[c['difficulty']], 'cookTime': 'PT0M', 'totalTime': PREP_TIME[c['difficulty']],
-            'recipeIngredient': [f'{qty(m, lang)} {d["ingredients"][m["id"]]}' if ('ml' in m or 'count' in m) else f'{d["ingredients"][m["id"]]} — {qty(m, lang)}'
-                                 for m in c['ingredients']],
+            'recipeIngredient': [f'{qty(m, lang)} {d["ingredients"][m["id"]]}' if ('ml' in m or 'count' in m)
+                                 else f'{d["ingredients"][m["id"]]}, {qty(m, lang)[:1].lower()}{qty(m, lang)[1:]}' for m in c['ingredients']],
             'recipeInstructions': [{'@type': 'HowToStep', 'position': j, 'text': s} for j, s in enumerate(c['steps'], 1)],
         }
         bcoll = BASE_COLL.get(c['base'])
@@ -697,7 +787,9 @@ for lang in LANGS:
         same = [x for x in BY_BASE[lang][c['base']] if x is not c]
         if len(same) < 4:
             same += [x for x in C[lang][i + 1:] + C[lang][:i] if x not in same and x is not c][:4 - len(same)]
-        more_title = u['more_with'].format(base=base.lower() if lang == 'en' else base) if len(BY_BASE[lang][c['base']]) > 1 else u['also_like']
+        lower_first = lambda s: s if s[:2].isupper() else s[:1].lower() + s[1:]  # "Gin cocktails" → "gin cocktails", but not "IPA"
+        more_title = (u['more_coll'].format(nav=lower_first(bcoll[lang]['nav'])) if bcoll else
+                      u['more_with'].format(base=base.lower() if lang == 'en' else base)) if len(BY_BASE[lang][c['base']]) > 1 else u['also_like']
         gw = u['glass']
         story, story_faq = story_html(c, lang, u)
         page_ld = [recipe_ld, bc] + ([faq_ld(story_faq, path, lang)] if story_faq else [])
@@ -707,6 +799,10 @@ for lang in LANGS:
         crumb_coll = f'<span aria-hidden="true">/</span><a href="{home}cocktails/{bcoll["slug"][lang]}/">{e(bcoll[lang]["nav"])}</a>' if bcoll else ''
         app_inner = f'<p><em>{u["app_in"]}</em> {u["app_teaser"]}</p><span class="go">{APPLE} App Store →</span>'
         app_link = f'<a class="r-app" href="{APP_STORE}" data-appstore>{app_inner}</a>' if APP_STORE else f'<div class="r-app">{app_inner}</div>'
+        hn = lambda k: e(u[k].format(name=c['name'], a=a_an(c['name'])))
+        h1_suffix = (f'<span class="sr">: </span>{e(u["recipe_h1"][1:].strip())}' if u['recipe_h1'].startswith(':') else f' {e(u["recipe_h1"])}')
+        units = '<button type="button" data-unit="ml" aria-pressed="true">ml</button>' + (
+            '<button type="button" data-unit="cl" aria-pressed="false">cl</button>' if lang in COMMA else '') + '<button type="button" data-unit="oz" aria-pressed="false">oz</button>'
 
         page = head(lang, title, meta_desc(c, lang), path, alt, page_ld, None, img_w) + f'''
 <main class="recipe" id="top">
@@ -722,7 +818,7 @@ for lang in LANGS:
     </figure>
     <div class="r-main">
       <p class="kicker lined">{e(base)} · {e(glass)}</p>
-      <h1 class="poster r-title">{e(c["name"])}</h1>
+      <h1 class="poster r-title">{e(c["name"])}<span class="r-h1-s">{h1_suffix}</span></h1>
       <p class="r-tagline">{e(c["tagline"])}</p>
       <p class="r-answer">{e(s1)} {e(s2)}</p>
       <p class="r-desc">{e(c["description"])}</p>
@@ -732,7 +828,7 @@ for lang in LANGS:
 
       <section class="r-ing" aria-labelledby="ing-h">
         <div class="r-ing-head">
-          <h2 class="r-h2" id="ing-h">{u["ingredients"]}</h2>
+          <h2 class="r-h2" id="ing-h">{hn("ing_h2")}</h2>
           <div class="r-ctl">
             <div class="servings">
               <button type="button" class="circle" data-step="-1" aria-label="{u["fewer"]}">−</button>
@@ -740,19 +836,21 @@ for lang in LANGS:
               <button type="button" class="circle" data-step="1" aria-label="{u["more_glasses"]}">+</button>
             </div>
             <div class="seg" role="group" aria-label="{u["units"]}">
-              <button type="button" data-unit="ml" aria-pressed="true">ml</button><button type="button" data-unit="oz" aria-pressed="false">oz</button>
+              {units}
             </div>
           </div>
         </div>
         <ul class="ing-list">{ings}</ul>
         {garnish}
+        <p class="r-barlink"><a href="{home}{BAR_SLUG[lang]}/">{e(u["bar_link"])} →</a></p>
       </section>
 
       <section class="r-steps" aria-labelledby="steps-h">
-        <h2 class="r-h2" id="steps-h">{u["preparation"]}</h2>
+        <h2 class="r-h2" id="steps-h">{hn("steps_h2")}</h2>
         <ol class="step-list">{steps}</ol>
       </section>
       {app_link}
+      {practice_html(c, lang, u)}
       {links}
     </div>
   </div>
@@ -771,7 +869,7 @@ for lang in LANGS:
 </main>
 ''' + foot(lang, up, ('site.js', 'recipe.js'))
         write(f'{P}cocktails/{c["id"]}/index.html', page)
-        if lang == 'en': sitemap.append(alt)
+        if lang == 'en': sitemap.append((alt, changed(story_file)))
 
     # ---------- all recipes, grouped by spirit ----------
     path, alt = f'/{P}cocktails/', {l: f'/{PREFIX[l]}cocktails/' for l in LANGS}
@@ -804,7 +902,7 @@ for lang in LANGS:
   </section>
 </main>
 ''' + foot(lang, up, ('site.js', 'recipe.js'), current='list'))
-    if lang == 'en': sitemap.insert(1, alt)
+    if lang == 'en': sitemap.insert(1, (alt, SITE_CHANGED))
 
     # ---------- collections: /cocktails/<slug>/ ----------
     for x in COLLS:
@@ -816,7 +914,7 @@ for lang in LANGS:
         faq = t.get('faq', [])
         where = f'collection {x["key"]} ({lang})'
         item_list = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['h1'].rstrip('.'), 'description': t['desc'], 'url': SITE + path,
-                     'inLanguage': lang, 'isPartOf': {'@id': f'{SITE}/#website'}, 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(cs), 'itemListElement': [
+                     'inLanguage': lang, 'isPartOf': {'@id': f'{SITE}/{P}#website'}, 'mainEntity': {'@type': 'ItemList', 'name': t['h1'], 'numberOfItems': len(cs), 'itemListElement': [
                          {'@type': 'ListItem', 'position': j, 'url': f'{SITE}/{P}cocktails/{c["id"]}/', 'name': c['name']} for j, c in enumerate(cs, 1)]}}
         ld = [item_list, crumbs([(u['home'], f'/{P}'), (u['nav_recipes'], f'/{P}cocktails/'), (t['nav'], path)])] + ([faq_ld(faq, path, lang)] if faq else [])
         image = f'{SITE}/assets/og/{lang}/c-{x["key"]}.jpg' if (ROOT / f'assets/og/{lang}/c-{x["key"]}.jpg').exists() else f'{SITE}/assets/og/{lang}/cocktails.jpg'
@@ -841,7 +939,7 @@ for lang in LANGS:
   </section>
 </main>
 ''' + foot(lang, up))
-        if lang == 'en': sitemap.append(alt)
+        if lang == 'en': sitemap.append((alt, changed(f'data/collections/{x["key"]}.json')))
 
     # ---------- guides: /guides/<slug>/ ----------
     for x in GUIDES:
@@ -851,10 +949,11 @@ for lang in LANGS:
         home = up + P
         faq = t.get('faq', [])
         where = f'guide {x["key"]} ({lang})'
+        gfile = f'data/guides/{x["key"]}.json'
         hub = f'/{P}{GDIR[lang]}/'
         article = {'@context': 'https://schema.org', '@type': 'Article', 'headline': t['h1'].rstrip('.'), 'description': t['desc'], 'url': SITE + path,
-                   'inLanguage': lang, 'datePublished': x.get('published', TODAY), 'dateModified': x.get('modified', x.get('published', TODAY)),
-                   'author': ORG, 'publisher': ORG, 'isPartOf': {'@id': f'{SITE}/#website'},
+                   'inLanguage': lang, 'datePublished': x.get('published', created(gfile)), 'dateModified': max(x.get('published', ''), changed(gfile)),
+                   'author': ORG_REF, 'publisher': ORG_REF, 'isPartOf': {'@id': f'{SITE}/{P}#website'},
                    'image': f'{SITE}/assets/og/{lang}/g-{x["key"]}.jpg' if (ROOT / f'assets/og/{lang}/g-{x["key"]}.jpg').exists() else f'{SITE}/assets/og/{lang}/home.jpg'}
         ld = [article, crumbs([(u['home'], f'/{P}'), (u['nav_guides'], hub), (t['nav'], path)])] + ([faq_ld(faq, path, lang)] if faq else [])
         kicker = u['compare_kicker'] if x['group'] == 'compare' else u['guide_kicker']
@@ -876,7 +975,7 @@ for lang in LANGS:
   </section>
 </main>
 ''' + foot(lang, up, current=None))
-        if lang == 'en': sitemap.append(alt)
+        if lang == 'en': sitemap.append((alt, changed(gfile)))
 
     # ---------- guides hub: /guides/ ----------
     alt = {l: f'/{PREFIX[l]}{GDIR[l]}/' for l in LANGS}
@@ -902,22 +1001,27 @@ for lang in LANGS:
   </section>
 </main>
 ''' + foot(lang, up, current='guides'))
-    if lang == 'en': sitemap.append(alt)
+    if lang == 'en': sitemap.append((alt, changed(*[f'data/guides/{x["key"]}.json' for x in GUIDES])))
 
-    # ---------- privacy policy and support ----------
+    # ---------- privacy policy, support, about ----------
     for page, slugs in PAGES.items():
         alt = {l: f'/{PREFIX[l]}{slugs[l]}/' for l in LANGS}
         path = alt[lang]
         up = up_for(path)
         home = up + P
         faq = faq_items(u['support_faq'])
-        values = {'faq': f'<div class="faq">\n{faq}\n</div>', 'privacy': f'{home}{PAGES["privacy"][lang]}/'}
-        body = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], (ROOT / f'src/{page}.{lang}.html').read_text())
+        values = {'faq': f'<div class="faq">\n{faq}\n</div>', 'privacy': f'{home}{PAGES["privacy"][lang]}/', 'support': f'{home}{PAGES["support"][lang]}/',
+                  'recipes': f'{home}cocktails/', 'n': str(N), 'n_free': str(N_FREE), 'store': APP_STORE or f'{home}'}
+        src = f'src/{page}.{lang}.html'
+        body = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], (ROOT / src).read_text())
         updated = f'<p class="kicker doc-updated">{u["updated"].format(date=u["updated_date"])}</p>' if page == 'privacy' else ''
         ld = [crumbs([(u['home'], f'/{P}'), (u[f'{page}_h1'], path)])]
         if page == 'support':
             ld.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'url': SITE + path, 'inLanguage': lang, 'mainEntity': [
                 {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in u['support_faq']]})
+        if page == 'about':
+            ld.append({'@context': 'https://schema.org', '@type': 'AboutPage', 'url': SITE + path, 'inLanguage': lang, 'name': u['about_h1'],
+                       'isPartOf': {'@id': f'{SITE}/{P}#website'}, 'about': ORG, 'dateModified': changed(src)})
         write(f'{P}{slugs[lang]}/index.html', head(lang, u[f'{page}_title'], u[f'{page}_desc'], path, alt, ld) + f'''
 <main id="top">
   <section class="col pad r-hero">
@@ -928,7 +1032,41 @@ for lang in LANGS:
 {body}  </article>
 </main>
 ''' + foot(lang, up, current=page))
-        if lang == 'en': sitemap.append(alt)
+        if lang == 'en': sitemap.append((alt, changed(*[f'src/{page}.{l}.html' for l in LANGS])))
+
+    # ---------- My bar: "what can I make with what I have?" (assets/bar.js runs the tool) ----------
+    alt = {l: f'/{PREFIX[l]}{BAR_SLUG[l]}/' for l in LANGS}
+    path = alt[lang]
+    up = up_for(path)
+    home = up + P
+    where = f'my bar ({lang})'
+    faq = [(q, fill(a, lang, home, where)) for q, a in u['mybar_faq']]
+    app_ld = {'@context': 'https://schema.org', '@type': 'WebApplication', 'name': u['mybar_h1'], 'url': SITE + path, 'inLanguage': lang,
+              'applicationCategory': 'LifestyleApplication', 'operatingSystem': 'Any (web browser)', 'browserRequirements': 'Requires JavaScript',
+              'description': u['mybar_desc'], 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'CAD'},
+              'isPartOf': {'@id': f'{SITE}/{P}#website'}, 'publisher': ORG_REF}
+    ld = [app_ld, crumbs([(u['home'], f'/{P}'), (u['nav_bar'], path)]), faq_ld(faq, path, lang)]
+    write(f'{P}{BAR_SLUG[lang]}/index.html', head(lang, u['mybar_title'], u['mybar_desc'], path, alt, ld) + f'''
+<main id="top">
+  <section class="col pad r-hero">
+    <p class="kicker">{u["mybar_kicker"].format(n=N)}</p>
+    <h1 class="poster r-title c-title">{u["mybar_h1"]}</h1>
+    <p class="lead c-lead">{u["mybar_lead"]}</p>
+  </section>
+  <section class="col pad" aria-label="{u["nav_bar"]}">
+    <div class="bar-grid bar-full">
+      <div class="bar-pick" id="bar-pick"><noscript><p class="body">{u["mybar_noscript"]}</p></noscript></div>
+      <div class="bar-out" id="bar-out" aria-live="polite"></div>
+    </div>
+  </section>
+  <article class="col pad doc c-doc">
+{fill(u["mybar_body"], lang, home, where)}
+<h2>{u["faq_h2"]}</h2>
+{faq_html(faq)}
+  </article>
+{app_box(lang)}</main>
+''' + foot(lang, up, (f'data.{lang}.js', 'site.js', 'bar.js'), current='bar'))
+    if lang == 'en': sitemap.append((alt, changed('data/ui.json')))
 
 # ---------- 404 (one page for every language; served for any missing URL, so root-absolute links) ----------
 en = UI['en']
@@ -944,11 +1082,11 @@ write('404.html', head('en', en['nf_title'], en['nf_desc'], '/404.html', {l: f'/
 ''' + foot('en', '/'))
 
 # ---------- sitemap with language alternates ----------
-def url(alt, loc):
+def url(alt, loc, lastmod):
     alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{p}"/>' for l, p in [*alt.items(), ('x-default', alt['en'])])
-    return f'  <url><loc>{SITE}{loc}</loc><lastmod>{TODAY}</lastmod>{alts}</url>\n'
+    return f'  <url><loc>{SITE}{loc}</loc><lastmod>{lastmod}</lastmod>{alts}</url>\n'
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-      + ''.join(url(alt, alt[l]) for alt in sitemap for l in LANGS) + '</urlset>\n')
+      + ''.join(url(alt, alt[l], mod) for alt, mod in sitemap for l in LANGS) + '</urlset>\n')
 
 # ---------- llms.txt: a plain summary for answer engines ----------
 lines = ['# Dernier Verre', '', f'> {en["home_desc"]}', '',
@@ -956,7 +1094,9 @@ lines = ['# Dernier Verre', '', f'> {en["home_desc"]}', '',
          f'and contains {N} cocktail recipes with exact measures in ml or oz, scalable from 1 to 12 glasses. '
          'Tick the ingredients you own and the app shows what you can make.', '',
          '## Pages', f'- [Home]({SITE}/): what the app does, FAQ',
-         f'- [All {N} cocktail recipes]({SITE}/cocktails/)', f'- [Cocktail guides]({SITE}/guides/)', f'- [Support]({SITE}/support/): contact and help with the app',
+         f'- [All {N} cocktail recipes]({SITE}/cocktails/)', f'- [Cocktail guides]({SITE}/guides/)',
+         f'- [What cocktail can I make with what I have?]({SITE}/{BAR_SLUG["en"]}/): tick your bottles, see what you can make and what is one ingredient away',
+         f'- [About]({SITE}/about/): who makes Dernier Verre and where the recipes come from', f'- [Support]({SITE}/support/): contact and help with the app',
          f'- [Privacy policy]({SITE}/privacy/): no account, no network, your bar stays on your iPhone',
          f'- [Version française]({SITE}/fr/)', f'- [Versión en español]({SITE}/es/)', '',
          '## FAQ'] + [f'- **{q}** {a}' for q, a in en['faq']] + ['', '## Collections'] + [

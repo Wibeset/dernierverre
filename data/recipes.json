@@ -559,6 +559,58 @@
   "garnish": null
  },
  {
+  "id": "cidre-chaud-sans-alcool",
+  "name": "Cidre chaud sans alcool",
+  "tagline": "Jus de pomme, cannelle et orange, chauffés doucement",
+  "base": "sansAlcool",
+  "flavors": [
+   "epice",
+   "fruite",
+   "sucre"
+  ],
+  "occasions": [
+   "cosy",
+   "fete"
+  ],
+  "strength": "sansAlcool",
+  "difficulty": "facile",
+  "method": "casserole",
+  "glass": "tasse",
+  "color": "#C9782E",
+  "ingredients": [
+   {
+    "id": "jusPomme",
+    "ml": 200.0
+   },
+   {
+    "id": "cannelle",
+    "count": 1.0,
+    "unit": "bâton"
+   },
+   {
+    "id": "girofle",
+    "count": 3.0,
+    "unit": "clou"
+   },
+   {
+    "id": "orange",
+    "count": 1.0,
+    "unit": "tranche"
+   },
+   {
+    "id": "erable",
+    "ml": 10.0,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Mettre le jus de pomme, les épices et l'orange dans une casserole.",
+   "Chauffer à feu doux une dizaine de minutes, sans faire bouillir.",
+   "Filtrer dans une tasse et sucrer au sirop d'érable au goût."
+  ],
+  "garnish": "Bâton de cannelle et tranche d'orange"
+ },
+ {
   "id": "clover-club",
   "name": "Clover Club",
   "tagline": "Framboise et citron, mousse soyeuse",
@@ -1224,6 +1276,62 @@
   "original": "gin-tonic"
  },
  {
+  "id": "hot-toddy",
+  "name": "Hot toddy",
+  "tagline": "Whisky, miel et citron, servi fumant",
+  "base": "whisky",
+  "flavors": [
+   "epice",
+   "agrumes",
+   "sucre"
+  ],
+  "occasions": [
+   "cosy",
+   "digestif"
+  ],
+  "strength": "leger",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "tasse",
+  "color": "#C8862F",
+  "ingredients": [
+   {
+    "id": "scotch",
+    "ml": 45.0
+   },
+   {
+    "id": "miel",
+    "ml": 20.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 15.0
+   },
+   {
+    "id": "eauChaude",
+    "ml": 120.0
+   },
+   {
+    "id": "cannelle",
+    "count": 1.0,
+    "unit": "bâton",
+    "optional": true
+   },
+   {
+    "id": "girofle",
+    "count": 3.0,
+    "unit": "clou",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Réchauffer la tasse avec de l'eau bouillante, puis la vider.",
+   "Verser le whisky, le sirop de miel et le jus de citron.",
+   "Compléter d'eau chaude, ajouter les épices et remuer."
+  ],
+  "garnish": "Roue de citron et bâton de cannelle"
+ },
+ {
   "id": "hugo-sans-alcool",
   "name": "Hugo sans alcool",
   "tagline": "Sureau, menthe et bulles, sans alcool",
@@ -1313,6 +1421,51 @@
   "garnish": "Menthe et roue de lime"
  },
  {
+  "id": "irish-coffee",
+  "name": "Irish coffee",
+  "tagline": "Café chaud, whiskey irlandais et crème froide sur le dessus",
+  "base": "whisky",
+  "flavors": [
+   "cremeux",
+   "sucre"
+  ],
+  "occasions": [
+   "cosy",
+   "digestif"
+  ],
+  "strength": "leger",
+  "difficulty": "moyen",
+  "method": "construit",
+  "glass": "tasse",
+  "color": "#3A2416",
+  "ingredients": [
+   {
+    "id": "whiskeyIrlandais",
+    "ml": 40.0
+   },
+   {
+    "id": "cafe",
+    "ml": 120.0
+   },
+   {
+    "id": "sucre",
+    "count": 2.0,
+    "unit": "c. à thé"
+   },
+   {
+    "id": "creme35",
+    "ml": 45.0
+   }
+  ],
+  "steps": [
+   "Réchauffer le verre avec de l'eau bouillante, puis le vider.",
+   "Dissoudre le sucre dans le café chaud, puis ajouter le whiskey.",
+   "Fouetter la crème juste assez pour qu'elle épaississe sans tenir de pics.",
+   "La verser sur le dos d'une cuillère pour qu'elle flotte, sans remuer."
+  ],
+  "garnish": null
+ },
+ {
   "id": "kir-royal",
   "name": "Kir royal",
   "tagline": "Cassis et champagne, l'apéro à la française",
@@ -1382,6 +1535,59 @@
   "original": "kir-royal"
  },
  {
+  "id": "lait-de-poule",
+  "name": "Lait de poule",
+  "tagline": "Œuf, lait, rhum et cognac, avec de la muscade",
+  "base": "brandy",
+  "flavors": [
+   "cremeux",
+   "sucre",
+   "epice"
+  ],
+  "occasions": [
+   "cosy",
+   "fete"
+  ],
+  "strength": "leger",
+  "difficulty": "moyen",
+  "method": "shaker",
+  "glass": "tasse",
+  "color": "#F3E6C4",
+  "ingredients": [
+   {
+    "id": "cognac",
+    "ml": 30.0
+   },
+   {
+    "id": "rhumAmbre",
+    "ml": 15.0
+   },
+   {
+    "id": "oeuf",
+    "count": 1.0,
+    "unit": "œuf"
+   },
+   {
+    "id": "sirop",
+    "ml": 15.0
+   },
+   {
+    "id": "lait",
+    "ml": 60.0
+   },
+   {
+    "id": "creme",
+    "ml": 30.0
+   }
+  ],
+  "steps": [
+   "Secouer tous les ingrédients sans glace 15 s pour bien battre l'œuf.",
+   "Ajouter de la glace et secouer encore 15 s.",
+   "Filtrer dans une tasse ou un petit verre, sans glace."
+  ],
+  "garnish": "Muscade fraîchement râpée"
+ },
+ {
   "id": "last-word",
   "name": "Last Word",
   "tagline": "Herbacé et intense, à parts égales",
@@ -1422,6 +1628,53 @@
    "Filtrer dans une coupe froide."
   ],
   "garnish": "Cerise au marasquin"
+ },
+ {
+  "id": "lemon-drop",
+  "name": "Lemon drop",
+  "tagline": "Vodka, citron et bord sucré, comme le bonbon",
+  "base": "vodka",
+  "flavors": [
+   "agrumes",
+   "sucre"
+  ],
+  "occasions": [
+   "fete",
+   "apero"
+  ],
+  "strength": "moyen",
+  "difficulty": "facile",
+  "method": "shaker",
+  "glass": "martini",
+  "color": "#F6E27F",
+  "ingredients": [
+   {
+    "id": "vodka",
+    "ml": 45.0
+   },
+   {
+    "id": "tripleSec",
+    "ml": 15.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 25.0
+   },
+   {
+    "id": "sirop",
+    "ml": 15.0
+   },
+   {
+    "id": "sucre",
+    "text": "Pour givrer le verre"
+   }
+  ],
+  "steps": [
+   "Givrer le bord du verre au sucre.",
+   "Secouer avec de la glace.",
+   "Filtrer dans le verre bien froid."
+  ],
+  "garnish": "Zeste de citron"
  },
  {
   "id": "limonade-concombre",
@@ -1471,6 +1724,64 @@
    "Filtrer sur glace et compléter d'eau gazeuse."
   ],
   "garnish": "Ruban de concombre"
+ },
+ {
+  "id": "long-island-iced-tea",
+  "name": "Long Island iced tea",
+  "tagline": "Cinq alcools, un trait de cola et pas une goutte de thé",
+  "base": "vodka",
+  "flavors": [
+   "agrumes",
+   "sucre"
+  ],
+  "occasions": [
+   "fete"
+  ],
+  "strength": "fort",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "highball",
+  "color": "#A0612F",
+  "ingredients": [
+   {
+    "id": "vodka",
+    "ml": 15.0
+   },
+   {
+    "id": "gin",
+    "ml": 15.0
+   },
+   {
+    "id": "rhumBlanc",
+    "ml": 15.0
+   },
+   {
+    "id": "tequila",
+    "ml": 15.0
+   },
+   {
+    "id": "tripleSec",
+    "ml": 15.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 25.0
+   },
+   {
+    "id": "sirop",
+    "ml": 20.0
+   },
+   {
+    "id": "cola",
+    "top": true
+   }
+  ],
+  "steps": [
+   "Remplir un verre highball de glace.",
+   "Verser les cinq alcools, le jus de citron et le sirop, puis remuer.",
+   "Compléter d'un peu de cola, juste assez pour colorer."
+  ],
+  "garnish": "Quartier de citron"
  },
  {
   "id": "mai-tai",
@@ -1647,6 +1958,56 @@
   "original": "margarita"
  },
  {
+  "id": "margarita-epicee",
+  "name": "Margarita épicée",
+  "tagline": "Tequila, lime et jalapeño, avec du piquant",
+  "base": "tequila",
+  "flavors": [
+   "epice",
+   "agrumes"
+  ],
+  "occasions": [
+   "fete",
+   "terrasse"
+  ],
+  "strength": "moyen",
+  "difficulty": "facile",
+  "method": "shaker",
+  "glass": "rocks",
+  "color": "#C5DD6A",
+  "ingredients": [
+   {
+    "id": "tequila",
+    "ml": 50.0
+   },
+   {
+    "id": "jusLime",
+    "ml": 25.0
+   },
+   {
+    "id": "agave",
+    "ml": 15.0
+   },
+   {
+    "id": "jalapeno",
+    "count": 2.0,
+    "unit": "tranche"
+   },
+   {
+    "id": "sel",
+    "text": "Pour givrer le verre",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Givrer la moitié du bord du verre au sel (facultatif).",
+   "Piler doucement le jalapeño avec le sirop d'agave dans le shaker.",
+   "Ajouter la tequila, le jus de lime et de la glace, puis secouer.",
+   "Double filtrer sur glace fraîche."
+  ],
+  "garnish": "Tranche de jalapeño et roue de lime"
+ },
+ {
   "id": "mimosa",
   "name": "Mimosa",
   "tagline": "Bulles et jus d'orange pour le brunch",
@@ -1712,6 +2073,47 @@
   ],
   "garnish": null,
   "original": "mimosa"
+ },
+ {
+  "id": "mint-julep",
+  "name": "Mint julep",
+  "tagline": "Bourbon, menthe et glace pilée, le verre du Kentucky Derby",
+  "base": "whisky",
+  "flavors": [
+   "herbace",
+   "sec",
+   "sucre"
+  ],
+  "occasions": [
+   "terrasse",
+   "apero"
+  ],
+  "strength": "fort",
+  "difficulty": "facile",
+  "method": "pile",
+  "glass": "rocks",
+  "color": "#BF8A3E",
+  "ingredients": [
+   {
+    "id": "bourbon",
+    "ml": 60.0
+   },
+   {
+    "id": "sirop",
+    "ml": 15.0
+   },
+   {
+    "id": "menthe",
+    "count": 8.0,
+    "unit": "feuille"
+   }
+  ],
+  "steps": [
+   "Presser doucement la menthe avec le sirop au fond du verre.",
+   "Ajouter le bourbon et remplir de glace pilée.",
+   "Remuer jusqu'à ce que le verre se couvre de givre, puis ajouter de la glace pilée en dôme."
+  ],
+  "garnish": "Gros bouquet de menthe"
  },
  {
   "id": "mojito",
@@ -1927,6 +2329,45 @@
    "Filtrer dans un verre old fashioned sur un gros glaçon."
   ],
   "garnish": "Zeste d'orange"
+ },
+ {
+  "id": "negroni-sbagliato",
+  "name": "Negroni sbagliato",
+  "tagline": "Le negroni « raté », avec du prosecco à la place du gin",
+  "base": "aperitif",
+  "flavors": [
+   "amer",
+   "petillant"
+  ],
+  "occasions": [
+   "apero",
+   "fete"
+  ],
+  "strength": "leger",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "rocks",
+  "color": "#D2452F",
+  "ingredients": [
+   {
+    "id": "campari",
+    "ml": 30.0
+   },
+   {
+    "id": "vermouthRouge",
+    "ml": 30.0
+   },
+   {
+    "id": "prosecco",
+    "ml": 60.0
+   }
+  ],
+  "steps": [
+   "Remplir le verre de glace.",
+   "Verser le Campari et le vermouth, puis remuer.",
+   "Compléter de prosecco et remuer une seule fois, doucement."
+  ],
+  "garnish": "Tranche d'orange"
  },
  {
   "id": "oaxaca-old-fashioned",
@@ -2304,7 +2745,7 @@
     "ml": 50.0
    },
    {
-    "id": "cremeCoco",
+    "id": "cremeCocoSucree",
     "ml": 30.0
    },
    {
@@ -2314,7 +2755,7 @@
   ],
   "steps": [
    "Passer au mélangeur avec une tasse de glace jusqu'à consistance lisse.",
-   "Verser dans un grand verre."
+   "Verser dans un verre tiki."
   ],
   "garnish": "Morceau d'ananas et cerise"
  },
@@ -2338,7 +2779,7 @@
   "color": "#FFF4D0",
   "ingredients": [
    {
-    "id": "cremeCoco",
+    "id": "cremeCocoSucree",
     "ml": 45.0
    },
    {
@@ -2353,7 +2794,7 @@
   ],
   "steps": [
    "Passer au mélangeur avec une tasse de glace.",
-   "Verser dans un grand verre."
+   "Verser dans un verre tiki."
   ],
   "garnish": "Morceau d'ananas",
   "original": "pina-colada"
@@ -2454,6 +2895,63 @@
   ],
   "garnish": "Demi fruit de la passion",
   "original": "pornstar-martini"
+ },
+ {
+  "id": "sangria",
+  "name": "Sangria",
+  "tagline": "Vin rouge, orange et un peu de brandy, à faire en pichet",
+  "base": "vin",
+  "flavors": [
+   "fruite",
+   "sucre"
+  ],
+  "occasions": [
+   "terrasse",
+   "fete"
+  ],
+  "strength": "leger",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "vin",
+  "color": "#9B1B30",
+  "ingredients": [
+   {
+    "id": "vinRouge",
+    "ml": 90.0
+   },
+   {
+    "id": "cognac",
+    "ml": 15.0
+   },
+   {
+    "id": "tripleSec",
+    "ml": 15.0
+   },
+   {
+    "id": "jusOrange",
+    "ml": 30.0
+   },
+   {
+    "id": "sirop",
+    "ml": 10.0
+   },
+   {
+    "id": "orange",
+    "count": 1.0,
+    "unit": "tranche"
+   },
+   {
+    "id": "soda",
+    "ml": 30.0,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Dans un pichet, mélanger le vin, le cognac, le triple sec, le jus d'orange et le sirop.",
+   "Ajouter les tranches d'orange coupées en deux et laisser au frigo au moins 2 heures.",
+   "Servir dans des verres remplis de glace et compléter d'un trait d'eau gazeuse."
+  ],
+  "garnish": "Tranche d'orange"
  },
  {
   "id": "sazerac",
@@ -2664,6 +3162,49 @@
   "original": "aperol-spritz"
  },
  {
+  "id": "tom-collins",
+  "name": "Tom Collins",
+  "tagline": "Gin, citron et eau gazeuse, servi bien long",
+  "base": "gin",
+  "flavors": [
+   "agrumes",
+   "petillant"
+  ],
+  "occasions": [
+   "terrasse",
+   "apero"
+  ],
+  "strength": "leger",
+  "difficulty": "facile",
+  "method": "construit",
+  "glass": "highball",
+  "color": "#F2F0CF",
+  "ingredients": [
+   {
+    "id": "gin",
+    "ml": 50.0
+   },
+   {
+    "id": "jusCitron",
+    "ml": 25.0
+   },
+   {
+    "id": "sirop",
+    "ml": 15.0
+   },
+   {
+    "id": "soda",
+    "top": true
+   }
+  ],
+  "steps": [
+   "Remplir un verre highball de glace.",
+   "Verser le gin, le jus de citron et le sirop, puis remuer.",
+   "Compléter d'eau gazeuse et remuer une fois."
+  ],
+  "garnish": "Tranche de citron et cerise"
+ },
+ {
   "id": "tommys-margarita",
   "name": "Tommy's margarita",
   "tagline": "La margarita moderne à l'agave",
@@ -2698,6 +3239,63 @@
    "Filtrer sur glace fraîche."
   ],
   "garnish": "Quartier de lime"
+ },
+ {
+  "id": "vin-chaud",
+  "name": "Vin chaud",
+  "tagline": "Vin rouge, orange et épices, chauffés doucement",
+  "base": "vin",
+  "flavors": [
+   "epice",
+   "fruite",
+   "sucre"
+  ],
+  "occasions": [
+   "cosy",
+   "fete"
+  ],
+  "strength": "leger",
+  "difficulty": "facile",
+  "method": "casserole",
+  "glass": "tasse",
+  "color": "#7B1E2B",
+  "ingredients": [
+   {
+    "id": "vinRouge",
+    "ml": 150.0
+   },
+   {
+    "id": "sucre",
+    "count": 2.0,
+    "unit": "c. à thé"
+   },
+   {
+    "id": "orange",
+    "count": 2.0,
+    "unit": "tranche"
+   },
+   {
+    "id": "cannelle",
+    "count": 1.0,
+    "unit": "bâton"
+   },
+   {
+    "id": "girofle",
+    "count": 2.0,
+    "unit": "clou"
+   },
+   {
+    "id": "cognac",
+    "ml": 15.0,
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Mettre le vin, le sucre, l'orange et les épices dans une casserole.",
+   "Chauffer à feu doux une dizaine de minutes, sans jamais laisser bouillir.",
+   "Ajouter le cognac hors du feu, puis verser dans une tasse."
+  ],
+  "garnish": "Tranche d'orange et bâton de cannelle"
  },
  {
   "id": "whisky-sour",

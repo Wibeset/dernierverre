@@ -24,6 +24,29 @@
     "Can I make a Gin and Tonic without non-alcoholic gin?",
     "Yes. A simpler alcohol-free version is tonic over ice with lime, cucumber or a few juniper berries. It lacks the botanical depth that a non-alcoholic gin brings."
    ]
+  ],
+  "variations": [
+   [
+    "Spanish-style copa",
+    "Served in a balloon glass with lots of ice, a few juniper berries and a strip of citrus peel. More aromatic, which makes up for the lighter body."
+   ],
+   [
+    "Tonic and juniper",
+    "No non-alcoholic gin at all: tonic over ice with a few lightly crushed juniper berries and a lime wedge. Simpler and more bitter."
+   ],
+   [
+    "With a light tonic",
+    "A low-sugar or light tonic in place of regular. Drier and more bitter, closer to a real G&T."
+   ]
+  ],
+  "tips": [
+   "Keep the ratio at 1 to 3, 50 ml to 150 ml. Non-alcoholic gins are thinner than gin, and at 1 to 4 the tonic takes over completely.",
+   "Fill the glass to the top with ice and chill the tonic too. There is no alcohol to hide a lukewarm drink.",
+   "Match the garnish to the bottle: lime or cucumber for a citrus or green one, orange peel or a few pink peppercorns for a spiced one."
+  ],
+  "sources": [
+   "Kim Walker and Mark Nesbitt, Just the Tonic: A Natural History of Tonic Water (2019)",
+   "Seedlip, “Our Story” (company history)"
   ]
  },
  "fr": {
@@ -51,6 +74,29 @@
     "Peut-on faire un Gin tonic sans alcool sans gin sans alcool?",
     "Oui. Une version plus simple consiste à verser du tonic sur glace avec de la lime, du concombre ou quelques baies de genièvre. Il lui manque toutefois la profondeur aromatique d’un gin sans alcool."
    ]
+  ],
+  "variations": [
+   [
+    "À l’espagnole, en verre ballon",
+    "Servi dans un verre ballon avec beaucoup de glace, quelques baies de genièvre et un zeste d’agrume. Plus parfumé, ce qui compense un corps plus léger."
+   ],
+   [
+    "Tonic et genièvre",
+    "Sans gin sans alcool : du tonic sur glace avec quelques baies de genièvre légèrement écrasées et un quartier de lime. Plus simple et plus amer."
+   ],
+   [
+    "Avec un tonic léger",
+    "Un tonic peu sucré ou léger au lieu du tonic ordinaire. Plus sec et plus amer, plus proche d’un vrai gin tonic."
+   ]
+  ],
+  "tips": [
+   "Gardez une proportion de 1 pour 3, soit 50 ml pour 150 ml. Les gins sans alcool ont moins de corps que le gin, et à 1 pour 4 le tonic prend toute la place.",
+   "Remplissez le verre de glace jusqu’en haut et refroidissez aussi le tonic. Il n’y a pas d’alcool pour masquer un verre tiède.",
+   "Accordez la garniture à la bouteille : lime ou concombre pour un gin sans alcool agrumé ou végétal, zeste d’orange ou quelques baies roses pour un plus épicé."
+  ],
+  "sources": [
+   "Kim Walker et Mark Nesbitt, Just the Tonic: A Natural History of Tonic Water (2019)",
+   "Seedlip, « Our Story » (histoire de l’entreprise)"
   ]
  },
  "es": {
@@ -78,6 +124,29 @@
     "¿Se puede hacer un Gin tonic sin alcohol sin ginebra sin alcohol?",
     "Sí. Una versión más sencilla es tónica con hielo y lima, pepino o unas bayas de enebro. Le falta la profundidad botánica que aporta una ginebra sin alcohol."
    ]
+  ],
+  "variations": [
+   [
+    "En copa de balón, a la española",
+    "En copa de balón con mucho hielo, unas bayas de enebro y una tira de piel de cítrico. Más aromático, lo que compensa un cuerpo más ligero."
+   ],
+   [
+    "Tónica y enebro",
+    "Sin ginebra sin alcohol: tónica con hielo, unas bayas de enebro ligeramente machacadas y una cuña de lima. Más sencillo y más amargo."
+   ],
+   [
+    "Con tónica ligera",
+    "Una tónica baja en azúcar o light en lugar de la normal. Más seca y amarga, más cerca de un gin tonic de verdad."
+   ]
+  ],
+  "tips": [
+   "Mantén la proporción de 1 a 3, 50 ml por 150 ml. Las ginebras sin alcohol tienen menos cuerpo que la ginebra, y a 1 por 4 la tónica se lo come todo.",
+   "Llena el vaso de hielo hasta arriba y enfría también la tónica. No hay alcohol que disimule una bebida tibia.",
+   "Elige la guarnición según la botella: lima o pepino para una cítrica o vegetal, piel de naranja o unas bayas de pimienta rosa para una más especiada."
+  ],
+  "sources": [
+   "Kim Walker y Mark Nesbitt, Just the Tonic: A Natural History of Tonic Water (2019)",
+   "Seedlip, «Our Story» (historia de la empresa)"
   ]
  }
 }
