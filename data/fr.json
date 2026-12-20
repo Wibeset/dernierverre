@@ -1,6 +1,6 @@
 {
  "labels": {
-  "base": {"gin": "Gin", "vodka": "Vodka", "rhum": "Rhum", "tequila": "Tequila", "whisky": "Whisky", "brandy": "Cognac & pisco", "aperitif": "Apéritifs", "bulles": "Bulles", "vin": "Vin", "liqueur": "Liqueurs", "sansAlcool": "Sans alcool"},
+  "base": {"gin": "Gin", "vodka": "Vodka", "rhum": "Rhum", "tequila": "Tequila & mezcal", "whisky": "Whisky", "brandy": "Brandy & pisco", "aperitif": "Apéritifs", "bulles": "Bulles", "vin": "Vin", "liqueur": "Liqueurs", "sansAlcool": "Sans alcool"},
   "flavors": {"agrumes": "Agrumes", "fruite": "Fruité", "sucre": "Sucré", "amer": "Amer", "herbace": "Frais & herbacé", "epice": "Épicé", "cremeux": "Crémeux", "sec": "Sec & corsé", "petillant": "Pétillant", "tropical": "Tropical"},
   "occasions": {"apero": ["🫒", "Apéro"], "brunch": ["🥐", "Brunch"], "terrasse": ["☀️", "Terrasse"], "fete": ["🎉", "Fête"], "cosy": ["🔥", "Soirée cosy"], "digestif": ["🌙", "Digestif"]},
   "strength": {"sansAlcool": "Sans alcool", "leger": "Léger", "moyen": "Moyen", "fort": "Corsé"},
