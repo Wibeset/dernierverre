@@ -453,6 +453,7 @@ footer.site { margin-top: 96px; background: var(--foot); border-top: 1px solid v
 .r-group .r-more-head h2 { font-size: clamp(30px, 4vw, 44px); }
 .jump { display: flex; flex-wrap: wrap; gap: 8px; }
 .c-h2 { font-size: clamp(32px, 4vw, 48px); margin: 0 0 22px; }
+.c-long { margin-top: clamp(48px, 6vw, 72px); }
 .c-explore { padding-top: 90px; display: flex; flex-direction: column; gap: 22px; }
 .c-explore .c-h2 { margin: 0 0 4px; }
 .c-doc { padding-top: 72px; }

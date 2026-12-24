@@ -13,7 +13,8 @@ Static HTML in English (`/`), French (`/fr/`) and Spanish (`/es/`), hosted on Gi
 | `data/en.json` | English recipe copy (names, taglines, descriptions, steps, garnishes) and labels |
 | `data/fr.json` | French descriptions and labels |
 | `data/es.json` | Spanish recipe copy, ingredients and labels. Names, taglines, steps, garnishes, ingredients and labels come from the app's `Recipes.xcstrings` / `Localizable.xcstrings`; descriptions are web-only |
-| `data/collections/<key>.json` | Collection pages (`/cocktails/<slug>/`): which recipes (`match`), slug and copy per language, FAQ. `{n}` is the recipe count |
+| `data/collections/<key>.json` | Collection pages (`/cocktails/<slug>/`): which recipes (`match`), slug and copy per language, FAQ. `{n}` is the recipe count. `"split": "alcohol"` lists the drinks under one standard drink first, under `low_h2`, then the others under `long_h2` (`{n_low}`, `{n_long}`) |
+| `data/times.json` | Cooking (`cook`) and waiting (`wait`) minutes for the few recipes that have some, for the Recipe schema |
 | `data/guides/<key>.json` | Guides (`/guides/<slug>/`, Spanish `/es/guias/`): practical articles and "X vs Y" comparisons. `recipes` lists the cocktails whose pages link to it |
 | `data/stories/<id>.json` | The story under each recipe, `en`, `fr` and `es`: `h2`, `origin` (one sentence, also in `llms.txt`), `history` (paragraphs), `quote` (`text`, `by`, `source`, or `null`), `trivia`, `faq` (also `FAQPage` JSON-LD), `sources` (checked references), `tips` (shown after the steps) and `variations` (`[name, text]` pairs). Plain text |
 | `src/privacy.<lang>.html`, `src/support.<lang>.html`, `src/about.<lang>.html` | Privacy policy, support and about page bodies (`{{n}}`, `{{support}}`, `{{privacy}}`…) |

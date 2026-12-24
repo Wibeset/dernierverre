@@ -2,7 +2,7 @@
    Every ingredient the recipes use, grouped; the drinks you can make now, then the ones missing a single ingredient.
    The bar is saved in localStorage (dv-bar), never sent anywhere. Data: assets/data.<lang>.js (tools/build.py). */
 (() => {
-const { cocktails: LIB, ingredients: ING, cat: CAT, ui: T } = window.DV;
+const { cocktails: LIB, ingredients: ING, ui: T } = window.DV;
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const t = (s, n) => s.replace('{n}', n);
@@ -11,7 +11,6 @@ const name = id => (ING[id] || id).replace(/\s*\(.*\)$/, '');
 const SAME = { prosecco: 'champagne' };  // any dry sparkling wine does for both
 const same = id => SAME[id] || id;
 const KEY = 'dv-bar';
-const ORDER = ['spirits', 'liqueurs', 'wine', 'zero', 'kitchen'];
 const pick = $('#bar-pick'), out = $('#bar-out');
 if (!pick || !out) return;
 
@@ -21,13 +20,8 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...bar])); 
 const has = id => bar.has(id) || bar.has(same(id)) || Object.keys(SAME).some(k => SAME[k] === id && bar.has(k));
 const missing = c => c.ing.filter(([id, , opt]) => !opt && !has(id)).map(([id]) => id);
 
-const used = Object.keys(CAT).filter(id => id in ING);
-const groups = ORDER.map(k => [k, used.filter(id => CAT[id] === k).sort((a, b) => name(a).localeCompare(name(b)))]).filter(([, ids]) => ids.length);
-pick.innerHTML = groups.map(([k, ids]) => `
-  <div class="chip-group"><p class="kicker">${esc(T.cats[k])}</p><div class="chips">
-    ${ids.map(id => `<button type="button" class="chip" data-ing="${id}" aria-pressed="${bar.has(id)}">${esc(name(id))}</button>`).join('')}
-  </div></div>`).join('') +
-  `<p><button type="button" class="pill ghost" id="bar-clear">${esc(T.clear)}</button></p>`;
+/* The buttons are already in the page (tools/build.py): only tick the saved ones. */
+pick.querySelectorAll('[data-ing]').forEach(b => b.setAttribute('aria-pressed', bar.has(b.dataset.ing)));
 
 const MAX = 12;
 function rows(list, note) {

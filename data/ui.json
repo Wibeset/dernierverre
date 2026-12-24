@@ -278,6 +278,9 @@
   "th_ml_exact": "ml (exact)",
   "th_rank": "#",
   "th_bottle": "Add this bottle",
+  "th_cocktail": "Cocktail",
+  "th_alcohol": "Pure alcohol",
+  "th_standard": "Standard drinks",
   "th_total": "Drinks you can make",
   "th_new": "New drinks",
   "bar_start": "With no bottle at all (juices, syrups, soda only)",
@@ -320,7 +323,7 @@
   "mybar_h1": "What cocktail can I make with what I have?",
   "mybar_lead": "Tick what’s in your cabinet and your fridge. The list fills in as you go: first the drinks you can make right now, then the ones missing a single ingredient. Your bar stays saved in this browser.",
   "mybar_noscript": "This tool needs JavaScript. The table below still shows which bottles open up the most cocktails.",
-  "mybar_body": "<h2>The bottles that open up the most cocktails</h2>\n<p>Starting from an empty cabinet, each row adds the one bottle that makes the most new drinks possible. Fresh citrus, simple syrup, soda and the like are assumed to be in the kitchen.</p>\n{{bar_ranking}}\n<p>For the reasoning behind this order and what to look for in each bottle, see {{guide:home-bar}}.</p>\n<h2>How the matching works</h2>\n<p>A drink counts as ready when you have every ingredient it needs. Garnishes and extras marked optional, like the egg white in a {{recipe:whisky-sour}}, don’t hold it back. Prosecco and Champagne count as the same bottle, since any dry sparkling wine works in both.</p>\n<p>If simple syrup is the only thing missing, it takes two minutes: {{guide:simple-syrup}}.</p>",
+  "mybar_body": "<h2>The bottles that open up the most cocktails</h2>\n<p>Starting from an empty cabinet, each row adds the one bottle that makes the most new drinks possible. Fresh citrus, simple syrup, soda and the like are assumed to be in the kitchen. Drinks that call for an alcohol-free gin, bitter or sparkling wine are left out.</p>\n{{bar_ranking}}\n<p>For the reasoning behind this order and what to look for in each bottle, see {{guide:home-bar}}.</p>\n<h2>How the matching works</h2>\n<p>A drink counts as ready when you have every ingredient it needs. Garnishes and extras marked optional, like the egg white in a {{recipe:whisky-sour}}, don’t hold it back. Prosecco and Champagne count as the same bottle, since any dry sparkling wine works in both.</p>\n<p>If simple syrup is the only thing missing, it takes two minutes: {{guide:simple-syrup}}.</p>",
   "mybar_faq": [
    [
     "Is my bar saved?",
@@ -616,6 +619,9 @@
   "th_ml_exact": "ml (exact)",
   "th_rank": "#",
   "th_bottle": "Ajoutez cette bouteille",
+  "th_cocktail": "Cocktail",
+  "th_alcohol": "Alcool pur",
+  "th_standard": "Verres standards",
   "th_total": "Cocktails possibles",
   "th_new": "Nouveaux cocktails",
   "bar_start": "Sans aucune bouteille (jus, sirops et eau gazeuse seulement)",
@@ -658,7 +664,7 @@
   "mybar_h1": "Quel cocktail faire avec ce que j’ai?",
   "mybar_lead": "Cochez ce qu’il y a dans votre armoire et votre frigo. La liste se remplit à mesure : d’abord les cocktails que vous pouvez faire maintenant, ensuite ceux à qui il manque un seul ingrédient. Votre bar reste enregistré dans ce navigateur.",
   "mybar_noscript": "Cet outil a besoin de JavaScript. Le tableau plus bas montre quand même les bouteilles qui ouvrent le plus de cocktails.",
-  "mybar_body": "<h2>Les bouteilles qui ouvrent le plus de cocktails</h2>\n<p>En partant d’une armoire vide, chaque ligne ajoute la bouteille qui rend possibles le plus de nouveaux cocktails. On suppose que les agrumes, le sirop simple, l’eau gazeuse et compagnie sont déjà dans la cuisine.</p>\n{{bar_ranking}}\n<p>Pour comprendre cet ordre et savoir quoi choisir pour chaque bouteille, voyez {{guide:home-bar}}.</p>\n<h2>Comment on fait le calcul</h2>\n<p>Un cocktail est prêt quand vous avez tous les ingrédients dont il a besoin. Les garnitures et les extras facultatifs, comme le blanc d’œuf du {{recipe:whisky-sour}}, ne le bloquent pas. Le prosecco et le champagne comptent pour la même bouteille : n’importe quel mousseux sec fait l’affaire dans les deux cas.</p>\n<p>S’il ne vous manque que du sirop simple, ça se fait en deux minutes : {{guide:simple-syrup}}.</p>",
+  "mybar_body": "<h2>Les bouteilles qui ouvrent le plus de cocktails</h2>\n<p>En partant d’une armoire vide, chaque ligne ajoute la bouteille qui rend possibles le plus de nouveaux cocktails. On suppose que les agrumes, le sirop simple, l’eau gazeuse et compagnie sont déjà dans la cuisine. Les cocktails qui demandent un gin, un amer ou un mousseux sans alcool ne sont pas comptés.</p>\n{{bar_ranking}}\n<p>Pour comprendre cet ordre et savoir quoi choisir pour chaque bouteille, voyez {{guide:home-bar}}.</p>\n<h2>Comment on fait le calcul</h2>\n<p>Un cocktail est prêt quand vous avez tous les ingrédients dont il a besoin. Les garnitures et les extras facultatifs, comme le blanc d’œuf du {{recipe:whisky-sour}}, ne le bloquent pas. Le prosecco et le champagne comptent pour la même bouteille : n’importe quel mousseux sec fait l’affaire dans les deux cas.</p>\n<p>S’il ne vous manque que du sirop simple, ça se fait en deux minutes : {{guide:simple-syrup}}.</p>",
   "mybar_faq": [
    [
     "Mon bar est-il enregistré?",
@@ -954,6 +960,9 @@
   "th_ml_exact": "ml (exacto)",
   "th_rank": "#",
   "th_bottle": "Añade esta botella",
+  "th_cocktail": "Cóctel",
+  "th_alcohol": "Alcohol puro",
+  "th_standard": "Copas estándar",
   "th_total": "Cócteles posibles",
   "th_new": "Cócteles nuevos",
   "bar_start": "Sin ninguna botella (solo zumos, jarabes y soda)",
@@ -996,7 +1005,7 @@
   "mybar_h1": "¿Qué cóctel puedo hacer con lo que tengo?",
   "mybar_lead": "Marca lo que tienes en el mueble bar y en la nevera. La lista se va llenando: primero los cócteles que puedes hacer ya, luego los que solo necesitan un ingrediente más. Tu bar se queda guardado en este navegador.",
   "mybar_noscript": "Esta herramienta necesita JavaScript. La tabla de abajo muestra igualmente qué botellas abren más cócteles.",
-  "mybar_body": "<h2>Las botellas que abren más cócteles</h2>\n<p>Empezando con el mueble vacío, cada fila añade la botella que permite más cócteles nuevos. Damos por hecho que los cítricos, el almíbar, la soda y similares ya están en la cocina.</p>\n{{bar_ranking}}\n<p>Para entender este orden y saber qué buscar en cada botella, mira {{guide:home-bar}}.</p>\n<h2>Cómo se calcula</h2>\n<p>Un cóctel está listo cuando tienes todos los ingredientes que necesita. Las guarniciones y los extras opcionales, como la clara de huevo del {{recipe:whisky-sour}}, no cuentan. El prosecco y el champán valen como la misma botella: cualquier espumoso seco sirve en los dos casos.</p>\n<p>Si solo te falta almíbar simple, se hace en dos minutos: {{guide:simple-syrup}}.</p>",
+  "mybar_body": "<h2>Las botellas que abren más cócteles</h2>\n<p>Empezando con el mueble vacío, cada fila añade la botella que permite más cócteles nuevos. Damos por hecho que los cítricos, el almíbar, la soda y similares ya están en la cocina. No contamos los cócteles que piden ginebra, bitter o espumoso sin alcohol.</p>\n{{bar_ranking}}\n<p>Para entender este orden y saber qué buscar en cada botella, mira {{guide:home-bar}}.</p>\n<h2>Cómo se calcula</h2>\n<p>Un cóctel está listo cuando tienes todos los ingredientes que necesita. Las guarniciones y los extras opcionales, como la clara de huevo del {{recipe:whisky-sour}}, no cuentan. El prosecco y el champán valen como la misma botella: cualquier espumoso seco sirve en los dos casos.</p>\n<p>Si solo te falta almíbar simple, se hace en dos minutos: {{guide:simple-syrup}}.</p>",
   "mybar_faq": [
    [
     "¿Se guarda mi bar?",

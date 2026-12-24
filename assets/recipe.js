@@ -9,6 +9,12 @@ function fraction(v) {
   const whole = Math.floor(q / 4), frac = ['', '¼', '½', '¾'][q % 4];
   return whole === 0 ? frac : frac ? `${whole} ${frac}` : String(whole);
 }
+/* Quarter ounces, unless that would change the dose by more than 10%: then thirds and sixths (same rule as tools/build.py). */
+function ounces(v) {
+  if (Math.abs(Math.round(v * 4) / 4 - v) <= v * .1001) return fraction(v);
+  const t = Math.round(v * 12), whole = Math.floor(t / 12), part = { 2: '⅙', 4: '⅓', 8: '⅔', 10: '⅚' }[t % 12];
+  return !part ? fraction(v) : whole ? `${whole} ${part}` : part;
+}
 /* Shrink poster titles until every word fits (SwiftUI's minimumScaleFactor).
    Widths are only read on the frame after a change, once the browser has laid the page out itself,
    so measuring never forces a synchronous layout (PageSpeed: forced reflow). jobs: [[el, max|null, min]] */
@@ -42,7 +48,7 @@ try { const u = localStorage.getItem('dv-unit'); if (document.querySelector(`[da
 function render() {
   list.querySelectorAll('[data-ml]').forEach(el => {
     const t = parseFloat(el.dataset.ml) * servings;
-    el.textContent = unit === 'oz' ? `${fraction(t / 30)} oz` : unit === 'cl' ? `${decimal(t / 10)} cl` : `${decimal(t)} ml`;
+    el.textContent = unit === 'oz' ? `${ounces(t / 30)} oz` : unit === 'cl' ? `${decimal(t / 10)} cl` : `${decimal(t)} ml`;
   });
   list.querySelectorAll('[data-count]').forEach(el => {
     const t = parseFloat(el.dataset.count) * servings;

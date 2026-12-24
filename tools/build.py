@@ -26,7 +26,7 @@ Output (English at the root, French under /fr/, Spanish under /es/)
 
 Images (assets/og/) are rendered separately by tools/images.py. Standard library only.
 """
-import html, json, re, subprocess, sys
+import html, json, re, subprocess, sys, unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -51,6 +51,7 @@ import posters  # tools/posters.py: one illustrated poster per cocktail
 recipes = json.loads((ROOT / 'data/recipes.json').read_text())
 DATA = {lang: json.loads((ROOT / f'data/{lang}.json').read_text()) for lang in LANGS}
 UI = json.loads((ROOT / 'data/ui.json').read_text())
+TIMES = json.loads((ROOT / 'data/times.json').read_text())  # {id: {cook, wait}}, minutes on top of the hands-on time
 HOME = (ROOT / 'src/home.html').read_text()
 TODAY = date.today().isoformat()
 
@@ -80,6 +81,33 @@ def changed(*paths):
     return max((LAST.get(p, TODAY) for p in paths), default=TODAY)
 def created(*paths):
     return min((FIRST.get(p, TODAY) for p in paths), default=TODAY)
+
+def _recipe_dates():
+    """{id: last date its own recipe data changed}. recipes.json and the language files hold every cocktail, so the file date
+    says nothing about one page: compare each cocktail's entry (and the ingredient names and labels it shows) from commit to commit."""
+    ings = {r['id']: [m['id'] for m in r['ingredients']] for r in recipes}
+    tags = {r['id']: [(k, r[k]) for k in ('base', 'glass', 'method', 'strength', 'difficulty')] + [(k, v) for k in ('flavors', 'occasions') for v in r[k]] for r in recipes}
+    def entries(rel, text):
+        x = json.loads(text)
+        if rel == 'data/recipes.json': by_id = {r['id']: r for r in x}
+        elif rel == 'data/times.json': by_id = x
+        else: by_id = {i: [t, [x.get('ingredients', {}).get(m) for m in ings.get(i, ())],
+                         [x.get('labels', {}).get(k, {}).get(v) for k, v in tags.get(i, ())]] for i, t in x.get('cocktails', {}).items()}
+        return {i: json.dumps(t, ensure_ascii=False, sort_keys=True) for i, t in by_id.items()}
+    out = {}
+    git = lambda *a: subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    for rel in ('data/recipes.json', 'data/times.json', *(f'data/{lang}.json' for lang in LANGS)):
+        newer, day = entries(rel, (ROOT / rel).read_text()), TODAY
+        try:
+            for line in [*git('log', '--format=%H %cs', '--', rel).splitlines(), None]:
+                older = entries(rel, git('show', f'{line.split()[0]}:{rel}')) if line else {}
+                for i in newer:
+                    if newer[i] != older.get(i): out[i] = max(out.get(i, ''), day)
+                if line: newer, day = older, line.split()[1]
+        except (OSError, subprocess.CalledProcessError, json.JSONDecodeError):
+            pass  # no history: the story file's date is used alone
+    return out
+RECIPE_CHANGED = _recipe_dates()
 
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -161,6 +189,14 @@ def matches(r, m):
         if not tests[k](v): return False
     return True
 
+# Pure alcohol in one glass, estimated from typical bottle strengths. Optional ingredients count; dashes and rinses don't.
+ABV = {**dict.fromkeys(('gin', 'vodka', 'rhumBlanc', 'rhumAmbre', 'cachaca', 'tequila', 'mezcal', 'bourbon', 'rye', 'scotch', 'cognac', 'pisco',
+                        'whiskeyIrlandais', 'tripleSec'), .40),
+       'chartreuse': .55, 'marasquin': .32, 'amaro': .30, 'amaretto': .28, 'campari': .25, 'liqueurCafe': .20, 'violette': .20, 'sureau': .20,
+       'vermouthSec': .18, 'vermouthRouge': .16, 'cassis': .15, 'vinRouge': .13, 'champagne': .12, 'prosecco': .11, 'aperol': .11}
+STANDARD_DRINK = 17.05  # ml of pure alcohol in a Canadian standard drink
+def alcohol_ml(r): return sum(m.get('ml', 0) * ABV.get(m['id'], 0) for m in r['ingredients'])
+
 COLLS, GUIDES = load_dir('data/collections'), load_dir('data/guides')
 COLL, GUIDE = {x['key']: x for x in COLLS}, {x['key']: x for x in GUIDES}
 for x in COLLS:
@@ -171,8 +207,12 @@ for x in COLLS:
                    [r['id'] for r in recipes if matches(r, x['match'])]
     if len(x['members']) < 3: raise SystemExit(f'collection {x["key"]}: only {len(x["members"])} recipes')
     n = len(x['members'])  # {n} in the copy is the number of recipes
+    # "split": "alcohol" lists the drinks under one standard drink first ({n_low}), then the others ({n_long}).
+    x['low'] = [i for i in x['members'] if alcohol_ml(next(r for r in recipes if r['id'] == i)) <= STANDARD_DRINK] if x.get('split') == 'alcohol' else []
+    if x['low']: x['members'] = x['low'] + [i for i in x['members'] if i not in x['low']]
+    num = lambda s: s.replace('{n}', str(n)).replace('{n_low}', str(len(x['low']))).replace('{n_long}', str(n - len(x['low'])))
     for lang in LANGS:
-        x[lang] = {k: v.replace('{n}', str(n)) if isinstance(v, str) else [[a.replace('{n}', str(n)), b.replace('{n}', str(n))] for a, b in v] if k == 'faq' else v
+        x[lang] = {k: num(v) if isinstance(v, str) else [[num(a), num(b)] for a, b in v] if k == 'faq' else v
                    for k, v in x[lang].items()}
 for x in GUIDES:
     if x.get('group') not in GUIDE_GROUPS: raise SystemExit(f'guide {x["key"]}: group must be one of {GUIDE_GROUPS}')
@@ -267,11 +307,17 @@ def fraction(v, lang):
     whole, frac = divmod(q, 4)
     frac = ['', '¼', '½', '¾'][frac]
     return frac if whole == 0 else (str(whole) if not frac else f'{whole} {frac}')
+def ounces(v, lang):
+    """Quarter ounces, like a jigger, unless that would change the dose by more than 10%: then thirds and sixths (5 ml = ⅙ oz)."""
+    if abs(round(v * 4) / 4 - v) <= v * .1001: return fraction(v, lang)
+    whole, part = divmod(round(v * 12), 12)
+    part = {2: '⅙', 4: '⅓', 8: '⅔', 10: '⅚'}.get(part)
+    return fraction(v, lang) if not part else f'{whole} {part}' if whole else part
 def qty(m, lang, servings=1, unit='ml'):
     U = DATA[lang]['units']
     if 'ml' in m:
         t = m['ml'] * servings
-        return f'{decimal(t, lang)} ml' if unit == 'ml' else f'{fraction(t / 30, lang)} oz'
+        return f'{decimal(t, lang)} ml' if unit == 'ml' else f'{ounces(t / 30, lang)} oz'
     if 'count' in m:
         t = m['count'] * servings
         one, many = U[m['unit']]
@@ -394,7 +440,7 @@ def head(lang, title, desc, path, alt, extra=(), color=None, image=None, noindex
     home = up + PREFIX[lang]
     seg = path.strip('/').split('/')
     kind = 'article' if len(seg) >= 2 and ((seg[-2] == 'cocktails' and seg[-1] in IDS) or seg[-2] in GDIR.values()) else 'website'
-    robots = '<meta name="robots" content="noindex">\n' if noindex else ''
+    robots = '<meta name="robots" content="noindex">\n' if noindex else '<meta name="robots" content="max-image-preview:large">\n'
     return f'''<!doctype html>
 <html lang="{lang}"{style}>
 <head>
@@ -549,7 +595,7 @@ def faq_ld(items, path, lang):
 # Fresh juices, syrups, sodas, herbs, eggs and the like are assumed to be in the kitchen.
 BOTTLES = {'gin', 'vodka', 'rhumBlanc', 'rhumAmbre', 'cachaca', 'tequila', 'mezcal', 'bourbon', 'rye', 'scotch', 'cognac', 'pisco',
            'absinthe', 'tripleSec', 'campari', 'aperol', 'liqueurCafe', 'amaretto', 'chartreuse', 'marasquin', 'violette', 'cassis',
-           'sureau', 'amaro', 'vermouthRouge', 'vermouthSec', 'champagne', 'angostura', 'orangeBitters', 'peychaud'}
+           'sureau', 'amaro', 'vermouthRouge', 'vermouthSec', 'champagne', 'angostura', 'orangeBitters', 'peychaud', 'whiskeyIrlandais', 'vinRouge'}
 SAME_BOTTLE = {'prosecco': 'champagne'}
 # Groups on the My bar page, in this order. Anything not listed is kitchen and mixers.
 CATEGORIES = {'spirits': {'gin', 'vodka', 'rhumBlanc', 'rhumAmbre', 'cachaca', 'tequila', 'mezcal', 'bourbon', 'rye', 'scotch', 'cognac', 'pisco',
@@ -562,8 +608,12 @@ CAT_ORDER = ('spirits', 'liqueurs', 'wine', 'zero', 'kitchen')
 def category(i):
     return next((k for k, ids in CATEGORIES.items() if i in ids), 'kitchen')
 USED = sorted({m['id'] for r in recipes for m in r['ingredients']})  # any dry sparkling wine does for both
+_unlisted = {i for i in USED if category(i) in ('spirits', 'liqueurs', 'wine') and SAME_BOTTLE.get(i, i) not in BOTTLES}
+if _unlisted: raise SystemExit(f'build.py: add {_unlisted} to BOTTLES, or their drinks count as needing no bottle')
 def bar_ranking(steps=12):
-    need = {r['id']: {SAME_BOTTLE.get(i['id'], i['id']) for i in r['ingredients'] if not i.get('optional')} & BOTTLES for r in recipes}
+    # Drinks made with an alcohol-free gin, bitter or sparkling wine need a bottle too, but not one from this list: leave them out.
+    need = {r['id']: {SAME_BOTTLE.get(i, i) for i in req} & BOTTLES for r in recipes
+            for req in [{m['id'] for m in r['ingredients'] if not m.get('optional')}] if not any(category(i) == 'zero' for i in req)}
     have, ready, out = set(), {i for i, n in need.items() if not n}, []
     start = sorted(ready, key=lambda i: [r['id'] for r in recipes].index(i))
     for _ in range(steps):
@@ -585,7 +635,8 @@ def fill(text, lang, home, where):
     """Expand {{…}} in collection and guide bodies:
     {{recipe:id}} link · {{collection:key}} link · {{guide:key}} link · {{tiles:id,id}} recipe tiles
     {{tiles_ing:ingredient}} {{tiles_glass:glass}} {{tiles_method:method}} tiles of every recipe that matches
-    {{compare:id,id}} side-by-side table · {{oz_table}} oz → ml table · {{bar_ranking}} the bottles to buy first"""
+    {{compare:id,id}} side-by-side table · {{oz_table}} oz → ml table · {{bar_ranking}} the bottles to buy first
+    {{alcohol_table:collection}} pure alcohol per glass, weakest first"""
     u, d, L = UI[lang], DATA[lang], DATA[lang]['labels']
     link = lambda i: f'<a href="{home}cocktails/{i}/">{e(BYID[lang][i]["name"])}</a>'
     tiles = lambda cs: '<div class="lib">' + ''.join(tile(c, lang, home) for c in cs) + '</div>'
@@ -615,6 +666,10 @@ def fill(text, lang, home, where):
         rows += [[str(n), f'<strong>{e(short(b))}</strong>', str(total), ', '.join(link(i) for i in new) or '—']
                  for n, (b, total, new) in enumerate(steps, 1)]
         return table([u['th_rank'], u['th_bottle'], u['th_total'], u['th_new']], rows, 'bar')
+    def alcohol_table(key):
+        cs = sorted((BYID[lang][i] for i in COLL[key]['members']), key=alcohol_ml)
+        return table([u['th_cocktail'], u['th_alcohol'], u['th_standard']],
+                     [[link(c['id']), f'{alcohol_ml(c):.0f} ml', decimal(alcohol_ml(c) / STANDARD_DRINK, lang)] for c in cs])
     def where_(field):
         def f(arg):
             cs = [c for c in C[lang] if (arg in {m['id'] for m in c['ingredients']} if field == 'ingredients' else c[field] == arg)]
@@ -629,7 +684,7 @@ def fill(text, lang, home, where):
         return f'<a href="{home}{GDIR[lang]}/{GUIDE[k]["slug"][lang]}/">{e(GUIDE[k][lang]["nav"])}</a>'
     fns = {'recipe': lambda a: link(ids(a)[0]), 'collection': coll, 'guide': guide, 'tiles': lambda a: tiles([BYID[lang][i] for i in ids(a)]),
            'tiles_ing': where_('ingredients'), 'tiles_glass': where_('glass'), 'tiles_method': where_('method'),
-           'compare': compare, 'oz_table': oz_table, 'bar_ranking': bar}
+           'compare': compare, 'oz_table': oz_table, 'bar_ranking': bar, 'alcohol_table': alcohol_table}
     def sub(m):
         name, _, arg = m[1].partition(':')
         if name not in fns: raise SystemExit(f'{where}: unknown placeholder {{{{{m[1]}}}}}')
@@ -679,8 +734,16 @@ SITE_CHANGED = changed(*ALL_DATA) if ALL_DATA else TODAY
 LD_TEXT = {'en': {'cocktail': 'Cocktail', 'free': 'Mocktail', 'yield': '1 drink'},
            'fr': {'cocktail': 'Cocktail', 'free': 'Cocktail sans alcool', 'yield': '1 verre'},
            'es': {'cocktail': 'Cóctel', 'free': 'Cóctel sin alcohol', 'yield': '1 vaso'}}
-# Hands-on time per difficulty, for the Recipe schema. Nothing is cooked, so cookTime is zero.
-PREP_TIME = {'facile': 'PT3M', 'moyen': 'PT5M', 'avance': 'PT8M'}
+# Hands-on minutes per difficulty, for the Recipe schema. data/times.json adds cooking and waiting (chilling) time where there is some.
+PREP_TIME = {'facile': 3, 'moyen': 5, 'avance': 8}
+if set(TIMES) - IDS: raise SystemExit(f'data/times.json: unknown recipes {set(TIMES) - IDS}')
+def iso(minutes):
+    h, m = divmod(minutes, 60)
+    return 'PT' + (f'{h}H' if h else '') + (f'{m}M' if m or not h else '')
+def times(c):
+    prep, extra = PREP_TIME[c['difficulty']], TIMES.get(c['id'], {})
+    cook = extra.get('cook', 0)
+    return {'prepTime': iso(prep), 'cookTime': iso(cook), 'totalTime': iso(prep + cook + extra.get('wait', 0))}
 
 for lang in LANGS:
     u, d, P = UI[lang], DATA[lang], PREFIX[lang]
@@ -750,15 +813,16 @@ for lang in LANGS:
         shots = [f'assets/og/recipe/{c["id"]}-{r}.jpg' for r in ('1x1', '4x3', '16x9')]
         images = [f'{SITE}/{s}' for s in shots if (ROOT / s).exists()] or [f'{SITE}/assets/og/{lang}/{c["id"]}-1x1.jpg', img_w]
         story_file = f'data/stories/{c["id"]}.json'
+        modified = max(changed(story_file), RECIPE_CHANGED.get(c['id'], ''))
         recipe_ld = {
             '@context': 'https://schema.org', '@type': 'Recipe', 'name': c['name'], 'description': f'{s1} {c["description"]}',
             'image': images, 'url': SITE + path, 'inLanguage': lang,
-            'datePublished': created(story_file), 'dateModified': changed(story_file),
+            'datePublished': created(story_file), 'dateModified': modified,
             'author': ORG_REF, 'publisher': ORG_REF,
             'recipeCategory': LD_TEXT[lang]['free' if c['base'] == 'sansAlcool' else 'cocktail'],
             'keywords': ', '.join([base] + [L['flavors'][f] for f in c['flavors']] + [L['occasions'][o][1] for o in c['occasions']]),
             'recipeYield': LD_TEXT[lang]['yield'],
-            'prepTime': PREP_TIME[c['difficulty']], 'cookTime': 'PT0M', 'totalTime': PREP_TIME[c['difficulty']],
+            **times(c),
             'recipeIngredient': [f'{qty(m, lang)} {d["ingredients"][m["id"]]}' if ('ml' in m or 'count' in m)
                                  else f'{d["ingredients"][m["id"]]}, {qty(m, lang)[:1].lower()}{qty(m, lang)[1:]}' for m in c['ingredients']],
             'recipeInstructions': [{'@type': 'HowToStep', 'position': j, 'text': s} for j, s in enumerate(c['steps'], 1)],
@@ -869,7 +933,7 @@ for lang in LANGS:
 </main>
 ''' + foot(lang, up, ('site.js', 'recipe.js'))
         write(f'{P}cocktails/{c["id"]}/index.html', page)
-        if lang == 'en': sitemap.append((alt, changed(story_file)))
+        if lang == 'en': sitemap.append((alt, modified))
 
     # ---------- all recipes, grouped by spirit ----------
     path, alt = f'/{P}cocktails/', {l: f'/{PREFIX[l]}cocktails/' for l in LANGS}
@@ -917,6 +981,10 @@ for lang in LANGS:
                      'inLanguage': lang, 'isPartOf': {'@id': f'{SITE}/{P}#website'}, 'mainEntity': {'@type': 'ItemList', 'name': t['h1'], 'numberOfItems': len(cs), 'itemListElement': [
                          {'@type': 'ListItem', 'position': j, 'url': f'{SITE}/{P}cocktails/{c["id"]}/', 'name': c['name']} for j, c in enumerate(cs, 1)]}}
         ld = [item_list, crumbs([(u['home'], f'/{P}'), (u['nav_recipes'], f'/{P}cocktails/'), (t['nav'], path)])] + ([faq_ld(faq, path, lang)] if faq else [])
+        grid = lambda cs, h: f'<div class="lib">{"".join(tile(c, lang, home, h) for c in cs)}</div>'
+        k = len(x['low'])
+        lists = grid(cs, 'h2') if not k else (f'<h2 class="poster c-h2">{e(t["low_h2"])}</h2>{grid(cs[:k], "h3")}</section>\n'
+            f'  <section class="col pad c-long" aria-labelledby="long-h"><h2 class="poster c-h2" id="long-h">{e(t["long_h2"])}</h2>{grid(cs[k:], "h3")}')
         image = f'{SITE}/assets/og/{lang}/c-{x["key"]}.jpg' if (ROOT / f'assets/og/{lang}/c-{x["key"]}.jpg').exists() else f'{SITE}/assets/og/{lang}/cocktails.jpg'
         write(f'{P}cocktails/{x["slug"][lang]}/index.html', head(lang, t['title'], t['desc'], path, alt, ld, image=image) + f'''
 <main id="top">
@@ -927,7 +995,7 @@ for lang in LANGS:
     <p class="lead c-lead">{t["lead"]}</p>
   </section>
   <section class="col pad" aria-label="{e(t["nav"])}">
-    <div class="lib">{"".join(tile(c, lang, home, 'h2') for c in cs)}</div>
+    {lists}
   </section>
   <article class="col pad doc c-doc">
 {fill(t["body"], lang, home, where)}
@@ -1040,6 +1108,15 @@ for lang in LANGS:
     up = up_for(path)
     home = up + P
     where = f'my bar ({lang})'
+    # Every ingredient button is in the page, so nothing moves when bar.js starts (layout shift). bar.js ticks the saved ones.
+    short = lambda i: re.sub(r'\s*\(.*\)$', '', d['ingredients'][i])
+    plain = lambda s: unicodedata.normalize('NFD', s.lower().replace('œ', 'oe')).encode('ascii', 'ignore').decode()
+    cats = u['js']['cats']
+    pick = ''.join(f'<div class="chip-group" role="group" aria-labelledby="cat-{k}"><p class="kicker" id="cat-{k}">{e(cats[k])}</p><div class="chips">'
+                   + ''.join(f'<button type="button" class="chip" data-ing="{i}" aria-pressed="false">{e(short(i))}</button>' for i in ids) + '</div></div>'
+                   for k in CAT_ORDER for ids in [sorted((i for i in USED if category(i) == k), key=lambda i: plain(short(i)))] if ids)
+    pick += f'<p><button type="button" class="pill ghost" id="bar-clear">{e(u["js"]["clear"])}</button></p>'
+    empty = f'<h2 class="poster">{e(u["js"]["empty_t"])}</h2><p class="empty">{e(u["js"]["empty_d"])}</p>'
     faq = [(q, fill(a, lang, home, where)) for q, a in u['mybar_faq']]
     app_ld = {'@context': 'https://schema.org', '@type': 'WebApplication', 'name': u['mybar_h1'], 'url': SITE + path, 'inLanguage': lang,
               'applicationCategory': 'LifestyleApplication', 'operatingSystem': 'Any (web browser)', 'browserRequirements': 'Requires JavaScript',
@@ -1055,8 +1132,8 @@ for lang in LANGS:
   </section>
   <section class="col pad" aria-label="{u["nav_bar"]}">
     <div class="bar-grid bar-full">
-      <div class="bar-pick" id="bar-pick"><noscript><p class="body">{u["mybar_noscript"]}</p></noscript></div>
-      <div class="bar-out" id="bar-out" aria-live="polite"></div>
+      <div class="bar-pick" id="bar-pick"><noscript><p class="body">{u["mybar_noscript"]}</p></noscript>{pick}</div>
+      <div class="bar-out" id="bar-out" aria-live="polite">{empty}</div>
     </div>
   </section>
   <article class="col pad doc c-doc">

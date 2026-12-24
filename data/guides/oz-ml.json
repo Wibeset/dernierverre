@@ -13,7 +13,7 @@
   "faq": [
    ["How many ml is 1 oz in a cocktail?", "30 ml. A US fluid ounce is exactly 29.57 ml, but cocktail recipes round to 30 ml, which keeps the proportions identical."],
    ["How many ml is 1.5 oz?", "45 ml, the standard pour of spirit in many classic cocktails (44.4 ml exactly)."],
-   ["How many oz is 50 ml?", "About 1⅔ oz (50 ÷ 30). Jiggers are marked in quarter ounces, so the recipes on this site round 50 ml to 1¾ oz, the nearest line."],
+   ["How many oz is 50 ml?", "About 1⅔ oz (50 ÷ 30). Jiggers are marked in quarter ounces, so the recipes on this site round 50 ml to 1¾ oz, the nearest line. Small measures keep thirds and sixths, so 10 ml stays ⅓ oz."],
    ["How much is a dash?", "About 1 ml, or one quick shake of a bitters bottle with a dasher top."]
   ]
  },
@@ -27,7 +27,7 @@
   "faq": [
    ["Combien de ml dans 1 oz pour un cocktail?", "30 ml. Une once liquide américaine fait exactement 29,57 ml, mais les recettes de cocktails arrondissent à 30 ml, ce qui garde les proportions identiques."],
    ["Combien de ml dans 1 ½ oz?", "45 ml, la dose d’alcool de base de bien des cocktails classiques (44,4 ml exactement)."],
-   ["Combien d’oz dans 50 ml?", "Environ 1 ⅔ oz (50 ÷ 30). Les jiggers sont gradués au quart d’once, alors les recettes de ce site arrondissent 50 ml à 1 ¾ oz, le trait le plus proche."],
+   ["Combien d’oz dans 50 ml?", "Environ 1 ⅔ oz (50 ÷ 30). Les jiggers sont gradués au quart d’once, alors les recettes de ce site arrondissent 50 ml à 1 ¾ oz, le trait le plus proche. Les petites doses gardent les tiers et les sixièmes : 10 ml reste ⅓ oz."],
    ["Combien fait un trait de bitters?", "Environ 1 ml, soit un coup sec d’une bouteille de bitters munie de son bouchon doseur."]
   ]
  },
@@ -41,7 +41,7 @@
   "faq": [
    ["¿Cuántos ml tiene 1 oz en un cóctel?", "30 ml. Una onza líquida estadounidense mide exactamente 29,57 ml, pero las recetas de cócteles redondean a 30 ml, y las proporciones no cambian."],
    ["¿Cuántos ml son 1,5 oz?", "45 ml, la medida de destilado base de muchos cócteles clásicos (44,4 ml exactos)."],
-   ["¿Cuántas oz son 50 ml?", "Unas 1 ⅔ oz (50 ÷ 30). Los jiggers marcan cuartos de onza, así que las recetas de esta web redondean 50 ml a 1 ¾ oz, la marca más cercana."],
+   ["¿Cuántas oz son 50 ml?", "Unas 1 ⅔ oz (50 ÷ 30). Los jiggers marcan cuartos de onza, así que las recetas de esta web redondean 50 ml a 1 ¾ oz, la marca más cercana. Las medidas pequeñas conservan tercios y sextos: 10 ml sigue siendo ⅓ oz."],
    ["¿Cuánto es un golpe de bitter?", "Alrededor de 1 ml: una sacudida rápida de una botella de bitter con su tapón dosificador."]
   ]
  }
